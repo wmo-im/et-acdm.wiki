@@ -1,10 +1,9 @@
-# Acronyms
-
 - WMS: Web Map Service
 - WFS: Web Feature Service
 - WCS: Web Coverage Service
 - XML: eXtensible Markup Language
 - XSD: XML Schema Document
+- UML: Unified Modelling Language
 - OGC: Open Geospatial Consortium
 - W3C: World Wide Web Consortium
 - ISO: International Organization for Standardization
