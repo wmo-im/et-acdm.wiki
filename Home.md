@@ -1,3 +1,4 @@
 Welcome to the wmoetwdc wiki!
 
-[Acronyms](Acronyms)
+- [WIGOS metadata guidelines for data providers](wigos-metadata-guidelines-for-data-providers)
+- [Acronyms](Acronyms)
