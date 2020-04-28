@@ -1,3 +1,2 @@
 # 2020
-* ## 2020-04-28
-It seems we cannpt have sub-pages. That is a serious limitation for use of the wiki in lieu of our website ...
+* ## [ET-WDC 2020-2](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-2)
