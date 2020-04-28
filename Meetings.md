@@ -1,7 +1,7 @@
 # 2020
 * ET-WDC 2020-3
 * [ET-WDC 2020-2](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-2)
-* ET-WDC 2020-1
+* [ET-WDC 2020-1](https://wmo-cop.github.io/et-wdc/meetings/2020/2020-03-11-telco)
 # [2019](https://wmo-cop.github.io/et-wdc/meetings/2019/)
 # [2018](https://wmo-cop.github.io/et-wdc/meetings/2018/)
 # [2017](https://wmo-cop.github.io/et-wdc/meetings/2017/)
