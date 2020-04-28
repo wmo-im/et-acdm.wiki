@@ -2,3 +2,5 @@
 # [Team](https://wmo-cop.github.io/et-wdc/team/)
 # [Meetings](https://github.com/wmo-cop/et-wdc/wiki/Meetings)
 # [Terms of Reference](https://github.com/wmo-cop/et-wdc/wiki/Terms-of-Reference)
+# [Guidelines](https://github.com/wmo-cop/et-wdc/wiki/Guidelines)
+# [Acronyms](https://github.com/wmo-cop/et-wdc/wiki/Acronyms)
