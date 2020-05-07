@@ -12,4 +12,4 @@ _If Yes, Please provide a description and example of what is implemented and nam
 
 
 
-_If Not, Please provide information on any implementation plans (what, how and when), considerations, data originators and /or data users requests you are taking into account._
+_If Not, Please provide information on any plans (what, how and when), considerations, requests from data originators and /or data users you are taking into account for future implementation of DOIs/PIDs._
