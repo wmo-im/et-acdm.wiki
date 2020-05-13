@@ -81,6 +81,8 @@ _OG:_   DOIs are citeable and traceable contrary to an identifier.
 
 _JKl:_ Now trying to create a status document where we are. Guidance will follow if not enough clarity. 
 **AI 2020-1:** To create status document.  Action Item to everybody to provide information on each data centre and networks and discuss it on our next meeting in May.
+[Collection of DOI status ](https://docs.google.com/document/d/1rqaS92sYQHJuXc8Cl3T38lHhmgmdhPUJYYUEZ1GAE_U/edit?usp=sharing )
+
 Document to be followed by guidance document if clarity does not exist. Common understanding is important to make progress for the community. 
 
 _AT:_ DOIs is important discussion, but documenting and sharing QC/QA procedures, system, existing tools and practices for QC/QA is needed for radiation data center. This had been long standing topic to revive. 
@@ -140,6 +142,8 @@ Team agrees on proposed changes, AI will be maintained in Github, website will b
 **List of Action Items from the meeting:**
 
 **AI 2020-1:** To create status document.  Action Item to everybody to provide information on each data centre and networks and discuss it on our next meeting in May (all).
+
+ [ Collection of DOIs Status ](https://docs.google.com/document/d/1rqaS92sYQHJuXc8Cl3T38lHhmgmdhPUJYYUEZ1GAE_U/edit?usp=sharing  )
 
 **AI 2020-2:** Atsua to describe at next telecom what is the plan for DOIs implementation and who was consulted. Consult with SAG and the team on implementation. Report back at next telco of ET-WDC (AK).
 
