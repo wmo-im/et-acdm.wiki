@@ -18,5 +18,5 @@ Teleconference via Teams
 
       Atsuya:" About Work to Change_Metadata of the GAWSIS by WDCGG".
 
-5.    Review of Action Items with upcoming/past deadlines - assign person responsible for each task and progress where necessary (Stoyka, all 15’)
+5.    [Review of Action Items](https://github.com/wmo-cop/et-wdc/wiki/Status-of-use-of-DOIs-or-PIDs-at-WDC-and-GAW-Contributing-Networks-(June-2020)) with upcoming/past deadlines - assign person responsible for each task and progress where necessary (Stoyka, all 15’)
 6.    Next meeting 14:00-16:00 CEST 7 July 2020 (all, 5’).
