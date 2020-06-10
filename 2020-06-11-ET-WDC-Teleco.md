@@ -7,7 +7,7 @@ Teleconference via Teams
 **Agenda**
 1.    Welcome and acceptance proposed Agenda (Jörg 5’)
 2.    Approval of minutes from the meeting on 11 March – corrections, comments (Jorg 5’)
-3.    Status of [DOI Collection](https://docs.google.com/document/d/1rqaS92sYQHJuXc8Cl3T38lHhmgmdhPUJYYUEZ1GAE_U/edit?usp=sharing), report on issues, path forward (Stoyka 10’)  
+3.    Status of [DOI Collection](https://github.com/wmo-cop/et-wdc/wiki/Status-of-use-of-DOIs-or-PIDs-at-WDC-and-GAW-Contributing-Networks-(June-2020)), report on issues, path forward (Stoyka 10’)  
 4.    Progress and outstanding work in harmonization of metadata (Drasko, Tom, Judd, Atsuya, 15' each, total 60’)
 
       Drasko: "OSCAR DCs Metadata Exchange/Standardisation Status/Efforts";
