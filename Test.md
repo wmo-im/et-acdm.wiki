@@ -1,2 +1,2 @@
 Jörg said "Hello, world!"
-Hi Jöorg. Stoyka here
+Today is Thursday
