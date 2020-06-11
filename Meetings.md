@@ -1,8 +1,8 @@
 # 2020
 * [ET-WDC 2020-4](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-4)
-* [ET-WDC 2020-3](https://github.com/wmo-cop/et-wdc/wiki/2020-06-11-ET-WDC-Teleco)
-* [ET-WDC 2020-2](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-2)
-* [ET-WDC 2020-1](https://wmo-cop.github.io/et-wdc/meetings/2020/2020-03-11-telco)
+* [ET-WDC 2020-3: 11 Jun 2020](https://github.com/wmo-cop/et-wdc/wiki/2020-06-11-ET-WDC-Teleco)
+* [ET-WDC 2020-2: 28 Apr 2020](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-2)
+* [ET-WDC 2020-1: 11 Mar 2020](https://wmo-cop.github.io/et-wdc/meetings/2020/2020-03-11-telco)
 # [2019](https://wmo-cop.github.io/et-wdc/meetings/2019/)
 # [2018](https://wmo-cop.github.io/et-wdc/meetings/2018/)
 # [2017](https://wmo-cop.github.io/et-wdc/meetings/2017/)
