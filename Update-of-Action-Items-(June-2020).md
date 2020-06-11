@@ -7,7 +7,7 @@ March 2020: reported by to GC by JK. Received response:  we can not just include
 
 **AI2019-2: To review WMDS codetable 7-06 (Level of data), cf. https://github.com/wmo-im/wmds/blob/master/tables_en/7-06.csv and create issues if necessary. (all, Dec 2019).** 
 
-Update in March 2020: Proposed to close as completed.
+Update in March 2020:  All WDCs need to confirm that they are happy with this code table, or comment on this issue if they are not. Input required from members.
 
 ***
 
