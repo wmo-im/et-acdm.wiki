@@ -16,7 +16,7 @@ Teleconference via Teams
 
       Tom: "Python Tools and Workflow for WIGOS Metadata Generation and Publishing";
 
-      Atsuya:" About Work to Change_Metadata of the GAWSIS by WDCGG".
+      Atsuya:"[About Work to Change_Metadata of the GAWSIS by WDCGG](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/ET-WDC_WDCGG_Draft_DOI_Plan-20200611.pdf)".
 
 5.    [Review of Action Items](https://github.com/wmo-cop/et-wdc/wiki/Update-of-Action-Items-(June-2020)) with upcoming/past deadlines - assign person responsible for each task and progress where necessary (Stoyka, all 15’)
 6.    Next meeting 14:00-16:00 CEST 7 July 2020 (all, 5’).
