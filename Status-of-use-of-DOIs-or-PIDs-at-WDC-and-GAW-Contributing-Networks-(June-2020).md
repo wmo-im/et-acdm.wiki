@@ -14,7 +14,9 @@ DOIs are further implemented in WOUDC discovery metadata.  An example can be fou
 
 [2] https://geo.woudc.org/csw?service=CSW&version=2.0.2&request=GetRecordById&outputschema=http://www.isotc211.org/2005/gmd&elementsetname=full&id=urn:x-wmo:md:int.wmo.wis::https://geo.woudc.org/def/data/ozone/total-column-ozone/totalozone
 
+[3] https://geo.woudc.org/def/data/ozone/total-column-ozone/totalozone
 
+[4] https://geo.woudc.org/def/data/ozone/total-column-ozone/totalozone?schema=doi
 
 ***
 **Name of Data Centre/Network:** World Data Centre for Greenhouse Gases (WDCGG  https://gaw.kishou.go.jp)
