@@ -1,4 +1,4 @@
-**Name of Data Centre/Network:** World Ozone and Ultraviolet Radiation Data Centre (https://woudc.org) by Tom Kralidis
+**Name of Data Centre/Network:** World Ozone and Ultraviolet Radiation Data Centre (https://woudc.org) Tom Kralidis
 
 
 **Are DOIs or PIDs implemented in your Centre or Network?**
@@ -18,7 +18,7 @@ DOIs are further implemented in WOUDC discovery metadata.  An example can be fou
 [4] https://geo.woudc.org/def/data/ozone/total-column-ozone/totalozone?schema=doi
 
 ***
-**Name of Data Centre/Network:** World Data Centre for Greenhouse Gases (WDCGG  https://gaw.kishou.go.jp) by Atsuya Kinoshita
+**Name of Data Centre/Network:** World Data Centre for Greenhouse Gases (WDCGG  https://gaw.kishou.go.jp) Atsuya Kinoshita
 
 **Are DOIs or PIDs implemented in your Centre or Network?** 
 
@@ -76,7 +76,7 @@ We have been asked by the contributor, "Do DOI be given to submitted data?".  Al
 
 ***
 
-**Name of Data Centre/Network:** Atmospheric Science Data Center (ASDC) – one of NASA DAACs (Distributed Active Archive Centers) by Makhan Virdi
+**Name of Data Centre/Network:** Atmospheric Science Data Center (ASDC) – one of NASA DAACs (Distributed Active Archive Centers) Makhan Virdi
 
 **Are DOIs or PIDs implemented in your Centre or Network?** 
 
@@ -105,7 +105,9 @@ We are considering individual DOIs for our 14 stations in the future.  We have s
 
 **Are DOIs or PIDs implemented in your Centre or Network?**
 
-_If Not, Please provide information on any implementation plans (what, how and when), considerations, data originators and /or data users requests you are taking into account._No - Not currently. 
+_If Not, Please provide information on any implementation plans (what, how and when), considerations, data originators and /or data users requests you are taking into account._
+
+No - Not currently. 
 The WDC-PC has the capability to register data from ongoing monitoring at no cost through the University of Illinois - Illinois Data Bank (https://databank.illinois.edu). The Illinois Data Bank provides a landing internet URL for the DOI; the link to the data download URL appears as an external link in the record.
 The WDC-PC is evaluating the utility of registering its data sets through Zenodo (http://zenodo.org), which is funded by CERN and the European Union (OpenAIRE). The Zenodo repository registers DOIs, including the ability for versioning.
 
@@ -116,12 +118,14 @@ The WDC-PC is evaluating the utility of registering its data sets through Zenodo
 
 **Are DOIs or PIDs implemented in your Centre or Network?**
 
-_If Yes, Please provide a description and example of what is implemented and name of the organization which maintains them._ In progress.  We plan to create DOIs at the Instrument Working Group level.  We are working with EVDC.
+_If Yes, Please provide a description and example of what is implemented and name of the organization which maintains them._ 
+
+In progress.  We plan to create DOIs at the Instrument Working Group level.  We are working with EVDC.
 
 ***
 
 
-**Name of Data Centre/Network:** by Markus Fiebig
+**Name of Data Centre/Network:** Markus Fiebig
 * **Name of Data Centre/Network: World Data Centre for Aerosol** (https://www.gaw-wdca.org/)
 * **Name of Data Centre/Network: World Data Centre for Reactive Gases** (https://www.gaw-wdcrg.org/)
 
@@ -129,6 +133,7 @@ _If Yes, Please provide a description and example of what is implemented and nam
 **Are DOIs or PIDs implemented in your Centre or Network?**
 
 _If Yes, Please provide a description and example of what is implemented and name of the organization which maintains them._
+
 DOIs are presently being implemented in WDCA / WDCRG. PIDs are scheduled for implementation beginning in late fall 2020.
 
 
