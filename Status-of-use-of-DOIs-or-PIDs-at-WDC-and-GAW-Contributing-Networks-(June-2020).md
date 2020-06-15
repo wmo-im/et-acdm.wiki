@@ -1,4 +1,3 @@
-
 **Name of Data Centre/Network:** World Ozone and Ultraviolet Radiation Data Centre (https://woudc.org)
 
 
@@ -83,6 +82,9 @@ We have been asked by the contributor, "Do DOI be given to submitted data?".  Al
 
 Yes, ASDC and other DAACs have started to assign DOIs for airborne field studies. The DOIs are typically developed through discussions between DAACs and project principal investigators.  The DOIs for data archived or to be archived at ASDC are given at the project level even for the projects with multiple field deployments, e.g., 10.5067/Suborbital/NAAMES/DATA001 or 10.5067/Suborbital/KORUSAQ/DATA01.  This approach was strongly advocated by the project PIs with the  intent to keep the data set as a package and to streamline the data citation for manuscript development.  DAACs, however, raised the DOI specificity issue.   One compromise solution proposed recently is to have a project level DOI and DOIs specific to each data product, which may involve 100+ DOIs for a large project.  In addition, some other DAAC explored the manuscript DOI approach, i.e., assigning a static DOI to all data used to develop the manuscript.   Hopefully, there will be a standard process established in a few years.
 
+ASDC assigns DOI as per NASA’s EOSDIS guidelines. Datacite.org is used to register and assign DOI for data collections. For example, a data collection from the DISCOVER-AQ project can be found at https://search.datacite.org/works/10.5067/aircraft/discover-aq/aerosol-tracegas with the DOI https://doi.org/10.5067/aircraft/discover-aq/aerosol-tracegas and corresponding landing page at ASDC https://asdc.larc.nasa.gov/project/DISCOVER-AQ/DISCOVER-AQ_Aircraft_insitu_TraceGas_Data_1 
+This data set DOI may also be searched at data.nasa.gov, fo example: https://data.nasa.gov/dataset/DISCOVER-AQ-P-3B-Aircraft-in-situ-Trace-Gas-Measur/ck3w-qa6s 
+
 
 ***
 
@@ -98,18 +100,38 @@ We are considering individual DOIs for our 14 stations in the future.  We have s
 
 ***
 
-**Name of Data Centre/Network:**
+**Name of Data Centre/Network:** World Data Centre for Precipitation Chemistry (WDC-PC) - C. Lehmann
 
 
 **Are DOIs or PIDs implemented in your Centre or Network?**
 
-_If Yes, Please provide a description and example of what is implemented and name of the organization which maintains them._
+_If Not, Please provide information on any implementation plans (what, how and when), considerations, data originators and /or data users requests you are taking into account._No - Not currently. 
+The WDC-PC has the capability to register data from ongoing monitoring at no cost through the University of Illinois - Illinois Data Bank (https://databank.illinois.edu). The Illinois Data Bank provides a landing internet URL for the DOI; the link to the data download URL appears as an external link in the record.
+The WDC-PC is evaluating the utility of registering its data sets through Zenodo (http://zenodo.org), which is funded by CERN and the European Union (OpenAIRE). The Zenodo repository registers DOIs, including the ability for versioning.
+
+***
+
+**Name of Data Centre/Network:** Network for the Detection of Atmospheric Composition Change (NDACC)
 
 
-_If Not, Please provide information on any implementation plans (what, how and when), considerations, data originators and /or data users requests you are taking into account._
+**Are DOIs or PIDs implemented in your Centre or Network?**
+
+_If Yes, Please provide a description and example of what is implemented and name of the organization which maintains them._ In progress.  We plan to create DOIs at the Instrument Working Group level.  We are working with EVDC.
+
+***
 
 
+**Name of Data Centre/Network:** World Data Centre for Aerosol (https://www.gaw-wdca.org/)
+World Data Centre for Reactive Gases (https://www.gaw-wdcrg.org/)
 
 
+**Are DOIs or PIDs implemented in your Centre or Network?**
+
+_If Yes, Please provide a description and example of what is implemented and name of the organization which maintains them._ DOIs are presently being implemented in WDCA / WDCRG. PIDs are scheduled for implementation beginning in late fall 2020.
+
+
+DOIs are implemented with a primary granularity of one per homogeneous time series per station and instrument. DOIs registrar is Unit – ​the Norwegian Directorate​ for ICT and Joint Services ​in Higher Education & Research​​.
+
+PIDs will use a handle approach. The central provider will be ePIC (https://www.pidconsortium.net).
 
 
