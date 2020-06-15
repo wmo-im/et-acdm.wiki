@@ -1,4 +1,4 @@
-**Name of Data Centre/Network:** World Ozone and Ultraviolet Radiation Data Centre (https://woudc.org)
+**Name of Data Centre/Network:** World Ozone and Ultraviolet Radiation Data Centre (https://woudc.org) by Tom Kralidis
 
 
 **Are DOIs or PIDs implemented in your Centre or Network?**
@@ -18,7 +18,7 @@ DOIs are further implemented in WOUDC discovery metadata.  An example can be fou
 [4] https://geo.woudc.org/def/data/ozone/total-column-ozone/totalozone?schema=doi
 
 ***
-**Name of Data Centre/Network:** World Data Centre for Greenhouse Gases (WDCGG  https://gaw.kishou.go.jp)
+**Name of Data Centre/Network:** World Data Centre for Greenhouse Gases (WDCGG  https://gaw.kishou.go.jp) by Atsuya Kinoshita
 
 **Are DOIs or PIDs implemented in your Centre or Network?** 
 
@@ -76,7 +76,7 @@ We have been asked by the contributor, "Do DOI be given to submitted data?".  Al
 
 ***
 
-**Name of Data Centre/Network:** Atmospheric Science Data Center (ASDC) – one of NASA DAACs (Distributed Active Archive Centers)
+**Name of Data Centre/Network:** Atmospheric Science Data Center (ASDC) – one of NASA DAACs (Distributed Active Archive Centers) by Makhan Virdi
 
 **Are DOIs or PIDs implemented in your Centre or Network?** 
 
@@ -121,13 +121,15 @@ _If Yes, Please provide a description and example of what is implemented and nam
 ***
 
 
-**Name of Data Centre/Network:** World Data Centre for Aerosol (https://www.gaw-wdca.org/)
-World Data Centre for Reactive Gases (https://www.gaw-wdcrg.org/)
+**Name of Data Centre/Network:** by Markus Fiebig
+* **Name of Data Centre/Network: World Data Centre for Aerosol** (https://www.gaw-wdca.org/)
+* **Name of Data Centre/Network: World Data Centre for Reactive Gases** (https://www.gaw-wdcrg.org/)
 
 
 **Are DOIs or PIDs implemented in your Centre or Network?**
 
-_If Yes, Please provide a description and example of what is implemented and name of the organization which maintains them._ DOIs are presently being implemented in WDCA / WDCRG. PIDs are scheduled for implementation beginning in late fall 2020.
+_If Yes, Please provide a description and example of what is implemented and name of the organization which maintains them._
+DOIs are presently being implemented in WDCA / WDCRG. PIDs are scheduled for implementation beginning in late fall 2020.
 
 
 DOIs are implemented with a primary granularity of one per homogeneous time series per station and instrument. DOIs registrar is Unit – ​the Norwegian Directorate​ for ICT and Joint Services ​in Higher Education & Research​​.
