@@ -1,6 +1,6 @@
 <table>
 <th>
-<td>header</td>
+<td>[header](google.com)</td>
 </th>
 <tr>
 <td>cell</td>
