@@ -1,6 +1,6 @@
 **Teleconference via Teams**
 
-14:00 -16:00 CEST 7 July 2020
+14:00 -16:00 CEST 
 
 **Agenda**
 
