@@ -1,0 +1,54 @@
+## **Agenda**
+
+1. Welcome and acceptance proposed Agenda (Jörg 5’)
+
+2. Approval of minutes from the meeting on 11 March and 11 June – corrections, comments (Jörg 5’)
+
+3. Status of survey on Data quality control practices implemented by GAW World Data Centres and Contributing Networks (Claudia, 20’)
+
+4. Report on progress, issues and challenges for aligning MD with WIGOS in OSCAR (all, 70’ ) 
+
+_**WDC**_
+
+**WDCPC:** Christopher Lehmann, WDCPC Status Update
+
+**WDCA/WDCRG:** Markus Fiebig, Connecting WDCA/WDCRG to WIGOS&OSCAR: Lessons and Issues 
+
+**WOUDC:** Tom Kralidis
+
+**WDCGG:** Atsuya Kinoshita
+
+**WRDC:** Anatoly Tzevtkov  
+
+
+_**Contributing Networks**_
+
+Summary of provided updates: Drasko Vasiljevic 
+
+Individual presentations: 
+
+* Dietrich Feist, TCCON Current Status of metadata in OSCAR
+
+* Keiichi Sato, Current status of preparing MD at EANET
+
+* Tomoaki Nisizawa, Current Status of WIGOS MD alignment in SKYNET 
+
+* Gao Chen, Metadata Collection for Field Studies
+
+* Eduardo Landulfo, LALINET
+
+* Judd Welton, Update on MPLNET WMDR XML Files action item, and relation to GALION and other contributing networks
+
+
+
+5. Next meeting (Jörg 5’)
+
+**Excused:** 
+
+Anatoly Tzvetkov
+
+Debra Kollonige 
+
+Ryan Stauffer 
+
+Kjetil Tørseth 
