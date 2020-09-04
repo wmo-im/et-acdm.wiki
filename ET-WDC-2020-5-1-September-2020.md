@@ -27,7 +27,7 @@ Summary of provided updates: Drasko Vasiljevic
 
 Individual presentations: 
 
-* Dietrich Feist, TCCON Current Status of metadata in OSCAR
+* Dietrich Feist, [TCCON Current Status of metadata in OSCAR](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/dfeist_TCCON_OSCAR.pdf)
 
 * Keiichi Sato, [Current status of preparing MD at EANET](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Current%20status%20of%20preparing%20metadata%20at%20EANET%20sites.pdf)
 
