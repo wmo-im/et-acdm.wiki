@@ -33,7 +33,7 @@ Individual presentations:
 
 * Tomoaki Nisizawa, Current Status of WIGOS MD alignment in SKYNET 
 
-* Gao Chen, Metadata Collection for Field Studies
+* Gao Chen, [Metadata collection for Field Studies](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Metadata%20and%20Field%20Observations.pdf)
 
 * Eduardo Landulfo, LALINET
 
