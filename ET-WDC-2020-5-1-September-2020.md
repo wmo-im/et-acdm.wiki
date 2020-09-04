@@ -31,7 +31,7 @@ Individual presentations:
 
 * Keiichi Sato, [Current status of preparing MD at EANET](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Current%20status%20of%20preparing%20metadata%20at%20EANET%20sites.pdf)
 
-* Tomoaki Nisizawa, Current Status of WIGOS MD alignment in SKYNET 
+* Tomoaki Nisizawa, Current Status of WIGOS MD alignment in [SKYNET](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/2020_9_ET-ACDM_SKYNET.pdf)
 
 * Gao Chen, [Metadata collection for Field Studies](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Metadata%20and%20Field%20Observations.pdf)
 
