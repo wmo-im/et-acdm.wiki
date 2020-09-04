@@ -35,7 +35,7 @@ Individual presentations:
 
 * Gao Chen, [Metadata collection for Field Studies](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Metadata%20and%20Field%20Observations.pdf)
 
-* Eduardo Landulfo, LALINET
+* Eduardo Landulfo, [LALINET](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/LALINET%20NETWORK%20STATUS.pdf)
 
 * Judd Welton, Update on MPLNET [WMDR](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Welton%20WMDR%20Presentation%20August%202020.pdf) XML Files action item, and relation to GALION and other contributing networks
 
