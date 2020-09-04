@@ -10,7 +10,7 @@
 
 _**WDC**_
 
-**WDCPC:** Christopher Lehmann, WDCPC Status Update
+**WDCPC:** Christopher Lehmann, [WDCPC Status Update](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Lehmann-WDCPC-Update-1Sept2020.pdf)
 
 **WDCA/WDCRG:** Markus Fiebig, Connecting WDCA/WDCRG to WIGOS&OSCAR: Lessons and Issues 
 
