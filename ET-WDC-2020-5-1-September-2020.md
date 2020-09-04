@@ -4,7 +4,9 @@
 
 2. Approval of minutes from the meeting on 11 March and 11 June – corrections, comments (Jörg 5’)
 
-3. Status of survey on Data quality control practices implemented by GAW World Data Centres and Contributing Networks (Claudia, 20’)
+3. [Status](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/survey_data_centres.pdf) of [survey](https://forms.office.com/Pages/DesignPage.aspx#Analysis=true&FormId=VL6m6odGxECYJ8BEvY6NPIdPLLVTAZpDreaM8Cxla9lUMkVONDFSRFhLVEpJUjNOUzlJTUw0NzVDMi4u&Token=a35ab93c6ab847328bb23b567e9b502f) on Data quality control practices implemented by GAW World Data Centres and Contributing Networks (Claudia, 20’)
+
+[WRDC QA-QC](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/QC%20WRDC.PDF)
 
 4. Report on progress, issues and challenges for aligning MD with WIGOS in OSCAR (all, 70’ ) 
 
