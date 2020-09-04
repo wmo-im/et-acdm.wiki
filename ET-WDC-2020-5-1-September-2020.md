@@ -23,7 +23,7 @@ _**WDC**_
 
 _**Contributing Networks**_
 
-Summary of provided updates: Drasko Vasiljevic 
+Summary of provided updates: Drasko Vasiljevic ([SHADOZ](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/SHADOZ_Update_Metadata_inOSCAR_1Sept.pdf))
 
 Individual presentations: 
 
