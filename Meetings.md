@@ -1,5 +1,5 @@
 # 2020
-* [ET-WDC 2020-5: ](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-5)
+* [ET-WDC 2020-5: 1 September 2020](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-5)
 * [ET-WDC 2020-4: 7 Jul 2020](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-4)
 * [ET-WDC 2020-3: 11 Jun 2020](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-3)
 * [ET-WDC 2020-2: 28 Apr 2020](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-2)
