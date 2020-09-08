@@ -14,7 +14,7 @@ _**WDC**_
 
 **WDCPC:** Christopher Lehmann, [WDCPC Status Update](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Lehmann-WDCPC-Update-1Sept2020.pdf)
 
-**WDCA/WDCRG:** Markus Fiebig, Connecting WDCA/WDCRG to WIGOS&OSCAR: Lessons and Issues 
+**WDCA/WDCRG:** Markus Fiebig, Connecting [WDCA/WDCRG](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/20200901_GAW_ET-ACDM_telecon_Fiebig.pdf) to WIGOS&OSCAR: Lessons and Issues 
 
 **WOUDC:** Tom Kralidis
 
