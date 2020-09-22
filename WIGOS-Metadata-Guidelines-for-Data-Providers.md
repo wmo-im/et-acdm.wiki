@@ -19,4 +19,6 @@ This document first provides a general introduction to metadata including the fo
 
 ## Use cases and XML examples
 
+## Guides on How to ...
+
 
