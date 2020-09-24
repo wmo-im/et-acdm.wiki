@@ -19,6 +19,6 @@ This document first provides a general introduction to metadata including the fo
 
 ## Use cases and XML examples
 
-## User Guides on How to ...
+## [User Guides on How to ...](https://github.com/wmo-cop/et-wdc/wiki/User-Guides-on-How-to-...)
 
 
