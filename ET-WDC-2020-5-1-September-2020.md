@@ -31,7 +31,7 @@ _**WDC**_
 
 **WDCA/WDCRG:** Markus Fiebig, Connecting [WDCA/WDCRG](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/20200901_GAW_ET-ACDM_telecon_Fiebig.pdf) to WIGOS&OSCAR: Lessons and Issues 
 
-**WOUDC:** Tom Kralidis
+**[WOUDC](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/WOUDC.pdf):** Tom Kralidis
 
 **WDCGG:** Atsuya Kinoshita
 
