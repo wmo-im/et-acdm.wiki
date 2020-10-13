@@ -1,3 +1,18 @@
+# Date and Time
+1 September 2020, 13-15 UTC
+
+# Venue
+Telecon
+
+# Participants
+- 
+## excused
+- Anatoly Tzvetkov
+- Debra Kollonige 
+- Ryan Stauffer 
+- Kjetil Tørseth 
+
+
 ## **Agenda**
 
 1. Welcome and acceptance proposed Agenda (Jörg 5’)
@@ -45,12 +60,7 @@ Individual presentations:
 
 5. Next meeting (Jörg 5’)
 
-**Excused:** 
+# Minutes
+[in preparation, cf. links to presentations above]
 
-Anatoly Tzvetkov
 
-Debra Kollonige 
-
-Ryan Stauffer 
-
-Kjetil Tørseth 
