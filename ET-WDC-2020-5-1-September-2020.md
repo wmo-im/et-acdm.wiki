@@ -5,12 +5,34 @@
 Telecon
 
 # Participants
-- 
-## excused
+
+- Jörg Klausen
+- Judd Welton
+- Alex Vermeulen
+- Markus Fiebig 
+- Tom Kralidis
+- Atsua Kinoshita
+- Gao Chen
+- Nate James
+- Valerie Dixon
+- Judd Welton
+- Christopher Lehmann
+- Drasko Vasiljevic 
+- Tomoaki Nisizawa
+- Eduardo Landulfo
+- Keiichi Sato
+- Claudia Volosciuk
+- Dietrich Feist
+- Jeannette Wild
+- Stoyka Netcheva (Rapporteur)
+
+
+## Excused
 - Anatoly Tzvetkov
 - Debra Kollonige 
 - Ryan Stauffer 
 - Kjetil Tørseth 
+- Enrico Fucile 
 
 
 ## **Agenda**
