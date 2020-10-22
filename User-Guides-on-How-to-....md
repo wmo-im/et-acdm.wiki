@@ -65,13 +65,13 @@ NB 2: For more info go to Read.me in Github (see above)
 
 1) from pyoscar import OSCARClient
 2) client = OSCARClient()
-#client = OSCARClient(api_token='your token, env='prod')
-#(NB: default prod is test database set to DEPL)
-client = OSCARClient(api_token='your token’)
-# Running script in a directory where your xml file(s) are:
+3) #client = OSCARClient(api_token='your token, env='prod')
+4) #(NB: default prod is test database set to DEPL)
+5) client = OSCARClient(api_token='your token’)
+6) # Running script in a directory where your xml file(s) are:
 
-for filenm in os.listdir(os.getcwd()):
-    if filenm.endswith(".xml"):
-            with open(filenm) as fh:
-            data = fh.read()
-            response = client.upload(data)
+7) for filenm in os.listdir(os.getcwd()):
+8)    if filenm.endswith(".xml"):
+9)            with open(filenm) as fh:
+10)           data = fh.read()
+11)           response = client.upload(data)
