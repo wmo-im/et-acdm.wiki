@@ -68,7 +68,7 @@ NB 2: For more info go to Read.me in Github (see above)
 3) #client = OSCARClient(api_token='your token, env='prod')
 4) #(NB: default prod is test database set to DEPL)
 5) client = OSCARClient(api_token='your token’)
-6) # Running script in a directory where your xml file(s) are:
+6) #Running script in a directory where your xml file(s) are:
 
 7) for filenm in os.listdir(os.getcwd()):
 8)    if filenm.endswith(".xml"):
