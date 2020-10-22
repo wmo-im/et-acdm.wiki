@@ -1,10 +1,12 @@
 A Collection of Useful Info for the OSCAR MetaData Understanding and Handling 
 
 # Personal Notes: Steps Taken During Environment Setup and Use of Timo’s MD Handling Examples
+
 Examples can be found: https://github.com/kurt-hectic/wmo-api-webinar.git
 
-1.	Download and Install Anaconda (I have done it earlier; I can use Anaconda Navigator choosing it form start and search)  
+## Setup
 
+1.	Download and Install Anaconda 
 2.	Download and Install GIT (With Timo’s guidance I have done it; I do not know where exactly it is):
 
 -	Searching for GIT, I find GIT CMD App, GIT GUI and GIT Bash
@@ -14,14 +16,16 @@ Examples can be found: https://github.com/kurt-hectic/wmo-api-webinar.git
 -	I do not have Github.
 
 3.	Cloning Timo’s setup:
+
 -	Go https://github.com/kurt-hectic/wmo-api-webinar/ and choose Clone or Download and then either Open in Desktop or Download ZIP options (I may have done both). And it was stored in my Documents.
-Anyhow, in doing so I created 1 or more wmo-api-webinar copies in Documents, which later we got rid of (do not know when exactly in this process)
+Anyhow, in doing so I created 1 or more wmo-api-webinar copies in my Documents, which later I got rid of (do not know when exactly in this process)
 Back to CMD Terminal, cd to Documents/wmo-api-webinar/master and execute pip install -r requirements.txt (to get libs and it worked)
-While in the Documents/wmo-api-webinar/master dir, tried executing git remote and it failed. It may be at this stage we got rid of the multiple dirs..
-We cd Documents, 
-We now went for HTTPS cloning (?)  (link: https://github.com/kurt-hectic/wmo-api-webinar.git). That is the 3rd option.
+While in the Documents/wmo-api-webinar/master dir, tried executing git remote and it failed. It may be at this stage I got rid of the multiple dirs..
+Cd to Documents, 
+-       I now went for HTTPS cloning (?)  (link: https://github.com/kurt-hectic/wmo-api-webinar.git). That is the 3rd option.
 On the CMD line execute:  git clone https://github.com/kurt-hectic/wmo-api-webinar.git
 and sub directory Documents/wmo-api-webinar was created. All Timo’s staff is there.
+
 4.	Tips:
 -	To update my version from Timo’s use: git pull
 -	To get (newer) development version as it was needed to run Example #4
