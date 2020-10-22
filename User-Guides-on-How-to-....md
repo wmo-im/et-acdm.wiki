@@ -25,7 +25,7 @@ Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface/#/
 5) “Copy and Paste” modified XML into the Dialog Box
 6) Click “Submit XML” 
 
-## Manual XML MetaData Upload 
+## Manual XML Metadata Upload 
 
 1) “Create” XML MD 
 2) OSCAR Login->”Management”->”XML Submission” 
@@ -34,52 +34,52 @@ Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface/#/
 
 # Quick Reference on How to use Open Source Software to Upload WIGOS Compliant XML MD into the OSCAR DB
 
-PYOSCAR (https://github.com/wmo-cop/pyoscar)
+pyoscar (https://github.com/wmo-cop/pyoscar)
 Acknowledgment and Credit to: Tom Kralidis
 
-Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface/#/ 
+Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface
 
 ## One Off General Setup:
 
 1) Download and Install Anaconda
 2) Start Anaconda Navigator
 3) Choose CMD PROMPT
-4) pip install pyoscar
+4) `pip install pyoscar`
 5) Create an OSCAR Account (Login Details) - if not already done
-6) Create and Save Token (OSCAR Login->”Management”->”Mange Machine Access”->”Generate Token”) - If not already done
+6) Create and Save Token (OSCAR Login->”Management”->”Manage Machine Access”->”Generate Token”) - If not already done
 
 ## XML MetaData Upload Using Single Command from CMD PROMT Line:
 
 1) Start Anaconda Navigator
 2) From Navigator Choose CMD PROMPT
-3) pyoscar upload -x /Your/Path/to/wmdr.xml -at YOUR_API_TOKEN
+3) `pyoscar upload -x /your/path/to/wmdr.xml -at YOUR_API_TOKEN`
 
-NB 1: By default, the OSCAR database used is test database (DEPL) 
-NB 2: For more info go to Read.me in Github (see above)
+NB 1: By default, the OSCAR database used is test database (`depl`) 
+NB 2: For more info go to [README.md](https://github.com/wmo-cop/pyoscar/blob/master/README.md)
 
-## XML MetaData Upload Using API (python script):
+## XML Metadata Upload Using API (python script):
 
 1) Start Anaconda Navigator
 2) From Navigator Choose Spyder
 
 ### In your script:
 
-1) from pyoscar import OSCARClient
-2) client = OSCARClient()
-3) #client = OSCARClient(api_token='your token, env='prod')
-4) #(NB: default prod is test database set to DEPL)
-5) client = OSCARClient(api_token='your token’)
-6) #Running script in a directory where your xml file(s) are:
+```python
+from pyoscar import OSCARClient
+# (note: default OSCAR environment is `depl`
+client = OSCARClient(api_token='your token’)
 
-7) for filenm in os.listdir(os.getcwd()):
-8)    if filenm.endswith(".xml"):
-9)       with open(filenm) as fh:
-10)        data = fh.read()
-11)        response = client.upload(data)
+# Running script in a directory where your xml file(s) are:
 
-# Quick Reference on How to Use Open Source Software to Convert YAML Format MetaData to WIGOS Compliant XML MetaData Format
+for filenm in os.listdir(os.getcwd()):
+    if filenm.endswith(".xml"):
+        with open(filenm) as fh:
+            data = fh.read()
+            response = client.upload(data)
+```
+# Quick Reference on How to Use Open Source Software to Convert YAML Format Metadata to WIGOS Compliant XML Metadata Format
 
-PYGEOMETA (htt https://github.com/geopython/pygeometa)
+pygeometa (https://github.com/geopython/pygeometa)
 Acknowledgment and Credit to: Tom Kralidis
  
 ## One Off General Setup
@@ -87,14 +87,14 @@ Acknowledgment and Credit to: Tom Kralidis
 1) Download and Install Anaconda
 2) Start Anaconda Navigator
 3) Choose CMD PROMPT
-4) pip install pygeometa
+4) `pip install pygeometa`
 
-## YMAL to XML MetaData Conversion Using Single Command
+## YAML to XML Metadata Conversion Using Single Command
 
 1) Start Anaconda Navigator
 2) From Navigator Choose CMD PROMPT
-3) pygeometa generate-metadata --mcf=/your/path/to/file.yml --schema_local=wmo-wigos --output=some_file.xml
-NB: For more details go to Read.me in Github (see above)
+3) `pygeometa generate-metadata --mcf=/your/path/to/file.yml --schema_local=wmo-wigos --output=some_file.xml`
+NB 2: For more info go to [README.md](https://github.com/geopython/pygeometa/blob/master/README.md)
 
 ## YMAL to XML MetaData Conversion using API (python script)
 
@@ -103,10 +103,12 @@ NB: For more details go to Read.me in Github (see above)
 
 ### In your script in a directory where your ymal file(s) are:
 
-1) from pygeometa.core import render_template
-2) for filenm in os.listdir(os.getcwd()):
-3)       if filenm.endswith(".yml"):
-4)         xml_string = render_template('filenm', schema='wmo-wigos')
-5)         with open('output.xml', 'w') as ff:
-6)           ff.write(xml_string)
+```python
+from pygeometa.core import render_template
 
+for filenm in os.listdir(os.getcwd()):
+    if filenm.endswith(".yml"):
+        xml_string = render_template('filenm', schema='wmo-wigos')
+        with open('output.xml', 'w') as ff:
+            ff.write(xml_string)
+```
