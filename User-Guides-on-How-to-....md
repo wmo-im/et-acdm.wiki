@@ -43,7 +43,7 @@ Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface/#/
 2) Start Anaconda Navigator
 3) Choose CMD PROMPT
 4) pip install pyoscar
-5 Create an OSCAR Account (Login Details) - if not already done
+5) Create an OSCAR Account (Login Details) - if not already done
 6) Create and Save Token (OSCAR Login->”Management”->”Mange Machine Access”->”Generate Token”) - If not already done
 
 ## XML MetaData Upload Using Single Command from CMD PROMT Line:
@@ -61,8 +61,8 @@ NB 2: For more info go to Read.me in Github (see above)
 2) From Navigator Choose Spyder
 3) In your script:
 
-from pyoscar import OSCARClient
-client = OSCARClient()
+3.1.1) from pyoscar import OSCARClient
+3.1.2) client = OSCARClient()
 #client = OSCARClient(api_token='your token, env='prod')
 #(NB: default prod is test database set to DEPL)
 client = OSCARClient(api_token='your token’)
