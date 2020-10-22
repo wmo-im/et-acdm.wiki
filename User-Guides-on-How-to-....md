@@ -8,7 +8,7 @@ Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface/#/
 
 1) Create OSCAR account (login details) - if not already done
 
-### “Edit and Save” Station Details 
+## “Edit and Save” Station Details 
 
 1) OSCAR Login
 2) Use OSCAR search mechanism to retrieve station’s details and display it on the screen
@@ -16,7 +16,7 @@ Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface/#/
 4) Modify what you see on the screen 
 5) Choose “Save” 
 
-### “Download, Edit, Copy, Paste, Submit” of an Existing Station XML
+## “Download, Edit, Copy, Paste, Submit” of an Existing Station XML
 
 1) Use OSCAR search mechanism to retrieve a station MD details 
 2) Choose “Download” the XML
@@ -25,7 +25,7 @@ Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface/#/
 5) “Copy and Paste” modified XML into the Dialog Box
 6) Click “Submit XML” 
 
-### Manual XML MetaData Upload 
+## Manual XML MetaData Upload 
 1) “Create” XML MD 
 2) OSCAR Login->”Management”->”XML Submission” 
 3) In the Dialog Box “Copy and Paste” your XML MD
