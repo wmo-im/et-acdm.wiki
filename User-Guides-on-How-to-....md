@@ -100,12 +100,12 @@ NB: For more details go to Read.me in Github (see above)
 1) Start Anaconda Navigator
 2) From Navigator Choose Spyder
 3) Your script 
-# Run your script in a directory where your ymal file(s) are
+#Run your script in a directory where your ymal file(s) are
 
-from pygeometa.core import render_template
-for filenm in os.listdir(os.getcwd()):
-       if filenm.endswith(".yml"):
-         xml_string = render_template('filenm', schema='wmo-wigos')
-         with open('output.xml', 'w') as ff:
-           ff.write(xml_string)
+1) from pygeometa.core import render_template
+2) for filenm in os.listdir(os.getcwd()):
+3)       if filenm.endswith(".yml"):
+4)         xml_string = render_template('filenm', schema='wmo-wigos')
+5)         with open('output.xml', 'w') as ff:
+6)           ff.write(xml_string)
 
