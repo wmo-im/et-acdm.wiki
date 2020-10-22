@@ -30,3 +30,44 @@ Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface/#/
 2) OSCAR Login->”Management”->”XML Submission” 
 3) In the Dialog Box “Copy and Paste” your XML MD
 4) Click “Submit XML”
+
+# Quick Reference on How to use Open Source Software to Upload WIGOS Compliant XML MD into the OSCAR DB
+
+PYOSCAR (https://github.com/wmo-cop/pyoscar)
+Acknowledgment and Credit to: Tom Kralidis
+
+Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface/#/ 
+
+## One Off General Setup:
+1) Download and Install Anaconda
+2) Start Anaconda Navigator
+3) Choose CMD PROMPT
+4) pip install pyoscar
+5 Create an OSCAR Account (Login Details) - if not already done
+6) Create and Save Token (OSCAR Login->”Management”->”Mange Machine Access”->”Generate Token”) - If not already done
+
+## XML MetaData Upload Using Single Command from CMD PROMT Line:
+
+1) Start Anaconda Navigator
+2) From Navigator Choose CMD PROMPT
+3) pyoscar upload -x /Your/Path/to/wmdr.xml -at YOUR_API_TOKEN
+NB 1: By default, the OSCAR database used is test database (DEPL) 
+NB 2: For more info go to Read.me in Github (see above)
+
+## XML MetaData Upload Using API (python script):
+
+1) Start Anaconda Navigator
+2) From Navigator Choose Spyder
+3) In your script 
+from pyoscar import OSCARClient
+client = OSCARClient()
+#client = OSCARClient(api_token='your token, env='prod')
+#(NB: default prod is test database set to DEPL)
+client = OSCARClient(api_token='your token’)
+# Running script in a directory where your xml file(s) are:
+
+for filenm in os.listdir(os.getcwd()):
+    if filenm.endswith(".xml"):
+            with open(filenm) as fh:
+            data = fh.read()
+            response = client.upload(data)
