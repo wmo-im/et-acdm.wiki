@@ -4,7 +4,7 @@ A collection of "How to do" documents to help users with MetaData uploading into
 
 Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface/#/ 
 
-## OSCAR Account (One Off)
+## OSCAR Account Setup (One Off)
 
 1) Create OSCAR account (login details) - if not already done
 
@@ -26,6 +26,7 @@ Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface/#/
 6) Click “Submit XML” 
 
 ## Manual XML MetaData Upload 
+
 1) “Create” XML MD 
 2) OSCAR Login->”Management”->”XML Submission” 
 3) In the Dialog Box “Copy and Paste” your XML MD
@@ -99,8 +100,8 @@ NB: For more details go to Read.me in Github (see above)
 
 1) Start Anaconda Navigator
 2) From Navigator Choose Spyder
-3) Running script in a directory where your xml file(s) are:  
 
+### In your script in a directory where your ymal file(s) are:
 
 1) from pygeometa.core import render_template
 2) for filenm in os.listdir(os.getcwd()):
