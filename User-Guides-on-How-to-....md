@@ -2,7 +2,7 @@ A collection of "How to do" documents to help users with MetaData uploading into
 
 # Quick Reference on How to Manually Modify/Create and Upload XML MD into the OSCAR DB
 
-Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface/#/ 
+Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface
 
 ## OSCAR Account Setup (One Off)
 
@@ -66,7 +66,7 @@ NB 2: For more info go to [README.md](https://github.com/wmo-cop/pyoscar/blob/ma
 
 ```python
 from pyoscar import OSCARClient
-# (note: default OSCAR environment is `depl`
+# (note: default OSCAR environment is `depl`)
 client = OSCARClient(api_token='your token’)
 
 # Running script in a directory where your xml file(s) are:
