@@ -72,6 +72,6 @@ NB 2: For more info go to Read.me in Github (see above)
 
 7) for filenm in os.listdir(os.getcwd()):
 8)    if filenm.endswith(".xml"):
-9)            with open(filenm) as fh:
-10)           data = fh.read()
-11)           response = client.upload(data)
+9)       with open(filenm) as fh:
+10)      data = fh.read()
+11)      response = client.upload(data)
