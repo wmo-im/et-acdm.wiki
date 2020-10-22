@@ -39,6 +39,7 @@ Acknowledgment and Credit to: Tom Kralidis
 Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface/#/ 
 
 ## One Off General Setup:
+
 1) Download and Install Anaconda
 2) Start Anaconda Navigator
 3) Choose CMD PROMPT
@@ -59,10 +60,11 @@ NB 2: For more info go to Read.me in Github (see above)
 
 1) Start Anaconda Navigator
 2) From Navigator Choose Spyder
-3) In your script:
 
-3.1.1) from pyoscar import OSCARClient
-3.1.2) client = OSCARClient()
+### In your script:
+
+1) from pyoscar import OSCARClient
+2) client = OSCARClient()
 #client = OSCARClient(api_token='your token, env='prod')
 #(NB: default prod is test database set to DEPL)
 client = OSCARClient(api_token='your token’)
