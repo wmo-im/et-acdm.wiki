@@ -31,10 +31,11 @@ and sub directory Documents/wmo-api-webinar was created. All Timo’s staff is t
 -	To get (newer) development version as it was needed to run Example #4
 pip install git+git://github.com/kurt-hectic/oscar-client.git@develop
 -	
+## Running (Emulating) Timo's Examples
 
-5.	Launched ANACONDA Navigator and via Environments>base(root) started Jupyter Notebook. Navigated to Documents/wmo-api-webinar where I could see Timo’s files and examples. 
+1.	Launched ANACONDA Navigator and via Environments>base(root) started Jupyter Notebook. Navigated to Documents/wmo-api-webinar where I could see Timo’s files and examples. 
 
-6.	Running Timo’s Examples (I created Token earlier via OSCAR):
+2.	Running Timo’s Examples (I created Token earlier via OSCAR):
 
 -	Example #0 (Simple API upload): executed cell by cell and it worked (see output below):
 
