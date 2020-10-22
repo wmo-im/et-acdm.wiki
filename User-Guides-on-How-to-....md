@@ -51,6 +51,7 @@ Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface/#/
 1) Start Anaconda Navigator
 2) From Navigator Choose CMD PROMPT
 3) pyoscar upload -x /Your/Path/to/wmdr.xml -at YOUR_API_TOKEN
+
 NB 1: By default, the OSCAR database used is test database (DEPL) 
 NB 2: For more info go to Read.me in Github (see above)
 
@@ -58,7 +59,8 @@ NB 2: For more info go to Read.me in Github (see above)
 
 1) Start Anaconda Navigator
 2) From Navigator Choose Spyder
-3) In your script 
+3) In your script:
+
 from pyoscar import OSCARClient
 client = OSCARClient()
 #client = OSCARClient(api_token='your token, env='prod')
