@@ -83,23 +83,23 @@ Acknowledgment and Credit to: Tom Kralidis
  
 ## One Off General Setup
 
-1 Download and Install Anaconda
-2 Start Anaconda Navigator
-3 Choose CMD PROMPT
-4 pip install pygeometa
+1) Download and Install Anaconda
+2) Start Anaconda Navigator
+3) Choose CMD PROMPT
+4) pip install pygeometa
 
 ## YMAL to XML MetaData Conversion Using Single Command
 
-1 Start Anaconda Navigator
-2 From Navigator Choose CMD PROMPT
-3 pygeometa generate-metadata --mcf=/your/path/to/file.yml --schema_local=wmo-wigos --output=some_file.xml
+1) Start Anaconda Navigator
+2) From Navigator Choose CMD PROMPT
+3) pygeometa generate-metadata --mcf=/your/path/to/file.yml --schema_local=wmo-wigos --output=some_file.xml
 NB: For more details go to Read.me in Github (see above)
 
 ## YMAL to XML MetaData Conversion using API (python script)
 
-1 Start Anaconda Navigator
-2 From Navigator Choose Spyder
-3 Your script 
+1) Start Anaconda Navigator
+2) From Navigator Choose Spyder
+3) Your script 
 # Run your script in a directory where your ymal file(s) are
 
 from pygeometa.core import render_template
