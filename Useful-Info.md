@@ -22,19 +22,19 @@ WMO (Timo's) examples are in GitHub can be found: https://github.com/kurt-hectic
 
 3. Cloning Timo’s setup:
 
-- Go https://github.com/kurt-hectic/wmo-api-webinar/ and choose Clone or Download and then either Open in Desktop or Download ZIP options (I may have done both). And it was stored in my Documents.
-Anyhow, in doing so I created 1 or more wmo-api-webinar copies in my Documents, which later I got rid of (do not know when exactly in this process)
+- Go https://github.com/kurt-hectic/wmo-api-webinar/ and choose **Clone** or **Download** and then either **Open** in **Desktop** or **Download ZIP** options (I may have done both). And it was stored in my Documents.
+Anyhow, in doing so I created 1 or more **wmo-api-webinar** copies in my Documents, which later I got rid of (do not know when exactly in this process)
 Back to CMD Terminal, cd to Documents/wmo-api-webinar/master and execute **pip install -r requirements.txt** (to get libs and it worked).
 While in the Documents/wmo-api-webinar/master dir, tried executing git remote and it failed. It may be at this stage I got rid of the multiple dirs..
 - Cd to Documents, 
 - I now went for HTTPS cloning (?)  (link: https://github.com/kurt-hectic/wmo-api-webinar.git). That is the 3rd option.
-On the CMD line execute:  git clone https://github.com/kurt-hectic/wmo-api-webinar.git
+On the CMD line execute:  **git clone https://github.com/kurt-hectic/wmo-api-webinar.git**
 and sub directory Documents/wmo-api-webinar was created. All Timo’s staff is there.
 
 4. Tips:
-- To update my version from Timo’s use: git pull
+- To update my version from Timo’s use: **git pull**
 - To get (newer) development version as it was needed to run Example #4
-pip install git+git://github.com/kurt-hectic/oscar-client.git@develop
+**pip install git+git://github.com/kurt-hectic/oscar-client.git@develop**
 -	
 ## Running (Emulating) Timo's Examples
 
@@ -132,7 +132,7 @@ The SKYNET is a ground-based radiation observation network dedicated to aerosol-
 
 ## WMO Integrated Observing System (WIGOS): https://community.wmo.int/activity-areas/wigos
 
-In particular expanding "WIGOS Tools" and "Capacity Development"  
+And expand an appropriate section, in particular "WIGOS Tools" and "Capacity Development"  
 
 
 
