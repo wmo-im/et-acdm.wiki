@@ -141,6 +141,100 @@ And expand an appropriate section, in particular "WIGOS Tools" and "Capacity Dev
 
 -----------------------------------------------------------------------------------------------------------------------------------
 
+| ---- | --- | --- |
+| Sq No | WDC\CDC | Replay |
+| ---- | --- | --- |
+
+1 |	WDCGG	Dear Drasko-san 
+
+I am sorry for the very delay in responding you. But the reorganization of JMA took place on October 1, and the work has been delayed due to response. 
+In addition, JMA will relocate in about two months. 
+
+We appreciate your patience as the work might take some time. 
+
+2	WRDC	No
+3/4	WDCA/WDCRG	No
+5	WOUDC	Hi Drasko: for WOUDC, we are still working on outputting WIGOS metadata with observations, and are at
+the stage of forming the WIGOS metadata output.
+ 
+Tom
+
+6 	WDCPC	No
+7 	SHADOZ	Dear Drasko,
+ 
+Apologies for not responding sooner to your emails, but I’ve had several other deadlines for SHADOZ recently. 
+ 
+At the end of this week, I can respond to the survey that you previously sent if you’d still like that.  Also, I do plan to carry on with doing a text edit on a station metadata file at the end of this week.  I’d like to pass along to you perhaps for checking.
+ 
+If I run in to any problems, I will let you know.
+ 
+Thanks for checking in with me.
+ 
+Debra.
+
+8	NDACC	Hi Drasko,
+ 
+I have been busy partially due to ET-ACMQ meeting.  I plan to transfer Judd’s code to a spreadsheet and start to fill the entries.  I will let you know where I run into issues.
+I will try to send you something by this Friday.
+ 
+Sorry!
+ 
+Gao
+
+9 	MPLNET	Drasko
+ 
+As of August 2020, I was able to develop a metadata template in json format that contains my MPLNET metadata relevant to OSCAR. This template is used as input to a program I wrote in IDL that converts the json information into a WIGOS XML file. I also have IDL based code that is capable of uploading the XML file to OSCAR using their API.
+ 
+Problems:
+1.	There remains an issue dealing with timePeriod elements in the observations. I documented this during our last telecon. There were numerous other related issues that have been resolved. While this lingering issue may seem minor, it still results in inaccurate/confusing changes to the OSCAR data base if my XML files were uploaded. This problem needs to be fixed by the OSCAR team before I can upload any files. I have been waiting to hear.
+2.	I have also documented numerous problems with the mapping of OSCAR requirements (from RRR) to the code lists used within OSCAR. In addition, there are problems with some of the requirements and code lists on their own. Most of the problems I’ve reported have not been addressed, and others seem to have begun being addressed but I have no idea of the status. These are serious issues that affect the quality and utility of the information in OSCAR.
+3.	Over the summer, I was informed that the OSCAR system was being upgraded to a new version/release. I have not been provided any details of the new release and what is different, how it works, etc… The only thing I was told was that the use of gml IDs was being greatly expanded. This requires that I do extensive editing of my IDL XML code to accommodate the new system. I cannot do this without information on the new system. I do not even know if the new system is operational yet. Given the amount of work I had already put into figuring out OSCAR/WIGOS and making the code/programs (5-6 months), I am not willing to put more time into another edit of my code until the OSCAR team can stabilize their system and fix the various issues I’ve already raised.
+ 
+General Comment:
+If the validity and usefulness of the OSCAR database is important to the GAW program, then serious attention to these issues is required from GAW leadership. The MeteoSwiss answer seems to be to have myself and other experienced external users act as advisors and helpers for other groups to import and maintain their data. MeteoSwiss built and operates OSCAR. This is their job, not mine. I’m not funded to do this. As head of a GAW contributing network, I’m asked to provide my metadata to OSCAR. That is the only reason I’ve put so much time into this effort. I will not put more time into chasing down internal OSCAR problems and trying to fix them. Again, this is MeteoSwiss job. At this point, I would recommend that no contributing network spend time trying to update OSCAR until it actually works (and using it is much easier).
+ 
+Thanks,
+ 
+— Judd
+
+10	LALINET	Hi Drasko,
+ 
+After contacting Judd Welton, I have learned from him how to start the xml submission process and me and Alex will try to upload the network station metadata in following 2 months.
+My best regards
+Eduardo Landulfo
+
+11	INDAAF	Dear Oscar
+To be honnest I am worried about this task beacuse a lack of time.
+However, I have well understood the importance of such an issue as I have attend the conference of G. Carmichael on the new GAW WMO structuration and I am also nomminated in the SAG TAD as well as in the steering committee of the service MMF TAD, and I am aware about the importance of global database. And I had these previous weeks important tasks in this context.
+Be sure that as soon as possible, I will involve someone of the INDAAF project in this task. I really think to begin this job in two weeks with G. ossohou as soon as he finished the resubmission of a paper.
+At that time, it will be possible that we need to contact you to remember how to enter in the OSCAR database and perhaps to help in modification process.
+The INDAAF project represents a regional network and a quite small number of permanent people, so I hope that you understand this delay.
+Regards
+Corinne
+12 	CASTNET	Hi Drasko,
+ 
+Sorry for the delay in emailing you. I was able to create an xml file using the manual method (clicking through the different options for 1 site). I was going to use that to try to create a batch file from the information we have in our database for all sites, but I’ve just been really busy. I have brought my colleague, Tim Sharac, in to help. We will keep this on the to-do list and let you know as we start working on this if we have any questions.
+ 
+Melissa
+
+13	TCCON	No
+14	CAPMON	No
+15 	EANET	No
+16 	SKYNET	Dear Drasko,
+cc. Dr. Nishizawa,
+
+I think we already submitted the query answer by Dr. Nishizawa of ISDC.
+
+terry
+
+17 	ICOS	No
+18	IMPROVE	Hi Drasko,
+ 
+Derek is beginning to update the metadata from the IMPROVE optical monitoring network in the OSCAR database.  However, he is finding it very time consuming and we are not sure when it will be completed.
+ 
+Regards,
+Bret
+
 
 
 
