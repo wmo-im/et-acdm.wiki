@@ -130,7 +130,7 @@ The SKYNET is a ground-based radiation observation network dedicated to aerosol-
 4. Regular Webinars on OSCAR/Surface and WDQMS (in particular Webinar#1, Webinar#12 and Webinar#13)
 5. Other Relevant Learning Material
 
-## WMO Integrated Observing System (WIGOS: https://community.wmo.int/activity-areas/wigos
+## WMO Integrated Observing System (WIGOS): https://community.wmo.int/activity-areas/wigos
 
 In particular expanding "WIGOS Tools" and "Capacity Development"  
 
