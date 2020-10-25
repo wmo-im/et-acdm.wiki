@@ -1,4 +1,8 @@
 # A Collection of Useful Info for the OSCAR MetaData Understanding and Handling 
+1. Personal (Drasko Vasiljevic) Notes: Steps Taken During Environment Setup and Use of WMO (Timo’s) MD Handling Examples
+2. WDCs and CDCs Contact List
+
+-----------------------------------------------------------------------------------------------------------------------------------
 
 # Personal (Drasko Vasiljevic) Notes: Steps Taken During Environment Setup and Use of WMO (Timo’s) MD Handling Examples
 
