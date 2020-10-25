@@ -1,6 +1,7 @@
 # A Collection of Useful Info for the OSCAR MetaData Understanding and Handling 
 1. Personal (Drasko Vasiljevic) Notes: Steps Taken During Environment Setup and Use of WMO (Timo’s) MD Handling Examples
 2. (Drasko Vasiljevic) WDCs and CDCs Contact List
+3. Useful Links
 
 -----------------------------------------------------------------------------------------------------------------------------------
 
@@ -119,7 +120,19 @@ The SKYNET is a ground-based radiation observation network dedicated to aerosol-
 
 -----------------------------------------------------------------------------------------------------------------------------------
 
+# Useful Links
 
+## WIGOS Learning Portal:  https://etrp.wmo.int/course/view.php?id=146&section=1; with 4 sections:
+
+1. WIGOS General
+2. OSCAR/Surface
+3. WDQMS and RWC
+4. Regular Webinars on OSCAR/Surface and WDQMS (in particular Webinar#1, Webinar#12 and Webinar#13)
+5. Other Relevant Learning Material
+
+## WMO Integrated Observing System (WIGOS: https://community.wmo.int/activity-areas/wigos
+
+In particular expanding "WIGOS Tools" and "Capacity Development"  
 
 
 
