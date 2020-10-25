@@ -1,4 +1,4 @@
-A Collection of Useful Info for the OSCAR MetaData Understanding and Handling 
+# A Collection of Useful Info for the OSCAR MetaData Understanding and Handling 
 
 # Personal (Drasko Vasiljevic) Notes: Steps Taken During Environment Setup and Use of WMO (Timo’s) MD Handling Examples
 
@@ -6,48 +6,48 @@ Examples are in GitHub can be found: https://github.com/kurt-hectic/wmo-api-webi
 
 ## Setup
 
-1.	Download and Install Anaconda 
-2.	Download and Install GIT (With Timo’s guidance I have done it; I do not know where exactly it is), however:
+1. Download and Install Anaconda 
+2. Download and Install GIT (With Timo’s guidance I have done it; I do not know where exactly it is), however:
 
--	Searching on my laptop for GIT, I find GIT CMD App, GIT GUI and GIT Bash
--	Choosing GIT CMD App there are several options: Open (opens CMD terminal C:\Users\drale> and if you type git you get usage: git […..])
--	Choosing “Open File Location” I see the path: Microsoft > Windows > Start Menu> Programs > Git: Git Bash, Git CMD and Git GUI
--	Would like to try Git GUI 
--	I do not have Github.
+- Searching on my laptop for GIT, I find GIT CMD App, GIT GUI and GIT Bash
+- Choosing GIT CMD App there are several options: Open (opens CMD terminal C:\Users\drale> and if you type git you get usage: git […..])
+- Choosing “Open File Location” I see the path: Microsoft > Windows > Start Menu> Programs > Git: Git Bash, Git CMD and Git GUI
+- Would like to try Git GUI 
+- I do not have Github.
 
-3.	Cloning Timo’s setup:
+3. Cloning Timo’s setup:
 
--	Go https://github.com/kurt-hectic/wmo-api-webinar/ and choose Clone or Download and then either Open in Desktop or Download ZIP options (I may have done both). And it was stored in my Documents.
+- Go https://github.com/kurt-hectic/wmo-api-webinar/ and choose Clone or Download and then either Open in Desktop or Download ZIP options (I may have done both). And it was stored in my Documents.
 Anyhow, in doing so I created 1 or more wmo-api-webinar copies in my Documents, which later I got rid of (do not know when exactly in this process)
 Back to CMD Terminal, cd to Documents/wmo-api-webinar/master and execute **pip install -r requirements.txt** (to get libs and it worked).
 While in the Documents/wmo-api-webinar/master dir, tried executing git remote and it failed. It may be at this stage I got rid of the multiple dirs..
--       Cd to Documents, 
--       I now went for HTTPS cloning (?)  (link: https://github.com/kurt-hectic/wmo-api-webinar.git). That is the 3rd option.
+- Cd to Documents, 
+- I now went for HTTPS cloning (?)  (link: https://github.com/kurt-hectic/wmo-api-webinar.git). That is the 3rd option.
 On the CMD line execute:  git clone https://github.com/kurt-hectic/wmo-api-webinar.git
 and sub directory Documents/wmo-api-webinar was created. All Timo’s staff is there.
 
-4.	Tips:
--	To update my version from Timo’s use: git pull
--	To get (newer) development version as it was needed to run Example #4
+4. Tips:
+- To update my version from Timo’s use: git pull
+- To get (newer) development version as it was needed to run Example #4
 pip install git+git://github.com/kurt-hectic/oscar-client.git@develop
 -	
 ## Running (Emulating) Timo's Examples
 
-1.	Launched ANACONDA Navigator and via Environments>base(root) started Jupyter Notebook. Navigated to Documents/wmo-api-webinar where I could see Timo’s files and examples. 
+1. Launched ANACONDA Navigator and via Environments>base(root) started Jupyter Notebook. Navigated to Documents/wmo-api-webinar where I could see Timo’s files and examples. 
 
-2.	Running Timo’s Examples (I created Token earlier via OSCAR):
+2. Running Timo’s Examples (I created Token earlier via OSCAR):
 
--	Example #0 (Simple API upload): executed cell by cell and it worked (see output below):
+-  Example #0 (Simple API upload): executed cell by cell and it worked (see output below):
 
 uploaded ok, but with warnings. new id 47483 log The list below is organized by section header and shows exceptions/issues â if any â that may have resulted from the processing of the XML (NB: Section headers are always displayed). # Facility with identifier "0-20000-0-teststationblog" REF_5: ReferenceType for "facility/programAffiliation/programAffiliation xlink:href" with URL "http://codes.wmo.int/wmdr/GOS2" could not be found. Information for "facility/programAffiliation" is discarded.
 
--	Example #1 (Changed Stations): executed cell by cell and it worked (see output below):
+-  Example #1 (Changed Stations): executed cell by cell and it worked (see output below):
 
 ADAMCLISI was modified on 2020-01-19 00:02:00 ADJUD was modified on 2020-01-19 00:02:00 ALBA IULIA was modified on 2019-01-24 00:12:00 ALEXANDRIA was modified on 2019-01-26 00:09:00 APA NEAGRA was modified on 2020-01-19 00:02:00 ARAD was modified on 2019-01-26 00:09:00 BACAU was modified on 2020-01-19 00:02:00 BACLES was modified on 2020-01-19 00:02:00 BAIA MARE was modified on 2019-01-19 00:12:00 BAILE HERCULANE was modified on 2019-01-26 00:09:00 BAILESTI was modified on 2020-01-19 00:02:00 BAISOARA was modified on 2019-01-19 00:12:00 BALEA LAC was modified on 2019-01-08 00:08:00 BANLOC was modified on 2019-01-19 00:12:00 BARAOLT was modified on 2019-01-19 00:12:00 BARLAD was modified on 2020-01-19 00:02:00 BARNOVA was modified on 2019-01-19 00:12:00
 
--	Example #2 (Re-Create Volume A): Not tried yet.
+-  Example #2 (Re-Create Volume A): Not tried yet.
 
--	Example #3 (Update Stations): While executing cell by cell: it could not find jellyfish lib. Timo suggested piping it (pip install jellyfish) which I did. It continued running but failed at the very end when saving. It looks I do not have authorisation (see below):
+-  Example #3 (Update Stations): While executing cell by cell: it could not find jellyfish lib. Timo suggested piping it (pip install jellyfish) which I did. It continued running but failed at the very end when saving. It looks I do not have authorisation (see below):
 updating station 0-20000-0-10505
 validates ok
 INFO:oscar_lib.oscar_client:Access not granted (401) error
@@ -85,6 +85,7 @@ ImportError: cannot import name 'OscarGUIClient' from oscar_lib' (C:\Users\drale
 
 
 # WDCs and CDCs Contact List
+
 1. WDCGG (Greenhouse Gases)–Tokyo/Japan: Mr KINOSHITA Atsuya;
 a-kinoshita@met.kishou.go.jp
 Additional contact from Lucia (mail 21/4/20 1:26PM):  Keiko Makiyama, makiyama@met.kishou.go.jp 
@@ -101,26 +102,16 @@ Ryan M. Stauffer (QC/QA): ryan.m.stauffer@nasa.gov Jeannette.Wild@noaa.gov
 9. MPLNET (The NASA Micro Pulse Lidar Network)/EARLNET/GALION (GAW Aerosol Lidar Observation Network) Dr Ellsworth Judd Welton (GALION Chair), Ellsworth.J.Welton@nasa.gov
 10. LALINET (ALINE) - Latin America São Paulo- Brazil: Dr Eduardo Landulfo, elandulf@ipen.br ; landulfo@gmail.com
 11. INDAAF - INDAAF (Africa) International Network to study Deposition and Atmospheric: Dr Corinne Gally-Lacaux, lacc@aero.obs-mip.fr , corinne.galy-lacaux@aero.obs-mip.fr
-
-
-
 12. CASTNET (Clean Air Status and Trends Network) – EPA (Environment Protection Agency, HQ Washington DC):  /i at CAMD Puchalski.Melissa@epa.gov
-
- Tel: 202-343-9159
-https://www.epa.gov/castnet
-
+Tel: 202-343-9159; https://www.epa.gov/castnet
 13. TCCON (CO2)- TOTAL CARBON COLUMN OBSERVING NETWORK/CALTEC -  NASA (NDACC-Network for the Detection of Atmospheric Composition Change): Dr Dietrich Feist (TCCON Deputy Chair for Africa & Europe): d.feist@lmu.de
 14. CAPMON - Environment and Climate Change Canada (ECCC): Bill Sukloff: bill.sukloff@canada.ca and Dr Amanda Cole (Boss) amanda.cole@canada.ca
 15. EANET (Acid Deposition Monitoring Network in East Asia): Keiichi Sato, ksato@acap.asia
 private e-mail: vzq13106@nifty.ne.jp
-
 16. SKYNET – International SKYNET Data Center (ISDC):
-The SKYNET is a ground-based radiation observation network dedicated to aerosol-cloud-solar radiation interaction researches: Terry Nakajima,    terry-nkj@nifty.com
-Web site skynet-isdc@skynet-isdc.org
-
+The SKYNET is a ground-based radiation observation network dedicated to aerosol-cloud-solar radiation interaction researches: Terry Nakajima,    terry-nkj@nifty.com; Web site skynet-isdc@skynet-isdc.org
 17. ICOS (Integrated Carbon Observation System)–Lund/Sweden:  Alex Vermuelen (Manager), alex.vermeulen@nateko.lu.se
-18. IMPROVE (AOD-Aerosol Optical Depth) – USA: 
-IMPROVE contact: Dr. Bret Schichtel, Colorado State University, Schichtel@cira.colostate.edu
+18. IMPROVE (AOD-Aerosol Optical Depth) – USA: Dr. Bret Schichtel, Colorado State University, Schichtel@cira.colostate.edu
 
 
 
