@@ -141,16 +141,10 @@ And expand an appropriate section, in particular "WIGOS Tools" and "Capacity Dev
 
 -----------------------------------------------------------------------------------------------------------------------------------
 
-| ---- | --- | --- |
 | Sq No | WDC\CDC | Replay |
 | ---- | --- | --- |
 
-1 |	WDCGG	Dear Drasko-san 
-
-I am sorry for the very delay in responding you. But the reorganization of JMA took place on October 1, and the work has been delayed due to response. 
-In addition, JMA will relocate in about two months. 
-
-We appreciate your patience as the work might take some time. 
+1 | WDCGG | Dear Drasko-san,I am sorry for the very delay in responding you. But the reorganization of JMA took place on October 1, and the work has been delayed due to response. In addition, JMA will relocate in about two months. We appreciate your patience as the work might take some time. | 
 
 2	WRDC	No
 3/4	WDCA/WDCRG	No
