@@ -57,7 +57,7 @@ updating station 0-20000-0-10505
 validates ok
 INFO:oscar_lib.oscar_client:Access not granted (401) error
 INFO:root:uploaded original XML to set gml:id. Status: AUTH_ERROR
----------------------------------------------------------------------------
+
 Exception                                 Traceback (most recent call last)
 <ipython-input-29-fd95dca9b421> in <module>
      21 
