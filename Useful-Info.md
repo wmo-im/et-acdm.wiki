@@ -1,15 +1,15 @@
 A Collection of Useful Info for the OSCAR MetaData Understanding and Handling 
 
-# Personal Notes: Steps Taken During Environment Setup and Use of Timo’s MD Handling Examples
+# Personal (Drasko Vasiljevic) Notes: Steps Taken During Environment Setup and Use of WMO (Timo’s) MD Handling Examples
 
-Examples can be found: https://github.com/kurt-hectic/wmo-api-webinar.git
+Examples are in GitHub can be found: https://github.com/kurt-hectic/wmo-api-webinar.git
 
 ## Setup
 
 1.	Download and Install Anaconda 
-2.	Download and Install GIT (With Timo’s guidance I have done it; I do not know where exactly it is):
+2.	Download and Install GIT (With Timo’s guidance I have done it; I do not know where exactly it is), however:
 
--	Searching for GIT, I find GIT CMD App, GIT GUI and GIT Bash
+-	Searching on my laptop for GIT, I find GIT CMD App, GIT GUI and GIT Bash
 -	Choosing GIT CMD App there are several options: Open (opens CMD terminal C:\Users\drale> and if you type git you get usage: git […..])
 -	Choosing “Open File Location” I see the path: Microsoft > Windows > Start Menu> Programs > Git: Git Bash, Git CMD and Git GUI
 -	Would like to try Git GUI 
@@ -19,9 +19,9 @@ Examples can be found: https://github.com/kurt-hectic/wmo-api-webinar.git
 
 -	Go https://github.com/kurt-hectic/wmo-api-webinar/ and choose Clone or Download and then either Open in Desktop or Download ZIP options (I may have done both). And it was stored in my Documents.
 Anyhow, in doing so I created 1 or more wmo-api-webinar copies in my Documents, which later I got rid of (do not know when exactly in this process)
-Back to CMD Terminal, cd to Documents/wmo-api-webinar/master and execute pip install -r requirements.txt (to get libs and it worked)
+Back to CMD Terminal, cd to Documents/wmo-api-webinar/master and execute **pip install -r requirements.txt** (to get libs and it worked).
 While in the Documents/wmo-api-webinar/master dir, tried executing git remote and it failed. It may be at this stage I got rid of the multiple dirs..
-Cd to Documents, 
+-       Cd to Documents, 
 -       I now went for HTTPS cloning (?)  (link: https://github.com/kurt-hectic/wmo-api-webinar.git). That is the 3rd option.
 On the CMD line execute:  git clone https://github.com/kurt-hectic/wmo-api-webinar.git
 and sub directory Documents/wmo-api-webinar was created. All Timo’s staff is there.
