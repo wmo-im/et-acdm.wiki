@@ -6,7 +6,7 @@
 
 # Personal (Drasko Vasiljevic) Notes: Steps Taken During Environment Setup and Use of WMO (Timo’s) MD Handling Examples
 
-Examples are in GitHub can be found: https://github.com/kurt-hectic/wmo-api-webinar.git
+WMO (Timo's) examples are in GitHub can be found: https://github.com/kurt-hectic/wmo-api-webinar.git
 
 ## Setup
 
