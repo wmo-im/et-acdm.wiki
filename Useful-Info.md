@@ -135,6 +135,8 @@ The SKYNET is a ground-based radiation observation network dedicated to aerosol-
 
 And expand an appropriate section, in particular "WIGOS Tools" and "Capacity Development" 
 
+## JSON/XML Templates: https://mplnet.gsfc.nasa.gov/out/metadata/oscar/
+
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # (Stoyka Netcheva & Drasko Vasiljevic) OSCAR Video Tutorials
