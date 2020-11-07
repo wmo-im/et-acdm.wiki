@@ -137,6 +137,8 @@ And expand an appropriate section, in particular "WIGOS Tools" and "Capacity Dev
 
 ## JSON/XML Templates: https://mplnet.gsfc.nasa.gov/out/metadata/oscar/
 
+## WOUDC (Tom Kralidis) tools: https://github.com/wmo-cop/pyoscar and https://github.com/geopython/pygeometa
+
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # (Stoyka Netcheva & Drasko Vasiljevic) OSCAR Video Tutorials
