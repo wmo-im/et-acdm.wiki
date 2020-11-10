@@ -131,17 +131,37 @@ The SKYNET is a ground-based radiation observation network dedicated to aerosol-
 4. Regular Webinars on OSCAR/Surface and WDQMS (in particular Webinar#1, Webinar#12 and Webinar#13)
 5. Other Relevant Learning Material
 
-## WMO Integrated Observing System (WIGOS): https://community.wmo.int/activity-areas/wigos
+## WMO Integrated Observing System (WIGOS):
+
+https://community.wmo.int/activity-areas/wigos
 
 And expand an appropriate section, in particular "WIGOS Tools" and "Capacity Development" 
 
-## JSON/XML Templates: https://mplnet.gsfc.nasa.gov/out/metadata/oscar/
+## JSON/XML Templates: 
 
-## WOUDC (Tom Kralidis) tools: https://github.com/wmo-cop/pyoscar and https://github.com/geopython/pygeometa
+https://mplnet.gsfc.nasa.gov/out/metadata/oscar/
+
+## WOUDC (Tom Kralidis) tools:
+
+https://github.com/wmo-cop/pyoscar and https://github.com/geopython/pygeometa
+
+## Oscar Surface Manual:
+
+https://library.wmo.int/?lvl=notice_display&id=20824#.X6rO2Wj7Q2w
+
+## WIGOS Metadata Standard:
+
+https://library.wmo.int/doc_num.php?xplnum_id=10109#:~:text=The%20WIGOS%20metadata%20should%20describe,are%20appropriate%20for%20their%20application.
+
+## WMDR Model and Schema Guide:
+
+https://www.wmo.int/schemas/wmdr/1.0RC6/documentation/WMDR_ModelAndSchemaGuide.pdf
 
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # (Stoyka Netcheva & Drasko Vasiljevic) OSCAR Video Tutorials
+
+To be added
 
 -----------------------------------------------------------------------------------------------------------------------------------
 
