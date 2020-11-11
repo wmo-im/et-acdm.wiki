@@ -157,6 +157,12 @@ https://library.wmo.int/doc_num.php?xplnum_id=10109#:~:text=The%20WIGOS%20metada
 
 https://www.wmo.int/schemas/wmdr/1.0RC6/documentation/WMDR_ModelAndSchemaGuide.pdf
 
+## OSCAR Schemas:
+
+https://schemas.wmo.int/wmdr/1.0RC9/
+
+
+
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # (Stoyka Netcheva & Drasko Vasiljevic) OSCAR Video Tutorials
