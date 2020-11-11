@@ -90,7 +90,7 @@ ImportError: cannot import name 'OscarGUIClient' from oscar_lib' (C:\Users\drale
 -----------------------------------------------------------------------------------------------------------------------------------
 
 
-# (Drasko Vasiljevic) WDCs and CDCs Contact List
+# (DV) WDCs and CDCs Contact List
 
 1. WDCGG (Greenhouse Gases)–Tokyo/Japan: Mr KINOSHITA Atsuya;
 a-kinoshita@met.kishou.go.jp
@@ -161,11 +161,13 @@ https://www.wmo.int/schemas/wmdr/1.0RC6/documentation/WMDR_ModelAndSchemaGuide.p
 
 https://schemas.wmo.int/wmdr/1.0RC9/
 
+## OSCAR test database:
 
+https://oscardepl.wmo.int/surface
 
 -----------------------------------------------------------------------------------------------------------------------------------
 
-# (Stoyka Netcheva & Drasko Vasiljevic) OSCAR Video Tutorials
+# (SN & DV) OSCAR Video Tutorials
 
 To be added
 
