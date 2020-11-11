@@ -149,6 +149,8 @@ https://github.com/wmo-cop/pyoscar and https://github.com/geopython/pygeometa
 
 https://library.wmo.int/?lvl=notice_display&id=20824#.X6rO2Wj7Q2w
 
+https://library.wmo.int/index.php?lvl=notice_display&id=20824#.X5ceHyTfXDv
+
 ## WIGOS Metadata Standard:
 
 https://library.wmo.int/doc_num.php?xplnum_id=10109#:~:text=The%20WIGOS%20metadata%20should%20describe,are%20appropriate%20for%20their%20application.
@@ -164,6 +166,19 @@ https://schemas.wmo.int/wmdr/1.0RC9/
 ## OSCAR test database:
 
 https://oscardepl.wmo.int/surface
+
+## WMO Codes Registry:
+
+http://codes.wmo.int/wmdr
+
+## WMDS Codetables English
+
+https://github.com/wmo-im/wmds/tree/master/tables_en
+
+## Useful XML editors:
+
+Oxygen 
+XMLSpy
 
 -----------------------------------------------------------------------------------------------------------------------------------
 
