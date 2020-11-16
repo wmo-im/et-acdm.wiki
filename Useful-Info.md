@@ -180,6 +180,14 @@ https://github.com/wmo-im/wmds/tree/master/tables_en
 Oxygen 
 XMLSpy
 
+## Useful Presentations
+
+### Introduction_WIGOS_metadata_standard
+
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/2_Introduction_WIGOS_metadata_standard.pdf
+
+### Fuctional description of OSCAR/Surface
+
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # OSCAR Video Tutorials
