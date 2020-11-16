@@ -2,7 +2,7 @@
 1. Personal Notes: Steps Taken During Environment Setup and Use of WMO (Timo’s) MD Handling Examples
 2. WDCs and CDCs Contact List
 3. Useful Links
-4. (Stoyka Netcheva & Drasko Vasiljevic) OSCAR Video Tutorials
+4. OSCAR Video Tutorials
 
 -----------------------------------------------------------------------------------------------------------------------------------
 
@@ -90,7 +90,7 @@ ImportError: cannot import name 'OscarGUIClient' from oscar_lib' (C:\Users\drale
 -----------------------------------------------------------------------------------------------------------------------------------
 
 
-# (DV) WDCs and CDCs Contact List
+# WDCs and CDCs Contact List
 
 1. WDCGG (Greenhouse Gases)–Tokyo/Japan: Mr KINOSHITA Atsuya;
 a-kinoshita@met.kishou.go.jp
@@ -182,7 +182,7 @@ XMLSpy
 
 -----------------------------------------------------------------------------------------------------------------------------------
 
-# (SN & DV) OSCAR Video Tutorials
+# OSCAR Video Tutorials
 
 To be added
 
