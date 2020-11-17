@@ -182,13 +182,17 @@ XMLSpy
 
 ## Useful Presentations
 
-### Introduction_WIGOS_metadata_standard
+# Introduction_WIGOS_metadata_standard
 
 https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/2_Introduction_WIGOS_metadata_standard.pdf
 
-### Fuctional description of OSCAR/Surface
+# Functional description of OSCAR/Surface
 
 https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/3%20Functional_description_OSCAR_Surface_English.pdf
+
+# Registering in OSCAR
+
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/5_Registering%20in%20OSCAR.pdf
 
 -----------------------------------------------------------------------------------------------------------------------------------
 
