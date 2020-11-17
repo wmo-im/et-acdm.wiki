@@ -230,6 +230,10 @@ https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Introduction_to_WIGOS.pd
 
 https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Quick%20Guide%20How%20to%20register%20in%20OSCAR%20or%20GAWSIS.pdf
 
+# WMDR Model and Schema Guide 
+
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/WMDR_ModelAndSchemaGuide.pdf
+
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # OSCAR Video Tutorials
