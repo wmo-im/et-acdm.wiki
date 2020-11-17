@@ -198,6 +198,10 @@ https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/5_Registering%20in%20OSC
 
 https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/7_OSCAR-finding-info.pdf
 
+# How to Manage Information in OSCAR/Surface
+
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/8_How_to_manage_information_in_OSCAR_Surface.pdf
+
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # OSCAR Video Tutorials
