@@ -210,6 +210,10 @@ https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/9_How_to_Create_new_stat
 
 https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/10_WMDS_representation_XML_schema.pdf
 
+# Machine to Machine Interface
+
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/11_Machine-to-machine_interface.pdf
+
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # OSCAR Video Tutorials
