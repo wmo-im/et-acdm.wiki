@@ -222,6 +222,9 @@ https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/2019_oscar_surface_User_
 
 https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/GAW_Report_221_en.pdf
 
+# Introduction to WIGOS
+
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Introduction_to_WIGOS.pdf
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # OSCAR Video Tutorials
