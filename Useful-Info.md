@@ -202,6 +202,10 @@ https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/7_OSCAR-finding-info.pdf
 
 https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/8_How_to_manage_information_in_OSCAR_Surface.pdf
 
+# How to Create New Station
+
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/9_How_to_Create_new_station.pdf
+
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # OSCAR Video Tutorials
