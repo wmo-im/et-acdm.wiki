@@ -214,6 +214,10 @@ https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/10_WMDS_representation_X
 
 https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/11_Machine-to-machine_interface.pdf
 
+# OSCAR Surface User Manual
+
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/2019_oscar_surface_User_Manual.pdf
+
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # OSCAR Video Tutorials
