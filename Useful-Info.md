@@ -206,6 +206,10 @@ https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/8_How_to_manage_informat
 
 https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/9_How_to_Create_new_station.pdf
 
+# WIGOS Metadata Representation & XML Schema
+
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/10_WMDS_representation_XML_schema.pdf
+
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # OSCAR Video Tutorials
