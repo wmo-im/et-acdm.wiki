@@ -188,6 +188,8 @@ https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/2_Introduction_WIGOS_met
 
 ### Fuctional description of OSCAR/Surface
 
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/3%20Functional_description_OSCAR_Surface_English.pdf
+
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # OSCAR Video Tutorials
