@@ -218,6 +218,10 @@ https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/11_Machine-to-machine_in
 
 https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/2019_oscar_surface_User_Manual.pdf
 
+# GAW Report 221
+
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/GAW_Report_221_en.pdf
+
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # OSCAR Video Tutorials
