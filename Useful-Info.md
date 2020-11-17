@@ -234,6 +234,10 @@ https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Quick%20Guide%20How%20to
 
 https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/WMDR_ModelAndSchemaGuide.pdf
 
+# WMO Report 1192 WIGOS Metadata
+
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/WMO_%20Report_1192_en%20WIGOS%20metadata.pdf
+
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # OSCAR Video Tutorials
