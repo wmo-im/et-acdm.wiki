@@ -1,4 +1,4 @@
-# Collection of Useful Info for the OSCAR MetaData Understanding and Handling (Drasko Vasiljevic)
+# Collection of Useful Info for the OSCAR MetaData Understanding and Handling
 1. Personal Notes: Steps Taken During Environment Setup and Use of WMO (Timo’s) MD Handling Examples
 2. WDCs and CDCs Contact List
 3. Useful Links
@@ -180,7 +180,7 @@ https://github.com/wmo-im/wmds/tree/master/tables_en
 Oxygen 
 XMLSpy
 
-## Useful Presentations
+## Useful Presentations and Other Documnets
 
 # Introduction_WIGOS_metadata_standard
 
@@ -237,6 +237,10 @@ https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/WMDR_ModelAndSchemaGuide
 # WMO Report 1192 WIGOS Metadata
 
 https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/WMO_%20Report_1192_en%20WIGOS%20metadata.pdf
+
+## GAW Metadata Key Elements Reporting - Survey
+
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/GAW%20Metadata%20Key%20Elements%20Reporting%20-%20Survey.pdf
 
 -----------------------------------------------------------------------------------------------------------------------------------
 
