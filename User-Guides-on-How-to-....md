@@ -112,3 +112,67 @@ for filenm in os.listdir(os.getcwd()):
         with open('output.xml', 'w') as ff:
             ff.write(xml_string)
 ```
+
+# DRAFT Guide to Manually Modify/Create and Upload XML MD into the OSCAR DB
+
+OSCAR Account (One Off)
+1 Create an OSCAR account (login details) if not already done
+“Edit and Save” Station Details 
+
+1 Use OSCAR search mechanism to retrieve a station MD details to display it on the screen
+2 Chose “Edit” option
+3 Modify what you see on the screen 
+4 Save the result 
+
+“Download, Edit, Copy, Paste, Submit” of an Existing Station XML 
+
+1 Use OSCAR search mechanism to retrieve a station MD details 
+2 “Download” the XML
+3 “Edit” the XML
+4 Login->”Management”->”XML Submission”  
+5 “Copy and Paste” modified XML into the Dialog Box
+6 Click “Submit XML” 
+
+Manual XML MetaData Upload 
+1 “Create” XML MD 
+2 Login->”Management”->”XML Submission” 
+3 In the Dialog Box “Copy and Paste” your XML MD
+4 Click “Submit XML”
+
+
+# DRAFT Guide to use Open Source Software to Upload XML MD into the OSCAR DB
+
+PYOSCAR (https://github.com/wmo-cop/pyoscar)
+Acknowledgment and Credit to: Tom Kralidis
+ 
+One Off General Setup:
+1 Download and Install Anaconda
+2 Start Anaconda Navigator
+3 Choose CMD PROMPT
+4 pip install pyoscar
+5 Create the OSCAR Account (Login Details) if Not Already done
+6 Create and Save Token (Login->”Management”->”Mange Machine Access”->”Generate Token”) if not already done
+
+XML MetaData Upload Using Single Command from CMD PROMT Line:
+1 Start Anaconda Navigator
+2 From Navigator Choose CMD PROMPT
+3 pyoscar upload -x /Your/Path/to/wmdr.xml -at YOUR_API_TOKEN
+NB: By default, the OSCAR database used is test database (DEPL) 
+NB: For more info go to Read.me in Github (see above)
+
+XML MetaData Upload Using API (python script):
+1 Start Anaconda Navigator
+2 From Navigator Choose Spyder
+3 In your script 
+from pyoscar import OSCARClient
+client = OSCARClient()
+#client = OSCARClient(api_token='your token, env='prod')
+#(NB: default prod is test database set to DEPL)
+client = OSCARClient(api_token='your token’)
+# Running script in a directory where your xml file(s) are
+for filenm in os.listdir(os.getcwd()):
+    if filenm.endswith(".xml"):
+            with open(filenm) as fh:
+            data = fh.read()
+            response = client.upload(data)
+
