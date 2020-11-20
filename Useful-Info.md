@@ -247,7 +247,6 @@ https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/GAW%20Metadata%20Key%20E
 # OSCAR Video Tutorials
 
 https://wmoomm-my.sharepoint.com/:f:/g/personal/snetcheva_wmo_int/Eowc1fNcqTtFjBE2A_GjpMQBlB8ayEWG08LTCa61WdzlOA?e=2GdrA9
-
 -----------------------------------------------------------------------------------------------------------------------------------
 
 
