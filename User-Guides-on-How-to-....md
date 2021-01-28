@@ -179,28 +179,30 @@ for filenm in os.listdir(os.getcwd()):
 
 # DRAFT “OSCAR User Registration Procedure for MetaData Handling”
 
-To register and get an OSCAR account (login credentials) with an appropriate level of access rights, e-mail:
+To register and get an OSCAR/Surface account (login credentials) with an appropriate level of access rights, e-mail:
 Dr Oksana Tarasova (GAW Head): otarasova@wmo.int
 and cc to:
 Dr Stoyka Netcheva: snetcheva@wmo.int
-Drasko Vasiljevic: dvasiljevic@wmo.int
-Dr Joerg Klausen: Joerg.Klausen@meteoswiss.ch 
 Lucia Cappelletti: Lucia.Cappelletti@meteoswiss.ch
+Dr Jörg Klausen: Joerg.Klausen@meteoswiss.ch 
 Providing the following information:
-•	Title:
-•	First Name: 
-•	Middle Name:
-•	Surname:
-•	E-mail:  
-•	Data Centre Name:
-•	Country of the Data Centre:
-•	Organisation Hosting the Data Centre:
-•	Signed contract with the WMO details (e.g. MoU number and date): 
-•	Capacity: “Program Focal Point”/”Contact Point”
-•	“OSCAR/Surface Web Forms (GUI)” (“Edit and Save”) Access Right: Yes/No (Only Applicable for the “Program Focal Point”) 
-•	“Machine User” (Token XML Upload): Yes/No
+* Title:
+* First Name: 
+* Middle Name:
+* Surname:
+* E-mail:  
+* Data Centre Name:
+* Country of the Data Centre:
+* Organisation Hosting the Data Centre:
+* Signed contract with the WMO details (e.g. MoU number and date): 
+* Capacity: “Program Focal Point”/”Contact Point”
+* “OSCAR/Surface Web Forms (GUI)” (“Edit and Save”) Access Right: Yes/No (Only Applicable for the “Program Focal Point”) 
+* “Machine User” (Token XML Upload): Yes/No
+
 Note 1: More than one person can be “Program Focal Point” for a Program/Network, one single person can also be “Program Focal Point” for more than one Program/Network. A “Program Focal Point” cannot delegate his/her rights to somebody else in the application. A request to Oksana is needed.
+
 Note 2: Nominated “Program Focal Point” and accepted by Oksana can get both the “OSCAR/Surface Web Forms (GUI)” (“Edit and Save”) and “Machine User” (Token XML Upload) access rights by indicated so on the form above. The “Copy/Paste/Submit” of an XML access right is given by default.
+
 Note 3: Nominated “Contact Point” and accepted by Oksana can get the “Machine User” (Token XML Upload) access right by indicated so on the form above. The “Copy/Paste/Submit” of an XML access right is given by default.
 
 
