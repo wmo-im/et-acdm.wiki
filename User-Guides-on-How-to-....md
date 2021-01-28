@@ -4,6 +4,8 @@ A collection of "How to do" documents to help users with MetaData uploading into
 
 Note: Use the OSCAR test DB - https://oscardepl.wmo.int/surface
 
+Note: Please consult the [OSCAR/Surface User Manual](https://library.wmo.int/index.php?lvl=notice_display&id=20824#.XaRg0a6Wapq), specifically the Annexes for the use of the OSCAR/Surface API.
+
 ## OSCAR Account Setup (One Off)
 
 1) Create OSCAR account (login details) - if not already done
