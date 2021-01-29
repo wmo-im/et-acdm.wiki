@@ -1,5 +1,5 @@
-# Collection of Useful Info for the OSCAR MetaData Understanding and Handling
-1. Personal Notes: Steps Taken During Environment Setup and Use of WMO (Timo’s) MD Handling Examples
+# Collection of Info for the OSCAR MetaData Understanding and Handling
+1. Steps Taken During Environment Setup and Use of WMO MD Handling Examples
 2. WDCs and CDCs Contact List
 3. Useful Links
 4. OSCAR Video Tutorials
