@@ -242,6 +242,10 @@ https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/WMO_%20Report_1192_en%20
 
 https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/GAW%20Metadata%20Key%20Elements%20Reporting%20-%20Survey.pdf
 
+## Python Tools and Workflow for WIGOS Metadata Generation and OSCAR Publishing
+
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/ET-WDC_Metadata_WOUDC_Kralidis_20200611.pdf
+
 -----------------------------------------------------------------------------------------------------------------------------------
 
 # OSCAR Video Tutorials
