@@ -136,7 +136,47 @@ CL:  It is still not M-2-M yet with xml. We are still having issues. XML exports
 
 JK: I hope Drasko follow up with this and document it. We also want to have the presentations for github. 
 
-MF: **WDCRG** Issues we have are related with vocabularies, how to document licenses, some other minor issues.  The more we work on the more issues with vocabulary items are not defined. To avoid – we moved with minimum information and still be consistent to further maintain updated OSCAR information. 
+MF: **WDCA, WDRG**: Issues we have are related with vocabularies, how to document licenses, some other minor issues.  The more we work on the more issues with vocabulary items are not defined. To avoid – we moved with minimum information and implementation and we stayed consistent with information from facility/station MD to further maintain information will be for OSCAR to do this.  Deployment was not used- Concerns are to not create fragmentations of data/time series in the future as for example due to replacing/exchange an instrument from the same type at one station.  How transferable this will be is the question? For variables not yet defined we used NA which is actually defined in the Code List but OSCAR does not recognize it and does not accept that. We should not have NA in the Code List or find a way that OSCAR accepts it. One major issue was the vocabularies wit observed variables. For aerosols – often had to specify with modifiers what you are looking at. For example particle scattering coefficient which can be measured for several size fractions PM 1, PM-2.5, PM5, PM10. Observed at different temperatures and pressure. Depending of what kind of user you are -  you might be looking at different things and by using modifiers and without modifiers things might not be comparable –WMO has vocabulary where all those modifiers are hard coded for each variable name for WDCRG you need to define  more than 1700 new variable names. For only counting variables and modifiers which are used. We do not think it is feasible. Judd mentioned that he has similar issues and that they have wavelength dependence – which WDCRG probably has similar challenges as we have similar data in our DB and could be for WDCPC.  This is an overarching issue that we need to address. How we could address that - we should not further define variables that include modifiers. We lock ourselves in something that is not flexible but instead amending WMO wmdr to have option to include modifiers. When we find solution, we can use it in preapproved variables. This will take time in slow WMO approval autocracy to approve it. New variables will comprise only core variable which can latter be amended with modifiers and we also need as community should start to collect info which exact modifiers will be needed by DCs.  
+
+Another issue is how Licenses are documented in wmdr. WMO has data policy and attribution. Those 2 things -  policy and licenses are different but often combined. License is legal statement.  There is no option how to document those in wmdr. We need an option to document data policy and data license separately. Also need way to identifying data license legally. We need those latter for brokering. Creating new product from existing data. 
+This is list of things I am discussing with different contacts -that we might need in the future. Need license, need license identifier and need link to the license, need attribution, licenses as we might have more than one license on one data set, one for general public and entity different from that one. Issue we have with general term aerosol. Link to external metadata record. Work on DOIs. 
+
+JW: Just a comment on Data policy- I discovered for Contributing Networks I find 2 options in the code list - no data policy or inapplicable anything else says WMO data or something like this which is not accurate and will never use for my dataset. There might be more to add to the data policy. 
+
+JK: The policies to choose from WMO terminology is limited high level WMO Essential, WMO additional and WMO data. Those 3 are approved at this moment. WMO recognizes it is not enough for GAW and other programmes that have contributions from outside of  NHMS but other sources. That is what to be explain at Data Conference in November was called by Congress to disscuss those isses.  We will explain where our contributors and also where we come from, what our needs are possibly provide some solutions and this is where it is expected for us to make a contribution.  Study group was formed at high level which is looking at data issues and policy and we have presentations from various members  and different players (EUMETSAT, private sector, others) looking to rephrase and provide for congress approval new draft resolution that try to overcome many limitations which had been recognized by WMO. 
+
+MF: as you say we deal also with universities and other entities outside of NHM. Data are not limited to WMO use. Are those entities outside of WMO represented to those discussions for policy?
+
+JK: Yes. They are. WMO –is its members nations. Norway is represented there. 
+
+MF: People see different role for WMO. I see it as responsible for met service. 
+
+JK: It is your understanding. It is not what the convention says. Norway signed this convention not for meteorology only. WMO members are the Nations. Nations have representatives and they organized themselves through the General Assembly which is called Congress. They have an Executive council which is responsible between to attend to business for special agencies which is WMO.  
+
+MF: WMO as organization is not only player for what is measured in atmosphere. 
+
+JK: From governance point of view WMO is responsible and has mandate to look at those not only related to weather but also Climate and environment. UNEP also has stake in that observations and they have signed MoU between themselves. We as community need to accept the fact that WMO has this mandate and help to do this job for our community.  Having entities outside of WMO should be represented and they are. If you are not comfortable contact your national representative that you are not conformable and your PR should please intervened- this is how UN work. We as ET and community need to accept the fact that WMO has this mandate and help to do this job for our community.  Need to continue this work to make progress on all those issues you mentioned before and now. 
+
+Back to your presentation:  Points you raised are in the focus of ET of WIGOS  metadata that was established and ET on metadata that was also established – 2 WMO teams.  Your Bullet point for collecting requirements for modifiers and variables is need work and we must develop appropriate data model for how we can view and specify variables and I welcome if you take leading role to collect those requirements and we can model them in most appropriate way. 
+
+GC: We are facing the same issues- for aerosols and I am interested in this work group. May be somebody from radiation requirements can be also good for this.
+
+JK: we need to focus not how model looks like but there is work to be done to develop proper model, comprehensive, to allows extensions if time shows that the model needs it so those need to be practical, workable without implementing humongous machinery. I would like you to have discussions with Gao and myself to move this forward. We can not do it at this telecon but to organize another one.
+
+MF: Yes, we need first to come with break up meeting and create an unedit list what is needed and then review. 
+JK: We can use github to collect those requirements if you can take leadership to collect and create subsection on github to collect those things and to come to agreement in the future. Indeed,  expressions of vocabularies, entire WIGOS mdel has proven to weak and insufficient at current structure for WMO and need to be corrected, then implemented, if we start today we can be ready for implementation in 6 months. 
+
+MF: Will it possible to have Jud in this group.
+
+JW: I have documented them in multiple places but having them somewhere centralized will make sense. 
+
+JK: Lets have bilateral discussion in week or tow I will react to that. 
+
+TK: We carry on operationally. We work on WIGOS integration for **WOUDC**. We have done some initial work to publish metadata for OSCAR as NHMS we use the same approach (presented to this group a couple of times in the past) now to work for WOUDC station MD using same tools we have an initial implementation 1.5 weeks ago.  Now we are sorting out how to add observations to the output WIGOS MD so they get push up to OSCAR accordingly. Hope to have it in next 8 weeks at which point changes will be made on the tools will be publicly available if any body is willing to use this capability. It takes a bit longer as we try to do it in non custom way  and push this functionality in public tool which takes time opposed to specific way. When we did WIGOS MD through OSCAR we typically take facility first approach for each station we find facility record and then everything is centered around facility object. Example I have seen on adding observations in GitHub we find that it is observation centered and now we try to find a way without need to not change much underlined machinery. I might have Qs in next couple if weeks.  We are a 1-2 months away implemented in production. 
+
+JK: Who has talk to you about pyogemeta and pyoOSCAR tools other than Tom?
+
+DV: JW has done
 
 
 
@@ -146,7 +186,9 @@ MF: **WDCRG** Issues we have are related with vocabularies, how to document lice
 
 
 
+________________________________________________________________________________________________________________________________________
 **AI1**: SN or CV to share the whole report on data QA-QC with the group for comments and additions 
 
 **AI2**: CV to create first draft GAW report on data QA-QC and then all will comment and edit along with provision of additional information 
 
+**AI3**: Collecting requirements forward for modifiers and variables and work to develop appropriate data model for how we can represent them (MF, GC, JW, JK) 
