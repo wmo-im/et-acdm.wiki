@@ -1,5 +1,5 @@
 # 2021
-* [ET-ACDM 2020-1: 2 Feb 2021](https://wmo-cop.github.io/et-wdc/meetings/ET-ACDM-2021-1)
+* [ET-ACDM 2020-1: 2 Feb 2021](https://wmo-cop.github.io/et-wdc/ET-ACDM-2021-1)
 # 2020
 * [ET-WDC 2020-6: 16 October 2020](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-6)
 * [ET-WDC 2020-5: 1 September 2020](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-5-1-September-2020)
