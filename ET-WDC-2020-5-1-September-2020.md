@@ -95,7 +95,7 @@ No comments or corrections made on the minutes and were accepted.
 
 3.	**Status on Data quality control practices implemented by GAW World Data Centres and Contributing Networks**
 
-CV presented a summary from the survey on data QC tools and practices of Data Centers and DBs related to Item 8.5 from GAW IP 2016-23.  14 responses received with many links of documents and relevant information. What the next steps could be?
+CV presented a [summary](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Data_QC_%20survey_GAW_WDC_and_CN_15.xlsx) from the survey on data QC tools and practices of Data Centers and DBs related to Item 8.5 from GAW IP 2016-23.  14 responses received with many links of documents and relevant information. What the next steps could be?
 
 JK: is the survey closed now or it could be – other DC can still response.
 
@@ -105,7 +105,7 @@ JK: encouraged everybody who has no responded. It is important for GAW and WMO D
 
 CL:  It is useful to have a compilation of methods, commonalities in QC and Metrix for example in a form of a webpage with link of documentation with best practices of other groups to consult at least. 
 
-JW: I noted in the presentation that questions were interpreted slightly differently by responders. For example, just listening how this secondary QC is done it came to my mind- yes, we also do this. The survey was a good start, but it is worth compiling all this information in a grand google document which we can see and then it will suggest to us that we might have missed some information due to interpretation and make the result much more robust than it is now. 
+JW: I noted in the presentation that questions were interpreted slightly differently by responders. For example, just listening how this secondary QC is done it came to my mind- yes, we also do this. The survey was a good start, but it is worth compiling all this information in a grand google document which we [can see](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Data_QC_%20survey_GAW_WDC_and_CN_15.xlsx) and then it will suggest to us that we might have missed some information due to interpretation and make the result much more robust than it is now. 
 
 CL: Report are good for having stack of historical records. This could be the first step in iterative process. Having Google document is really good idea where to look at and edit it jointly and to see other methods and initiatives. 
 
@@ -179,7 +179,7 @@ DV: JW has done
 
 
 ________________________________________________________________________________________________________________________________________
-**AI1**: SN or CV to share the whole report on data QA-QC with the group for comments and additions 
+**AI1**: SN or CV to share the whole [report](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Data_QC_%20survey_GAW_WDC_and_CN_15.xlsx) on data QA-QC with the group for comments and additions 
 
 **AI2**: CV to create first draft GAW report on data QA-QC and then all will comment and edit along with provision of additional information 
 
