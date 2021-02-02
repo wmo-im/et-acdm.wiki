@@ -147,15 +147,7 @@ JK: The policies to choose from WMO terminology is limited high level WMO Essent
 
 MF: as you say we deal also with universities and other entities outside of NHM. Data are not limited to WMO use. Are those entities outside of WMO represented to those discussions for policy?
 
-JK: Yes. They are. WMO –is its members nations. Norway is represented there. 
-
-MF: People see different role for WMO. I see it as responsible for met service. 
-
-JK: It is your understanding. It is not what the convention says. Norway signed this convention not for meteorology only. WMO members are the Nations. Nations have representatives and they organized themselves through the General Assembly which is called Congress. They have an Executive council which is responsible between to attend to business for special agencies which is WMO.  
-
-MF: WMO as organization is not only player for what is measured in atmosphere. 
-
-JK: From governance point of view WMO is responsible and has mandate to look at those not only related to weather but also Climate and environment. UNEP also has stake in that observations and they have signed MoU between themselves. We as community need to accept the fact that WMO has this mandate and help to do this job for our community.  Having entities outside of WMO should be represented and they are. If you are not comfortable contact your national representative that you are not conformable and your PR should please intervened- this is how UN work. We as ET and community need to accept the fact that WMO has this mandate and help to do this job for our community.  Need to continue this work to make progress on all those issues you mentioned before and now. 
+JK: Yes, they are.    
 
 Back to your presentation:  Points you raised are in the focus of ET of WIGOS  metadata that was established and ET on metadata that was also established – 2 WMO teams.  Your Bullet point for collecting requirements for modifiers and variables is need work and we must develop appropriate data model for how we can view and specify variables and I welcome if you take leading role to collect those requirements and we can model them in most appropriate way. 
 
