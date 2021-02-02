@@ -43,7 +43,8 @@ Telecon
 
 ## 4. Report on the status of aligning metadata of each WDC and other DC to GAWSIS-OSCAR/Surface
 
-## 5. Inform the team on TT-WIGOSMD activities [jkl 5’] 
+## 5. Inform the team on TT-WIGOSMD activities
+[TT-WIGOSMD](https://github.com/wmo-im/wmds/wiki) normally meets every last Thursday each month. The focus since fall 2020 was on code list amendments/corrections for the fast track procedure FT-2021-1. This process has been completed. The ad-hoc Working Group on Atmospheric Composition Vocabulary [WG-ACV](https://github.com/wmo-im/wmds/wiki/wg-acv) has been re-established under TT-WIGOSMD. The community is invited to contribute to reviewing issues related to ACV and submit additional issues if needed. The group is working towards submissions of code list amendments/corrections specifically on the code list of [observed variables for the atmospheric domain](https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-01.csv) for FT-2021-2 (deadline in June 2021). This is prone to affect the WIGOS metadata UML model and XML schema definitions as well. 
 
 ## 6. AOB [all 15’] 
 
