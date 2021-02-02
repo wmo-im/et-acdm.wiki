@@ -20,6 +20,7 @@ Telecon
 - Debra Kollonige
 - Ryan Stauffer  
 - Atsuya Kinoshita 
+- Keiichi Sato
 
 ## Excused
 - Markus Fiebig
