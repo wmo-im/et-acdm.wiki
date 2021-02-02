@@ -50,4 +50,4 @@ Telecon
 ## 6. AOB 
 
 ## 7. Next meeting
-1 April 11:00-12:00 UTC (14:00-16:00 Geneva)
+25 March 11:00-13:00 UTC (13:00-15:00 Geneva)
