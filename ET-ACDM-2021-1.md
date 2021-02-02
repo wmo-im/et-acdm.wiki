@@ -7,7 +7,7 @@ Telecon
 # Participants
 - Jörg Klausen (chair)
 - Stoyka Netcheva (WMO)
-- Martin Schultz                           
+- Christopher Lehmann                        
 - Tom Kralidis
 - Alex Vermeulen
 - Judd Welton
@@ -24,6 +24,7 @@ Telecon
 
 ## Excused
 - Markus Fiebig
+- Martin Schultz
 
 # Agenda
 1. Welcome, acceptance of agenda (5')
