@@ -10,7 +10,6 @@ Telecon
 - Martin Schultz                           
 - Tom Kralidis
 - Alex Vermeulen
-- Lorenzo Labrador (WMO)
 - Judd Welton
 - Jeannette Wild
 - Eduardo Landulfo
