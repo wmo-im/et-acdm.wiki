@@ -1,5 +1,5 @@
 # Date and Time
-25 March 11:00-13:00 UTC (12:00-14:00 Geneva)
+25 March 12:00-14:00 UTC (13:00-15:00 Geneva)
 
 # Venue
 Telecon
