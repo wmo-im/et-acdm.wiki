@@ -209,7 +209,7 @@ JK: It is governance question. Problem to agree between different players. We wa
 
 AV: From design criteria and architecture there should be one direction flow for one station for setting MD. Reading MD can be from multiple directions. 
 
-JK: this is exactly what I tried to present in my slides last time and Atsyua picked some of that and presented in his slides. May be we are not there yet and we still need to agree for every single archive with MD submitted. 
+JK: this is exactly what I tried to present in my slides last time and Atsua picked some of that and presented in his slides. May be we are not there yet and we still need to agree for every single archive with MD submitted. 
 
 JW: to address the technical side of this question. I think there is larger hurdle in that area. The biggest challenge I have is to deal with older information which was entered years ago that was ported in OSCAR and WIGOS MD.  Others also had experienced it. Fixing this is much harder than starting with new station and entering information. Can we consider onetime purge of atmospheric composition information and start on clean. This will be technical away easier to move forward if we have this case. We try to fix now and we try to enter new information and that is hard. My situation is not as difficult as TCCON and ICOS we just heard of. 
 
@@ -217,11 +217,11 @@ JK:  I am not opposed to removing wrong information from the system.  If this tu
 
 JW: If we have a system decided on how to have flow and purged all information it will be easier to put all information in. 
 
-JK: Dietrich – where the interference between ICOS and TCONN comes from – from the couple of stations where we both have observations on same station and they both observe GHGs ? 
+JK: Dietrich – where the interference between ICOS and TCCON comes from – from the couple of stations where we both have observations on same station and they both observe GHGs ? 
 
 AV: I identified CO2 for 2 stations but it is not clear in the current interface to distinguish. ICOS measures vertical profile of CO2, TCCON also. So we need to repeat CO2 for each elevation with same instrument. There is a distinction if it is column on other but needs to be repeated for each elevation in MD. Such details and operational stuff we probably need to discuss in other place – with people from WMDC. 
 
-JK: I propose that all groups who have a stake in GHG form a sub group to discuss this how to deal with it. I can participate or not. I can not resolve personally those things. Alex, Dietrich and Atsuya should be part of this discussion. Drasko could support it. Have telecon and identify issues, couple examples from general issues and provide suggestions for concreate solutions. 
+JK: I propose that all groups who have a stake in GHG form a sub group to discuss this how to deal with it. I can participate or not. I can not resolve personally those things. Alex, Dietrich and Atsua should be part of this discussion. Drasko could support it. Have telecon and identify issues, couple examples from general issues and provide suggestions for concreate solutions. 
 
 AV:  Reactive Gases people might also need to participate in.
 
@@ -257,4 +257,4 @@ ________________________________________________________________________________
 
 **AI4:**  AK reported for WDCGG problem that can only add information on station for Japanese stations – this is policy issue permissions. No technical issue. Need to have contact for each data set doing this work or to be given authorization. (SN, JK, OSCAR team, WIGOS management? Who needs to be engaged to resolve such issues)
 
-**AI5:** All groups who have a stake in GHG to form a sub group to discuss how to deal with MD flow. Have telecon and identify issues, couple examples from general issues and provide suggestions for concreate solutions for GHG.  (Alex, Dietrich and Atsuya should be part of this discussion, Drasko could support it.)
+**AI5:** All groups who have a stake in GHG to form a sub group to discuss how to deal with MD flow. Have telecon and identify issues, couple examples from general issues and provide suggestions for concreate solutions for GHG.  (Alex, Dietrich and Atsua should be part of this discussion, Drasko could support it.)
