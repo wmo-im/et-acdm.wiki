@@ -1,0 +1,55 @@
+# Date and Time
+25 March 11:00-13:00 UTC (12:00-14:00 Geneva)
+
+# Venue
+Telecon
+
+# Participants
+- Jörg Klausen (@joergklausen, chair)
+- Stoyka Netcheva (@Netcheva, WMO)
+- Anna Milan (@amilan17, WMO)
+<!--
+- Christopher Lehmann                        
+- Tom Kralidis
+- Alex Vermeulen
+- Judd Welton
+- Jeannette Wild
+- Eduardo Landulfo
+- Dietrich Feist
+- Gao Chen
+- Lucia Cappelletti 
+- Kjetil Tørseth 
+- Debra Kollonige
+- Ryan Stauffer  
+- Atsuya Kinoshita 
+- Keiichi Sato
+- Markus Fiebig
+- Martin Schultz
+-->
+
+## Excused
+
+# Agenda
+1. Welcome, acceptance of agenda (5')
+1. Acceptance of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-1) of previous meeting (5')
+1. Code list management in WMO [AM, 20' + 10' discussion]
+1. Feedback from SSC meeting [jkl 10’ + 10’ discussion] 
+1. ...
+1. AOB [all 15’] 
+1. Next meeting proposed for 25 May 11:00-13:00 UTC (13:00-15:00 Geneva)
+
+# Minutes
+## 1. Welcome, acceptance of agenda
+
+## 2. Acceptance of minutes of previous meeting
+
+## 3. ...
+
+## 4. ...
+
+## 5. ...
+
+## 6. AOB 
+
+## 7. Next meeting
+
