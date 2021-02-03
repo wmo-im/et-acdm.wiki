@@ -111,7 +111,7 @@ CL: Report are good for having stack of historical records. This could be the fi
 
 AV: I will fill in this survey as I have not filled it in again. CV: ICOS already participated. 
 
-TK: From our perspective – QA_QC is on metadata and issues with data quality is pushed to data originators.
+TK: From our perspective QA-QC is on metadata and issues with data quality is pushed to data originators.
 
 MF: It is worth turning those results with additional information in Report otherwise nobody sees it. It is also good to see what other groups are doing as one group is strong in one type of work other in others and we can learn from each other here. 
 
@@ -156,7 +156,7 @@ GC: We are facing the same issues- for aerosols and I am interested in this work
 JK: we need to focus not how model looks like but there is work to be done to develop proper model, comprehensive, to allows extensions if time shows that the model needs it so those need to be practical, workable without implementing humongous machinery. I would like you to have discussions with Gao and myself to move this forward. We can not do it at this telecon but to organize another one.
 
 MF: Yes, we need first to come with break up meeting and create an unedit list what is needed and then review. 
-JK: We can use github to collect those requirements if you can take leadership to collect and create subsection on github to collect those things and to come to agreement in the future. Indeed,  expressions of vocabularies, entire WIGOS mdel has proven to weak and insufficient at current structure for WMO and need to be corrected, then implemented, if we start today we can be ready for implementation in 6 months. 
+JK: We can use github to collect those requirements if you can take leadership to collect and create subsection on github to collect those things and to come to agreement in the future. Indeed,  expressions of vocabularies, entire WIGOS model has proven to weak and insufficient at current structure for WMO and need to be corrected, then implemented, if we start today we can be ready for implementation in 6 months. 
 
 MF: Will it possible to have Jud in this group.
 
@@ -166,10 +166,80 @@ JK: Lets have bilateral discussion in week or tow I will react to that.
 
 TK: We carry on operationally. We work on WIGOS integration for **WOUDC**. We have done some initial work to publish metadata for OSCAR as NHMS we use the same approach (presented to this group a couple of times in the past) now to work for WOUDC station MD using same tools we have an initial implementation 1.5 weeks ago.  Now we are sorting out how to add observations to the output WIGOS MD so they get push up to OSCAR accordingly. Hope to have it in next 8 weeks at which point changes will be made on the tools will be publicly available if any body is willing to use this capability. It takes a bit longer as we try to do it in non custom way  and push this functionality in public tool which takes time opposed to specific way. When we did WIGOS MD through OSCAR we typically take facility first approach for each station we find facility record and then everything is centered around facility object. Example I have seen on adding observations in GitHub we find that it is observation centered and now we try to find a way without need to not change much underlined machinery. I might have Qs in next couple of weeks.  We are a 1-2 months away from being implemented in production. 
 
-JK: Who has talk to you about pyogemeta and pyoOSCAR tools other than Tom?
+JK: Who has talk to you about pygeometa and pyOSCAR tools other than Tom?
 
 DV: JW has done
 
+JW: I am not using pyOSCAR but it was helpful how to see how it interacts with API. I have my own version l have one URbl (?) based version same capability further along observations side. We have spoken how to make one common approach of doing this might be python based for example rather that different approaches. It will be helpful for the community. 
+
+JK: any body else know of the library developed by Tom? Do you find it useful or difficult? It will be useful.
+
+AV: we looked at the documentation more like example how IPR works as its documentation is not clear and it is easier to develop your own code.
+
+TK: It is more for reference. Some people can use it directly or for just for reference – how things work. We have cases sometimes used directly or others just looking at them. 
+
+JV: used single command to ad xml and python script to upload. Instructed Tom from WDCPC to use them with simple instructions/description and he responded he is ready to try them himself. 
+
+JK: we want all pieces on this topic, documentation, scripts, codes and links at one place or linked to places where pieces can be found on github. Markus – please talk to Richard Richter if you can put your workflow, code, xml, MD to give will be great. 
+
+TK: For all activities we work on we typically have an page (wiki or other page) in repositories called  “implementations” with information and note their progress and where people can see which way they can go. We can have a diagram what the data centers are doing and provide as much details as possible so people can see what can be done and decide which way to go. 
+
+AK: We work on the need to centralize and synchronize MD with GAWSIS and keep it up to date. I will report on the progress we made is on centralizations and activities. Current handling of MD is: There are 2 types MD handlers. Common and each WDC specific MD. Specific MD should be collected in processes independently by each WDC. Common MD can be split in 2 – core and extended MD. Common is basic – stations info, no room for each WDC to be involved. Once a week we check it. No discrepancies do exist now. When new station wants to be created in WDCGG we advise them to go to GAWSIS for GAW ID and enter common MD in GAWSIS. Discrepancies might exists when they send data we ask them to update MD. We need to align our MD with GAWSIS. Common MD goes to GAWSIS before. Extended MD might not be always present and need manual check. Centralized data submission is recommended. We need to establish MD distribution scheme. Work started work on expansion.  Handling common MD is as before. Contributors enter Common MD in GAWSIS but entering extended MD in WDCGG who will send in xml file to GAWSIS and it stores extended MD.  Challenges – create and combine MD in xml format to be decoded by OSCAR service. We use xml converter for one station in Japan as example done with warning. Thank you for the needed cooperation to Drasko and Lucia.  
+
+It was possible to register new station contact, station PI but only possible to update station WDGG observation without other WDCGG information. To finish xml conversion without losing any piece of information when converting but we get warnings for lack of required items in data device information. If it is possible to change  - problem is we can only add information on station for Japanese stations – this is policy issue permissions. No technical issue. Need to have contact for each data set . We needed to develop tools for GAWSIS. 
+
+JK: I take note of slides and look at those – have you created tickets in the system? Was it reported to OSCAR helpdesk. 
+
+AK: some ID help from Drasko and Lucia.
+
+JK: Drasko to follow up with this. Not aware of xmls that are uploaded as I am not on their flow. I can look at some examples- files if format was not in proper was or there was machinery issue. Limitations to observation points might be related to what is your role in OSCAR. Question is what identity you used- may be it was as NHMS not as WDCGG center. Those 2 identities are different. As WDCGG you can not use NHMS role. 
+What I would like to note is that the MD flow described by you is exactly how we as a group need to agree on to the exchange of MD with other archives global or problematic.  Common/basic/station MD is best left to be entered and updated by member countries operating stations as in GAW IP. Implication to become GAW station should proceed through registration in GAWSIS/OSCAR first with station MD then to submit data to DC. Archives will provide so called Extended/Advanced MD in xml.  For CNs we can not enforce this but makes a lot of sense to operate this way with MD handling.
+
+AV:  One comment. The schema might be a bit more complicated.  **ICOS** is CNs in Citrec. I worked to register stations in OSCAR which are part of ICOS and we plan to update our metadata directly in GAWSIS ourselves for example instrument information we will make live to have always synchronization between what we have in ICOS and GAWSIS. To get information in real time from stations and entered in GAWSIS using xml transfer of those MD. Now 34 stations are being registered in OSCAR - done. I had some difficulties, found some lack of clarity in how the interface is working and MD. Those stations are also TCONN stations and it is difficult to see in the interface if those are TCONN stations or ICOS, some PIs already registered some stations, we corrected some but those are not that obvious in the system. 
+
+JK: This is really weak and difficult spot.  TCONN, ICOS, WDCGG all deal with GHG and most data and MD station are entered in WDCGG following desired procedures – Q is who updates the MD station in OSCAR and GAWSIS? We somehow need to agree amongst those involved. A technical solution could be made but this is a governance problem. 
+
+AV: It is both. If you have uniform MD in different parts of the system it should be one flow to go in OSCAR and not coming from WDC – information goes around and there will be differences from different systems which is something that should be avoided. 
+
+JK: How you would resolve this problem?
+
+AV: there should be only one flow MD going in this system: basic information comes from PIs- they maintain the instrumentation they have a work Flow and provenance of data is kept in MD flow and ICOS portal keeps it in their then this information to flow to GAWSIS then to WDC and then WDCGG can be the source of MD  for stations that are not in ICOS but for all MD but it needs to be decided who is responsible for what. 
+
+JK: It is governance question. Problem to agree between different players. We want to avoid – same observations are registered several times in OSCAR and found several times in various archives without knowing it is the same. We need to put down on flow diagram and see how this could be put into practice to have one source multiple synchronizations. 
+
+AV: From design criteria and architecture there should be one direction flow for one station for setting MD. Reading MD can be from multiple directions. 
+
+JK: this is exactly what I tried to present in my slides last time and Atsyia picked some of that and presented in his slides. May be we are not there yet and we still need to agree for every single archive with MD submitted. 
+
+JW: to address the technical side of this question. I think there is larger hurdle in that area. The biggest challenge I have is to deal with older information which was entered years ago that was ported in OSCAR and WIGOS MD.  Others also had experienced it. Fixing this is much harder than starting with new station and entering information. Can we consider onetime purge of atmospheric composition information and start on clean. This will be technical away easier to move forward if we have this case. We try to fix now and we try to enter new information and that is hard. My situation is not as difficult as TCCON and ICOS we just heard of. 
+
+JK:  I am not opposed to removing wrong information from the system.  If this turns to be THE WAY TO GO solution to have be able to assure up to date and comprehensive documentation and to be maintained  we can consider this and do this. 
+
+JW: If we have a system decided on how to have flow and purged all information it will be easier to put all information in. 
+
+JK: Dietrich – where the interference between ICOS and TCONN comes from – from the couple of stations where we both have observations on same station and they both observe GHGs ? 
+
+AV: I identified CO2 for 2 stations but it is not clear in the current interface to distinguish. ICOS measures vertical profile of CO2, TCCON also. So we need to repeat CO2 for each elevation with same instrument. There is a distinction if it is column on other but needs to be repeated for each elevation in MD. Such details and operational stuff we probably need to discuss in other place – with people from WMDC. 
+
+JK: I propose that all groups who have a stake in GHG form a sub group to discuss this how to deal with it. I can participate or not. I can not resolve personally those things. Alex, Dietrich and Atsua should be part of this discussion. Drasko could support it. Have telecon and identify issues, couple examples from general issues and provide suggestions for concreate solutions. 
+
+AV:  Reactive Gases people might also need to participate in.
+
+JK: Those might be 2 different groups. We must have concrete plan and be sure it will work. We must make sure we have all accurate information to put in.   Purging can be done in seconds. Other work needs to be done and it might need a little longer and we need to have plan for that and we are sure the result will be what we want it to be then we can consider. Technically we can do that. 
+
+AV: Lets do that. 
+
+DV: Updates from CNs. I will present personally input from SHADOZ as I was asked. Others can do present themselves. First is Dietrich.
+
+DF: **TCCON** is ground-based FTIR Stations which are measuring column averaged GHG. Number stations are the same as in 2019. There is no central organization or funding whatsoever but we have common standards and define them in our community and the goal is to have highest precision column averaged observations of CH4, CO2, CO, N2O for cal/ver of respective satellite observations. We started this work 3 months ago. I am the contact and TCCON deputy chair , station PI and the TCCON chairs are very interested to have TCCON in OSCAR  and I am the person to be contacted for OSCAR and I am already responsible for set up and maintenance generating xml MD to generate for TCOON for our DOIs. We try to do good in to fill metadata site. Current status- there is outdated MD for few stations in OSCAR/GAWSIS as MD is not maintained there. Those were entered when TCCON initially joined GAG years ago by CALTEC with 17 stations were at that time. Some of those closed mean time and number of others were set up. There will have to be some deletions. I personally agree that it is easier to deleted old entries and start from scratch and enter new ones especially when it is dealt on individual one to one station basis with 1 or small number of TCCON people and our stations. This is the approach we have with xml data for DOIs as it would have been a nightmare to do this with individual PIs. I looked at WIGOS MD standard and what is required to be provided. I though a large part of those MD is same networkwide or information from stations which is in our DOI MD but also part needs to be collected from PIs such as station contact info for sites which info will change or could be changing. In 5-6 years we have new release of processing software and we reprocess everything and update MD for DOIs and this will be the time to do this collection of information and fill all WIGOS fields. We are currently in process of rolling out next re-reprocessing  update of DOIs and we set up tools to easier collect MD that are site specific from PIs. There is no web based tool for this. I made this tool but will update it to include all forms we need to ask for WIGOS MD that is not yet part of our DOI MD: Same process for DOI update will collect the MD needed for WIGOS and internal needs. Realistically to do this is the spring 2021. We will be updating our internal MD by December and od in several rounds. No quick solution but early 2021 is realistic. I need to know if WIGOS is a moving target or is set. If it is set and I can ask our PIs for those fields of information and it will be it or will change by the time we gather info. 
+
+JK: Most MD elements in OSCAR are time stamped contacts are not but are the most recently available. Most of information is time stamped. There is a history. If several stations are no in operation it does not mean that they should not show. They were historically there and will stay. This is explicitly in WMO WIGOS effort – record of observations. Analysis part of OSCAR to go back and show the situation of networks in the past and this adds additional layer of complexity. 
+
+DF: If MD of old stations does not interfere. 
+
+JK: It can not be moving target but standards evolve and need backward compatibility, with control process we are at the end of 1 version approved by WMO. Not going to change dramatically in context but how in is presented but for few year there will be backward compatibility
+
+DF: Challenge is info I get from PIs if need to change.  
 
 
 
@@ -184,3 +254,7 @@ ________________________________________________________________________________
 **AI2**: CV to create first draft GAW report on data QA-QC and then all will comment and edit along with provision of additional information 
 
 **AI3**: Collecting requirements forward for modifiers and variables and work to develop appropriate data model for how we can represent them (MF, GC, JW, JK) 
+
+**AI4:**  AK reported for WDCGG problem that can only add information on station for Japanese stations – this is policy issue permissions. No technical issue. Need to have contact for each data set doing this work or to be given authorization. (SN, JK, OSCAR team, WIGOS management? Who needs to be engaged to resolve such issues)
+
+**AI5:** All groups who have a stake in GHG to form a sub group to discuss how to deal with MD flow. Have telecon and identify issues, couple examples from general issues and provide suggestions for concreate solutions for GHG.  (Alex, Dietrich and Atsua should be part of this discussion, Drasko could support it.)
