@@ -54,4 +54,4 @@ Partly covered in discussion under 3, will be taken up again and worke on in bet
 None
 
 ## 7. Next meeting
-25 March 11:00-13:00 UTC (12:00-14:00 Geneva)
+25 March 12:00-14:00 UTC (13:00-15:00 Geneva)
