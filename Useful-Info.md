@@ -180,6 +180,10 @@ https://github.com/wmo-im/wmds/tree/master/tables_en
 Oxygen 
 XMLSpy
 
+## MPLNET WMDR XML Files, JSON template and XML file example
+
+https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/Welton%20WMDR%20Presentation%20August%202020.pdf
+
 ## Useful Presentations and Other Documnets
 
 # Introduction_WIGOS_metadata_standard
