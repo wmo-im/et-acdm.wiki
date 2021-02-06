@@ -4,11 +4,13 @@
 # Venue
 Telecon
 
-# Participants
+# Invitees / Participants
 - Jörg Klausen (@joergklausen, chair)
 - Stoyka Netcheva (@Netcheva, WMO)
 - Anna Milan (@amilan17, WMO)
-<!--
+- Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
+- Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
+- Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET 
 - Christopher Lehmann                        
 - Tom Kralidis
 - Alex Vermeulen
@@ -25,7 +27,6 @@ Telecon
 - Keiichi Sato
 - Markus Fiebig
 - Martin Schultz
--->
 
 ## Excused
 
