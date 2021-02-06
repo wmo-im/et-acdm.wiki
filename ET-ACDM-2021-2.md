@@ -11,6 +11,7 @@ Telecon
 - Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
 - Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
 - Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET 
+- Bret Schichtel, Schichtel@cira.colostate.edu, IMPROVE)
 - Christopher Lehmann                        
 - Tom Kralidis
 - Alex Vermeulen
