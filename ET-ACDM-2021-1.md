@@ -9,7 +9,6 @@ Telecon
 - Stoyka Netcheva (WMO)
 - Christopher Lehmann                        
 - Tom Kralidis
-- Alex Vermeulen
 - Judd Welton
 - Jeannette Wild
 - Eduardo Landulfo
@@ -20,6 +19,8 @@ Telecon
 - Corinne Galy-Lacaux
 - Atsuya Kinoshita 
 - Keiichi Sato
+- Nobo Sugimoto 
+- Vincent-Henri Peuch 
 
 ## Excused
 - Markus Fiebig
