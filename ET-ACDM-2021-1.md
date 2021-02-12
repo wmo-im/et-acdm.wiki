@@ -87,7 +87,7 @@ The work plan is the operation of the data centers which is a big achievement an
 
 The link of the data centers to the central repository in terms of the metadata. The word data centers being connected operationally to the system. We would like to see some of the data centers of the contributing networks also be linked operationally.
 
-	Links with SAG and other GAW and WMO Expert Teams 
+	Links with SAGs and other GAW and WMO Expert Teams 
 
 Our work plan is also to respond to the SAGs requests. They need to address our ET and to share the requirements with us. We will, as a team, be also proactive towards the SAGs in, in advising the program, but in terms of data management.  It's through reports to the SSC periodically that we can raise our voice otherwise.  SAGs can also request what we should discuss and work on because the SAGs at least historically have been also in very close contact to the scientific users and the service-oriented uses of the data that are being generated.
 
