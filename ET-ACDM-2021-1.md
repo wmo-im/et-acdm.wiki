@@ -86,9 +86,12 @@ The work plan is the operation of the data centers which is a big achievement an
 	Improved discoverability, linking DC and DB 
 
 The link of the data centers to the central repository in terms of the metadata. The word data centers being connected operationally to the system. We would like to see some of the data centers of the contributing networks also be linked operationally.
-Links with SAG and other GAW and WMO Expert Teams 
+
+	Links with SAG and other GAW and WMO Expert Teams 
+
 Our work plan is also to respond to the SAGs requests. They need to address our ET and to share the requirements with us. We will, as a team, be also proactive towards the SAGs in, in advising the program, but in terms of data management.  It's through reports to the SSC periodically that we can raise our voice otherwise.  SAGs can also request what we should discuss and work on because the SAGs at least historically have been also in very close contact to the scientific users and the service-oriented uses of the data that are being generated.
-KPIs
+
+	KPIs
 
 A very specific task is to develop a common set of KPIs for the data centers supporting GAW. This is proposed for discussion, but it would be a good idea to develop a set of KPIs. It helps justify all the achievements also to individual funding agencies. And it may also help to identify particular areas of concern and where further evolution may be beneficial. 
 
