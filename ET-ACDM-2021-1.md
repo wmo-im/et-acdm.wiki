@@ -60,7 +60,7 @@ The first bullet on the presentation is the big achievement of this team to oper
 The ongoing work was discussed through 6 meetings in 2020. It included contributions to the SAGs join session and to the WMO data conference, and our contribution, our perspective from the atmospheric composition community was well-received. The WMO is working on a new data policy resolution under the working title resolution 42 in the response to all open questions at the conference and that work is coming along well. JK as part of the task team on WIGOS metadata we have established a working group (an ad hoc team) on atmospheric composition vocabulary. 
 JK would like to present the status and how the data centers contribute to the central repository, a metadata repository that WMO is responsible for, and that MeteoSwiss operates on WMO behalf.
 
-	PID and the DOI 
+	PID and DOI 
 
 A slide summarizes the status of PID and the DOI and our discussions. This discussion has not come to an end as to how we want to implement this and what guidance we can give to, to the program and to ourselves in the end. 
 
