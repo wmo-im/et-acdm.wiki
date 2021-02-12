@@ -82,10 +82,11 @@ One interesting part from a presentation at WMO conference is the actual driver 
 
 	Capacity building 
 
-The work plan is the operation of the data centers which is a big achievement and a big task all in itself. It's an activity that we do and should do and should be doing. Let's try to consult each other in terms of how the data centers evolve. I think all your peers have good advice and a lot of experience and they can help. We can help each other to, to evolve towards improved services. Certainly, to support users provided feedback to our team. 
+The work plan is the operation of the data centers which is a big achievement and a big task all in itself. It's an activity that we do and should do and should be doing. Let's try to consult each other in terms of how the data centers evolve. All your peers have good advice and a lot of experience and they can help. We can help each other to, to evolve towards improved services. Certainly, to support users provided feedback to our team. 
+	
 	Improved discoverability, linking DC and DB 
 
-The link of the data centers to the central repository in terms of the metadata. The word data centers being connected operationally to the system. We would like to see some of the data centers of the contributing networks also be linked operationally.
+The link of the data centers to the central repository comes in terms of the common/WIGOS metadata and then the world data centers are being connected operationally to the system. We would like to see some of the data centers of the contributing networks also be linked operationally.
 
 	Links with SAGs and other GAW and WMO Expert Teams 
 
@@ -105,7 +106,7 @@ From SHADOZ came the question about how to organize the metadata management when
 
 We need to continue updates and additions to the code list. That is something that Judd brought in and Joerg fully agree. This TT working group is dealing with this aspect now. And Joerg can say that input from all the team is welcome. Some of have been already engaged. NILU is engaged and everybody is welcome to put in their requirements. So that this can converge to something much better than what it is today. 
 
-Very practical request also from Judd referring to the use of the GTS. Joerg doesn't have the response immediately. So this is something we need to perhaps devote one of the next meetings. 
+Very practical request from Judd referring to the use of the GTS. Joerg doesn't have the response immediately. So this is something we need to perhaps devote one of the next meetings. 
 
 JW: It goes closely related to that issue of creating new stations in OSCAR and I have a bunch of them for instance, that I don't have a good way to create because of the various issues with the national representatives and things like that. But I think that's closely related to this issue because to solve what's listed there probably involves the national rep.
 
