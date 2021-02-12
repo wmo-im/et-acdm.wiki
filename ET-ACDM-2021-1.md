@@ -29,7 +29,7 @@ Telecon
 # Agenda
 1. Welcome, acceptance of agenda (5')
 1. Acceptance of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-6) of previous meeting (5')
-1. Review of the slide deck for SSC presentation and the work plan [jkl 15’ + 35’ discussion] 
+1. Review of the [slide deck](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/2021_SSC_day3_ET-ACDM_JKlausen.pdf) for SSC presentation and the work plan [jkl 15’ + 35’ discussion] 
 1. Report on the status of aligning metadata of each WDC and other DC to GAWSIS-OSCAR/Surface [all 30’] 
 1. Inform the team on TT-WIGOSMD activities [jkl 5’] 
 1. AOB [all 15’] 
@@ -43,7 +43,7 @@ Agenda accepted
 Minutes accepted
 
 ## 3. Review of the slide deck for SSC presentation and the work plan
-Discussion and real-time amendments to slide deck. Posted [insert url]().
+Discussion and real-time amendments to [slide deck](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/2021_SSC_day3_ET-ACDM_JKlausen.pdf). Posted [insert url]().
 
 JK as the chair of the team has been invited to give 10 minutes presentation at the next Scientific Steering Committee (SSC) meeting during the week of 11 February about our work plan and to highlight issues that SSC should address. We are opening our meeting to topics and ideas for the implementation plan that is coming up very soon. A slide deck was prepared by Joerg based on the input from each one of WDCs and CNs. The intention is to Update and amend presentation where is needed in real time. A short sum up and to inform the team on operational achievements at each center is also expected at this meeting which information is added at the end of the slide deck and SSC would get the whole deck and review it outside of the meeting which is very limited in time due to its remote character. Joerg extracted from all individual inputs the information in response to the requirements that will be given at the presentation.
 
@@ -53,7 +53,7 @@ There are a number of tasks or topics that should be addressed as an expert team
 
 The first bullet on the presentation is the big achievement of this team to operate and maintain these data centers and databases. JK is congratulating all participants who are engaged in doing this and thank you them for supporting the GAW program and the wider atmospheric composition community with this operational task.
 
-**All participants in the meeting and those who were not able to participants are invited to give feedback on what they would like to see on the work plan and the presentation slides in addition to what Joerg included based on his knowledge and the information on individual slides during the current meeting and within one week time we have by the meeting.**  
+**All participants in the meeting and those who were not able to participants are invited to review the [deck](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/2021_SSC_day3_ET-ACDM_JKlausen.pdf) and provide feedback on what they would like to see on the work plan and the presentation slides in addition to what Joerg included based on his knowledge and the information on individual slides during the current meeting and within one week time we have by the meeting.**  
 
 	Operation, achievements 
 
@@ -84,10 +84,12 @@ One interesting part from a presentation at WMO conference is the actual driver 
 
 The work plan is the operation of the data centers which is a big achievement and a big task all in itself. It's an activity that we do and should do and should be doing. Let's try to consult each other in terms of how the data centers evolve. I think all your peers have good advice and a lot of experience and they can help. We can help each other to, to evolve towards improved services. Certainly, to support users provided feedback to our team. 
 	Improved discoverability, linking DC and DB 
+
 The link of the data centers to the central repository in terms of the metadata. The word data centers being connected operationally to the system. We would like to see some of the data centers of the contributing networks also be linked operationally.
 Links with SAG and other GAW and WMO Expert Teams 
 Our work plan is also to respond to the SAGs requests. They need to address our ET and to share the requirements with us. We will, as a team, be also proactive towards the SAGs in, in advising the program, but in terms of data management.  It's through reports to the SSC periodically that we can raise our voice otherwise.  SAGs can also request what we should discuss and work on because the SAGs at least historically have been also in very close contact to the scientific users and the service-oriented uses of the data that are being generated.
 KPIs
+
 A very specific task is to develop a common set of KPIs for the data centers supporting GAW. This is proposed for discussion, but it would be a good idea to develop a set of KPIs. It helps justify all the achievements also to individual funding agencies. And it may also help to identify particular areas of concern and where further evolution may be beneficial. 
 
 	NRT
