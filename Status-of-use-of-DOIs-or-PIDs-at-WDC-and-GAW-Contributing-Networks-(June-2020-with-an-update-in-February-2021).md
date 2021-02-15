@@ -51,7 +51,7 @@ We have been asked by the contributor, "Do DOI be given to submitted data?".  Al
 
  * **Name of Data Centre/Network:** NASA Micro Pulse Lidar Network (MPLNET) (https://mplnet.gsfc.nasa.gov)
 
-    **Are DOIs or PIDs implemented in your Centre or Network?** No
+    **Are DOIs or PIDs implemented in your Centre or Network?** No  Update in February 2021: The administrative process of NASA for their implementation has started.   
 
     _If Not, Please provide information:_ Use of DOI are desired at project and site level. Some discussion about NASA maintaining DOIs occurred at last team meeting in VA.
 
@@ -96,6 +96,7 @@ No not yet.  We are going to obtain a SHADOZ project DOI as a whole to start.  O
 A NASA DAAC (Distributed Active Archive Center) is not necessary for this as we support our own data archive and do not need their full services.
 NASA Data Portal should be acceptable for major publishers.
 We are considering individual DOIs for our 14 stations in the future.  We have several data originators and some stations that are used individually that could be cited with their own DOI.
+Update in February 2021: Administrative process of NASA for their implementation has started. 
 
 
 ***
@@ -121,6 +122,8 @@ The WDC-PC is evaluating the utility of registering its data sets through Zenodo
 _If Yes, Please provide a description and example of what is implemented and name of the organization which maintains them._ 
 
 In progress.  We plan to create DOIs at the Instrument Working Group level.  We are working with EVDC.
+
+Update February 2021: NDACC does publish DOI. It is actively used.
 
 ***
 
