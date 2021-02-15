@@ -83,7 +83,8 @@ We have been asked by the contributor, "Do DOI be given to submitted data?".  Al
 Yes, ASDC and other DAACs have started to assign DOIs for airborne field studies. The DOIs are typically developed through discussions between DAACs and project principal investigators.  The DOIs for data archived or to be archived at ASDC are given at the project level even for the projects with multiple field deployments, e.g., 10.5067/Suborbital/NAAMES/DATA001 or 10.5067/Suborbital/KORUSAQ/DATA01.  This approach was strongly advocated by the project PIs with the  intent to keep the data set as a package and to streamline the data citation for manuscript development.  DAACs, however, raised the DOI specificity issue.   One compromise solution proposed recently is to have a project level DOI and DOIs specific to each data product, which may involve 100+ DOIs for a large project.  In addition, some other DAAC explored the manuscript DOI approach, i.e., assigning a static DOI to all data used to develop the manuscript.   Hopefully, there will be a standard process established in a few years.
 
 ASDC assigns DOI as per NASA’s EOSDIS guidelines. Datacite.org is used to register and assign DOI for data collections. For example, a data collection from the DISCOVER-AQ project can be found at https://search.datacite.org/works/10.5067/aircraft/discover-aq/aerosol-tracegas with the DOI https://doi.org/10.5067/aircraft/discover-aq/aerosol-tracegas and corresponding landing page at ASDC https://asdc.larc.nasa.gov/project/DISCOVER-AQ/DISCOVER-AQ_Aircraft_insitu_TraceGas_Data_1 
-This data set DOI may also be searched at data.nasa.gov, fo example: https://data.nasa.gov/dataset/DISCOVER-AQ-P-3B-Aircraft-in-situ-Trace-Gas-Measur/ck3w-qa6s 
+
+This data set DOI may also be searched at data.nasa.gov, for example: https://data.nasa.gov/dataset/DISCOVER-AQ-P-3B-Aircraft-in-situ-Trace-Gas-Measur/ck3w-qa6s 
 
 
 ***
@@ -96,6 +97,7 @@ No not yet.  We are going to obtain a SHADOZ project DOI as a whole to start.  O
 A NASA DAAC (Distributed Active Archive Center) is not necessary for this as we support our own data archive and do not need their full services.
 NASA Data Portal should be acceptable for major publishers.
 We are considering individual DOIs for our 14 stations in the future.  We have several data originators and some stations that are used individually that could be cited with their own DOI.
+
 Update in February 2021: Administrative process of NASA for their implementation has started. 
 
 
