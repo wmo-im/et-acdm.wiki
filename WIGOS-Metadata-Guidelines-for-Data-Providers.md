@@ -49,6 +49,7 @@ In a practical sense, it is useful to consider who should be the single source o
 - missing code list / vocabularity elements --> request additions at <https://github.com/wmo-im/wmds>
 
 ## Use cases and XML examples
+- [PHP solution](https://github.com/mustafaserttr/PhpOscar) developed by Mustafa Sert
 
 ## [User Guides on How to ...](https://github.com/wmo-cop/et-wdc/wiki/User-Guides-on-How-to-...)
 
