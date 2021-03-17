@@ -36,7 +36,7 @@ Telecon
 1. Acceptance of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-1) of previous meeting (5')
 1. Code list management in WMO [AM, 15' + 10' discussion]
 1. Conclusions from SSC meeting [jkl 10’ + 15’ discussion] 
-1. ...
+1. Use cases for WIGOS metadata and strategies for XML file generation [jkl 20' + 20' discussion]
 1. AOB [all 15’] 
 1. Next meeting proposed for 25 May 11:00-13:00 UTC (13:00-15:00 Geneva)
 
