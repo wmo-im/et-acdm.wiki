@@ -34,7 +34,6 @@ Telecon
 ## Excused
 - Eduardo Landulfo
 - Terry Nakajima
-- Lucia Cappelletti 
 
 # Agenda
 1. Welcome, acceptance of agenda (5')
