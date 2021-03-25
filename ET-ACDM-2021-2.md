@@ -29,12 +29,10 @@ Telecon
 
 ## Excused
 - Eduardo Landulfo
-- Terry Nakajima
 - Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
 - Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
 - Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET 
-- Bret Schichtel, Schichtel@cira.colostate.edu, IMPROVE)
-                    
+- Bret Schichtel, Schichtel@cira.colostate.edu, IMPROVE)                    
 - Alex Vermeulen
 - Dietrich Feist
 
@@ -66,5 +64,5 @@ Telecon
 
 ## 7. AOB 
 
-## 8. Next meeting
+## 8. Next meeting: 25 May 2025 11:00-13:00 UTC (13:00-15:00 Geneva) 
 
