@@ -8,32 +8,35 @@ Telecon
 - Jörg Klausen (@joergklausen, chair)
 - Stoyka Netcheva (@Netcheva, WMO)
 - Anna Milan (@amilan17, WMO)
-- Timo Proescholdt (WMO)
-- Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
-- Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
-- Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET 
-- Bret Schichtel, Schichtel@cira.colostate.edu, IMPROVE)
-- Christopher Lehmann                        
-- Tom Kralidis
-- Alex Vermeulen
-- Judd Welton
-- Jeannette Wild
-- Eduardo Landulfo
-- Dietrich Feist
+- Timo Proescholdt (@kurt-hectic, WMO), partly
+- Judd Welton (@ejwelton)
 - Gao Chen
-- Lucia Cappelletti 
 - Kjetil Tørseth 
 - Debra Kollonige
 - Ryan Stauffer  
 - Atsuya Kinoshita 
 - Keiichi Sato
 - Markus Fiebig
+- Tom Kralidis
 - Martin Schultz
 - Tomoaki Nishizawa (SKYNET)
+- Jeannette Wild
+- Damien Boulanger
+- Claudia Volosciuk
+- Martine de Mazière
+- Valérie Thouret
 
 ## Excused
 - Eduardo Landulfo
 - Terry Nakajima
+- Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
+- Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
+- Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET 
+- Bret Schichtel, Schichtel@cira.colostate.edu, IMPROVE)
+- Christopher Lehmann                        
+- Alex Vermeulen
+- Dietrich Feist
+
 
 # Agenda
 1. Welcome, acceptance of agenda (5')
