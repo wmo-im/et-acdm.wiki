@@ -46,7 +46,7 @@ Telecon
 1. Conclusions from SSC meeting [jkl 10’ + 15’ discussion] 
 1. Use cases for WIGOS metadata and strategies for XML file generation 
     1. Use cases and strategies [jkl 10' + 10' discussion]
-    1. Helper application to generate and upload XML files [Timo Pröscholdt, 10' + 10' discussion]
+    1. [Helper application](https://oscar.tools.wmo.int/web-client) to generate and upload XML files [Timo Pröscholdt, 10' + 10' discussion]
 1. Progress on [DOI and NetCDF implementation at WDCGG](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/ET-ACDM_2021_2_WDCGGs%20report_20210325.pdf) [AK, 10']
 1. AOB [all 15’] 
 1. Next meeting proposed for 25 May 11:00-13:00 UTC (13:00-15:00 Geneva)
