@@ -8,6 +8,7 @@ Telecon
 - Jörg Klausen (@joergklausen, chair)
 - Stoyka Netcheva (@Netcheva, WMO)
 - Anna Milan (@amilan17, WMO)
+- Timo Proescholdt (WMO)
 - Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
 - Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
 - Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET 
@@ -28,8 +29,11 @@ Telecon
 - Keiichi Sato
 - Markus Fiebig
 - Martin Schultz
+- Tomoaki Nishizawa (SKYNET)
 
 ## Excused
+- Eduardo Landulfo
+- Terry Nakajima
 
 # Agenda
 1. Welcome, acceptance of agenda (5')
