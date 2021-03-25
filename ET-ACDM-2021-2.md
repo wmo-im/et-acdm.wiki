@@ -25,6 +25,7 @@ Telecon
 - Claudia Volosciuk
 - Martine de Mazière
 - Valérie Thouret
+- Christopher Lehmann
 
 ## Excused
 - Eduardo Landulfo
@@ -33,7 +34,7 @@ Telecon
 - Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
 - Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET 
 - Bret Schichtel, Schichtel@cira.colostate.edu, IMPROVE)
-- Christopher Lehmann                        
+                    
 - Alex Vermeulen
 - Dietrich Feist
 
