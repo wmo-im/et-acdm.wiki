@@ -39,6 +39,7 @@ Telecon
 1. Use cases for WIGOS metadata and strategies for XML file generation 
     -- Use cases and strategies [jkl 10' + 10' discussion]
     -- Helper application to generate and upload XML files [Timo Pröscholdt, 10' + 10' discussion]
+1. Progress on DOI and NetCDF implementation at WDCGG [AK, 10']
 1. AOB [all 15’] 
 1. Next meeting proposed for 25 May 11:00-13:00 UTC (13:00-15:00 Geneva)
 
@@ -53,7 +54,9 @@ Telecon
 
 ## 5. ...
 
-## 6. AOB 
+## 6. ...
 
-## 7. Next meeting
+## 7. AOB 
+
+## 8. Next meeting
 
