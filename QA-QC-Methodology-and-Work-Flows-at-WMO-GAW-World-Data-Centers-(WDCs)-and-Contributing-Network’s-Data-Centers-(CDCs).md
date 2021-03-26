@@ -5,6 +5,9 @@ Editor: Claudia Volosciuk, WMO
 The following is the intended outline of the report
 ## Motivation and Background
 ## Generic work-flow for QA/QC of atmospheric observations
+
+Insert a BPMN diagram or similar, showing the steps involved; serves as a guide to the document at the same time.
+
 - Formal validation
 - Screening of Submitted Station Data for Quality Control
 - In-depth Assessment of Data Quality
@@ -12,8 +15,8 @@ The following is the intended outline of the report
 - Versioning of data sets incl. potential reprocessing
 ## Training material
 
-To be developed once the other chapters are more mature:
 ## Recommendations 
+To be developed once the other chapters are more mature:
 - To data submitters
 - To data users
 ## Future activities
