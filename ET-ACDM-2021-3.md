@@ -42,7 +42,7 @@ Telecon
 1. Acceptance of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-2) of previous meeting (5')
 1. Contribution to GAW Quadrennial Symposium
 1. Update on TT-WIGOSMD / WG-ACV [jkl 10’ + 15’ discussion] 
-1. Status of linking data centres to OSCAR/Surface [AK, 10']
+1. Status of linking data centres to OSCAR/Surface [xx, nn']
 1. AOB [all 15’] 
 1. Next meeting proposed for xxx 11:00-13:00 UTC (13:00-15:00 Geneva)
 
