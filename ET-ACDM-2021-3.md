@@ -61,5 +61,5 @@ Telecon
 
 ## 7. AOB 
 
-## 8. Next meeting: xxx 2025 11:00-13:00 UTC (13:00-15:00 Geneva) 
+## 8. Next meeting: xxx 2021 11:00-13:00 UTC (13:00-15:00 Geneva) 
 
