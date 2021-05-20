@@ -1,5 +1,5 @@
 # Date and Time
-25 March 12:00-14:00 UTC (13:00-15:00 Geneva)
+25 May 12:00-14:00 UTC (13:00-15:00 Geneva)
 
 # Venue
 Telecon
@@ -26,8 +26,6 @@ Telecon
 - Martine de Mazière
 - Valérie Thouret
 - Christopher Lehmann
-
-## Excused
 - Eduardo Landulfo
 - Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
 - Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
@@ -35,6 +33,8 @@ Telecon
 - Bret Schichtel, Schichtel@cira.colostate.edu, IMPROVE)                    
 - Alex Vermeulen
 - Dietrich Feist
+
+## Excused
 
 
 # Agenda
