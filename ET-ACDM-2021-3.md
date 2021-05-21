@@ -39,7 +39,7 @@ Telecon
 # Agenda
 1. Welcome, acceptance of agenda (5')
 2. Acceptance of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-2) of previous meeting (5')
-3. Contribution to GAW Quadrennial Symposium
+3. Contribution to [GAW Quadrennial Symposium](https://community.wmo.int/meetings/gaw-symposium-2021)
 4. Update on TT-WIGOSMD / WG-ACV [jkl 10’ + 15’ discussion] 
 5. Status of linking data centres to OSCAR/Surface [xx, nn']
 6. AOB [all 15’] 
@@ -60,6 +60,36 @@ Telecon
 ## 6. 
 
 ## 7. AOB 
+______________________________________________________________________________________________
+# NEWS
+
+## Message from the Chair
+
+Dear colleagues, ET-ACDM members,
+
+Today, 1 April 2021, the draft resolution for a WMO Unified Data Policy for the International Exchange of Earth System Data became available online [[0]](https://meetings.wmo.int/INFCOM-1-III/_layouts/15/WopiFrame.aspx?sourcedoc=/INFCOM-1-III/English/1.%20DRAFTS%20FOR%20DISCUSSION/INFCOM-1(III)-d05-1-5-WMO-UNIFIED-POLICY-EARTH-SYSTEM-DATA-draft1_en.docx&action=default). 
+
+This document is the result of a longer process and a lot of consultations amongst Members and various interest groups. I believe, the Study Group on Data Issues and Policies (SG-DIP) [[1]](https://community.wmo.int/governance/commission-membership/commission-observation-infrastructures-and-information-systems-infcom/commission-infrastructure-officers/infcom-management-group/study-group-data-issues-and-policies-sg-dip) has managed to produce a draft resolution that is a significant step forward in terms of 
+
+-	re-confirming the need for free and unrestricted exchange of data including but going beyond the classical weather and climate observations, 
+
+-	acknowledging the importance of atmospheric composition, hydrological and cryosphere, ocean and outer space observations as part of an Earth 
+
+System approach
+
+-	acknowledging the requirements, in particular of academia, for attribution and licensing of data
+
+-	addressing private-public partnerships and the commercial weather enterprise
+
+This is a policy document, not a technical regulation, and aspects like the exact nature of licensing (with the intention to guarantee free and open exchange, or with the intention to put certain conditions on use of data) and attribution need to be specified in more technical documents.
+We hope that this draft is acceptable to and will be supported by Members, and we encourage you to review it. Should you desire to make comments, the mechanism to do so at this stage is through your national delegation to the upcoming INFCOM-1 Part III session, taking place 12-16 April [[2]](https://meetings.wmo.int/INFCOM-1-III/SitePages/Tentative%20Workplan.aspx?CalendarDate=12/04/2021&CalendarPeriod=week).
+
+Kind regards
+
+Jörg
+
+
+##  WIGOS newsletter
 
 ## **WIGOS training videos**
 1.	Check out “OSCAR DataBase Introduction” from WMO - OMM on Vimeo. 
