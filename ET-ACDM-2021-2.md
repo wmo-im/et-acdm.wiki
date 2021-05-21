@@ -47,7 +47,7 @@ Telecon
     b. [Helper application](https://oscar.tools.wmo.int/web-client) to generate and upload XML files [Timo Pröscholdt, 10' + 10' discussion]
 6. Progress on [DOI and NetCDF implementation at WDCGG](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/ET-ACDM_2021_2_WDCGGs%20report_20210325.pdf) [AK, 10']
 7. AOB [all 15’] 
-    1. Outline of [Report on status of QA/QC methodology and procedures at data centers](https://github.com/wmo-cop/et-wdc/wiki/QA-QC-Methodology-and-Work-Flows-at-WMO-GAW-World-Data-Centers-(WDCs)-and-Contributing-Network%E2%80%99s-Data-Centers-(CDCs))
+    a. Outline of [Report on status of QA/QC methodology and procedures at data centers](https://github.com/wmo-cop/et-wdc/wiki/QA-QC-Methodology-and-Work-Flows-at-WMO-GAW-World-Data-Centers-(WDCs)-and-Contributing-Network%E2%80%99s-Data-Centers-(CDCs))
 8. Next meeting proposed for 25 May 11:00-13:00 UTC (13:00-15:00 Geneva)
 
 # Minutes
@@ -55,11 +55,16 @@ Telecon
 
 ## 2. Acceptance of minutes of previous meeting
 
-## 3. Anna Milan, WMO, Infrastructure Commission, provided short overview of the Amendment Process for WMDR and Codes Registry and responded to questions in connect of the work of ET-ACDM  and the Code Registry. The presentation included information on how changes in WIGOS, Code Lists, etc. are handled by WMO. Who does what, how is done, flow chart of moving request for changes (variables and names are hot topic), responsibilities and approval, timelines, publishing process. 2 types of processes exis:t fast track and standard. 2 fast track cycles are set in place in one year. 1st starting in February and ending in June and the 2d Starting in July and ending in November. WMO is considering how make this process more continuous. All stages in single cycle were described in who is responsible and what is the objective. List of refences was provided. 
+## 3. Code list management in WMO
 
-## 4. ...
+Anna Milan, WMO, Infrastructure Commission, provided short overview of the Amendment Process for WMDR and Codes Registry and responded to questions in connect of the work of ET-ACDM  and the Code Registry. The presentation included information on how changes in WIGOS, Code Lists, etc. are handled by WMO. Who does what, how is done, flow chart of moving request for changes (variables and names are hot topic), responsibilities and approval, timelines, publishing process. 2 types of processes exist fast track and standard. 2 fast track cycles are set in place in one year. 1st starting in February and ending in June and the 2d Starting in July and ending in November. WMO is considering how make this process more continuous. All stages in single cycle were described in who is responsible and what is the objective. List of refences was provided. 
 
-## 5. 
+## 4. Conclusions from SSC meeting
+
+
+
+## 5. Use cases for WIGOS metadata and strategies for XML file generation
+a 
 b Timo Proescholdt, WMO, Infrastructure Commission, presented features and made a demo of the New to be released WIGOS tools for editing information. The tool will be open and available publicly shortly after this meeting (next week).  Surface Station Template is available to registered users from OSCAR/Surface website and close to intuitive with some information to select from prepopulated fields. OSCAR/Surface Web Client Tool has been recently developed which allows batch operations in OSCAR/Surface. It is convenient to use for importing large number of stations. It could be sued for creating stations, changing WIGOS ID and affiliations, also for reflecting changes in the schedule. Timo committed to send information on its launching to the team to take advantage of its features. He also offered information or help to those who needed. Training material will be also available. WIGOS Learning Portal is visible to everyone without any login. NFPs (WIGOS, OSCAR/Surface and WDQMS) are encouraged to [register](https://etrp.wmo.int/course/view.php?id=146 ). 
 
 ## 6. ...
