@@ -89,7 +89,7 @@ Kind regards
 Jörg
 
 
-##  WIGOS newsletter
+##  WIGOS [newsletter](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/WIGOS_Newsletter_Vol7_N2_Apr2021.pdf)
 
 The third part of the first Session of the Infrastructure Commission Virtual Session was held 12-16 April 2021.
 
@@ -103,6 +103,12 @@ Future Operationalization of GAW and integration with INFCOM
 At the ninth virtual INFCOM Management Group meeting on 21 April 2021 Greg Carmichael, the chair of the Environmental Pollution and Atmospheric Chemistry Scientific Steering Committee that governs the Global Atmosphere Watch (GAW), presented the infrastructure components of GAW and the connections between GAW and INFCOM were discussed. Some key points of the discussion related to WIGOS are given here.
 
 Challenges regarding the nature of the observational infrastructure in GAW include: (i) stations are not always proposed/registered by Permanent Representatives (PRs), (ii) stations must be registered in the GAW Station Information System (GAWSIS) (required by the Manual on WIGOS) and use GAWSIS to submit applications for affiliation with GAW; (iii) WIGOS Station Identifiers can be assigned by the Secretariat, GAW National Focal points (NFPs) and Network Focal points in addition to PRs; and (iv) interactions between GAW NFPs and OSCAR/Surface NFPs need to be established. Progress was noted; for example, observational capabilities are in general increasing, new instrumentation is being evaluated (low-cost sensors, ozone instruments), and collaboration with the contributing networks is improving. GAW provides extensive contributions to the Rolling Review of Requirements process.
+
+It was noted that under INFCOM there are several elements/centres related to QA and instruments that are responsible for «all components of the Earth System», e.g. the Regional WIGOS Centres, and the Measurement Lead Centres. Their connection with the GAW Central Facilities has to be clarified.
+
+The GAW Expert Team on Data Management works on enhancing data management architectures to facilitate improved metadata exchange and interoperability, data discovery and analysis. GAW data is shared through seven World Data Centres (most are DCPC in WIS) and Data Centres of the contributing networks. Metadata is available through GAWSIS which is a part of OSCAR/Surface. Data have to be submitted to the data centres within 1 year since performance of measurements. Near Real Time data delivery remains a challenge for the research community.
+
+The situation is complex within GAW and there are a lot of interactions with INFCOM including OSCAR/Surface and WIGOS Station Identifiers.
 
 ## **WIGOS training videos**
 1.	Check out “OSCAR DataBase Introduction” from WMO - OMM on Vimeo. 
