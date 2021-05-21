@@ -40,7 +40,7 @@ Telecon
 # Agenda
 1. Welcome, acceptance of agenda (5')
 2. Acceptance of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-1) of previous meeting (5')
-3. Code list management in WMO [AM, 15' + 10' discussion]
+3. [Code list management](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/forET-WDC%20Anna%20Milan.pdf) in WMO [AM, 15' + 10' discussion]
 4. Conclusions from SSC meeting [jkl 10’ + 15’ discussion] 
 5. Use cases for WIGOS metadata and strategies for XML file generation 
     a. Use cases and strategies [jkl 10' + 10' discussion]
