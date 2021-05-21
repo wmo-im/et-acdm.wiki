@@ -24,8 +24,6 @@ Telecon
 - Martine de Mazière
 - Valérie Thouret
 - Christopher Lehmann
-
-## Excused
 - Ryan Stauffer 
 - Martin Schultz
 - Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
@@ -35,6 +33,8 @@ Telecon
 - Alex Vermeulen
 - Dietrich Feist
 - Eduardo Landulfo
+
+## Excused
 
 # Agenda
 1. Welcome, acceptance of agenda (5')
