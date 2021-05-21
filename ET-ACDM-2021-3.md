@@ -13,12 +13,10 @@ Telecon
 - Gao Chen
 - Kjetil Tørseth 
 - Debra Kollonige
-- Ryan Stauffer  
 - Atsuya Kinoshita 
 - Keiichi Sato
 - Markus Fiebig
 - Tom Kralidis
-- Martin Schultz
 - Tomoaki Nishizawa (SKYNET)
 - Jeannette Wild
 - Damien Boulanger
@@ -26,25 +24,27 @@ Telecon
 - Martine de Mazière
 - Valérie Thouret
 - Christopher Lehmann
-- Eduardo Landulfo
+
+## Excused
+- Ryan Stauffer 
+- Martin Schultz
 - Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
 - Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
 - Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET 
 - Bret Schichtel, Schichtel@cira.colostate.edu, IMPROVE)                    
 - Alex Vermeulen
 - Dietrich Feist
-
-## Excused
-
+- Eduardo Landulfo
 
 # Agenda
 1. Welcome, acceptance of agenda (5')
-1. Acceptance of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-2) of previous meeting (5')
-1. Contribution to GAW Quadrennial Symposium
-1. Update on TT-WIGOSMD / WG-ACV [jkl 10’ + 15’ discussion] 
-1. Status of linking data centres to OSCAR/Surface [xx, nn']
-1. AOB [all 15’] 
-1. Next meeting proposed for xxx 11:00-13:00 UTC (13:00-15:00 Geneva)
+2. Acceptance of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-2) of previous meeting (5')
+3. Contribution to GAW Quadrennial Symposium
+4. Update on TT-WIGOSMD / WG-ACV [jkl 10’ + 15’ discussion] 
+5. Status of linking data centres to OSCAR/Surface [xx, nn']
+6. AOB [all 15’] 
+    > Participation in the next [WMO Bulletin](https://public.wmo.int/en/resources/bulletin/guidelines) which will be on Data: atmospheric composition data and research perspective. 
+7. Next meeting proposed for xxx 11:00-13:00 UTC (13:00-15:00 Geneva)
 
 # Minutes
 ## 1. Welcome, acceptance of agenda
@@ -57,11 +57,11 @@ Telecon
 
 ## 5. ...
 
-## 6. ...
+## 6. 
 
 ## 7. AOB 
 
-WIGOS training videos
+## **WIGOS training videos**
 1.	Check out “OSCAR DataBase Introduction” from WMO - OMM on Vimeo. 
 The video is available for your viewing at [this link](https://vimeo.com/545498448). 
 
@@ -84,5 +84,5 @@ The video is available for your viewing at [this link](https://vimeo.com/5416654
 The video is available for your viewing at [this link](https://vimeo.com/544591747). 
 
 
-## 8. Next meeting: xxx 2021 11:00-13:00 UTC (13:00-15:00 Geneva) 
+## 8. Next meeting: 25 May 2021 11:00-13:00 UTC (13:00-15:00 Geneva) 
 
