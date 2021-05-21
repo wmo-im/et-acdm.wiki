@@ -70,7 +70,7 @@ a)
 
 b) Timo Proescholdt, WMO, Infrastructure Commission, presented features and made a demo of the New to be released WIGOS tools for editing information. The tool will be open and available publicly shortly after this meeting (next week).  Surface Station Template is available to registered users from OSCAR/Surface website and close to intuitive with some information to select from prepopulated fields. OSCAR/Surface [Web Client Tool](https://oscar.tools.wmo.int/web-client) has been recently developed which allows batch operations in OSCAR/Surface. It is convenient to use for importing large number of stations. It could be sued for creating stations, changing WIGOS ID and affiliations, also for reflecting changes in the schedule. Timo committed to send information on its launching to the team to take advantage of its features. He also offered information or help to those who needed. Training material will be also available. [WIGOS Learning Portal](https://etrp.wmo.int/course/view.php?id=146) is visible to everyone without any login. NFPs (WIGOS, OSCAR/Surface and WDQMS) are encouraged to [register](https://etrp.wmo.int/course/view.php?id=146 ). 
 
-## 6. ...
+## 6. Progress on DOI and NetCDF implementation at WDCGG
 
 ## 7. AOB 
 
