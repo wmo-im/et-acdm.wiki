@@ -81,36 +81,31 @@ Atsuya Kinoshita presented short summary on the progress made by WDCGG in implem
 
 ## 7.  Report on QA/QC Methodology used by WDC and Contributing Networks
 
-Status of QA/QC Methodology and Work-Flows at WMO/GAW World Data Centers (WDCs) and Contributing Network’s Data Centers (CDCs) was presented by Claudia. She proposed the report outline below with the plan for having version 0 for input and comments before GAW symposium.  
- 
-•	Motivation and Background
+Status of [QA/QC Methodology](https://github.com/wmo-cop/et-wdc/wiki/QA-QC-Methodology-and-Work-Flows-at-WMO-GAW-World-Data-Centers-(WDCs)-and-Contributing-Network%E2%80%99s-Data-Centers-(CDCs)) and Work-Flows at WMO/GAW World Data Centers (WDCs) and Contributing Network’s Data Centers (CDCs) was presented by Claudia. She proposed the report outline with the plan for having version 0 for input and comments before GAW symposium.  
 
-•	Generic work-flow for QA/QC of atmospheric observations
+The following is the intended outline of the report
 
-•	Formal validation
+## Motivation and Background
+## Generic work-flow for QA/QC of atmospheric observations
+Insert a BPMN diagram or similar, showing the steps involved; serves as a guide to the document at the same time.
 
-> •	Screening of Submitted Station Data for Quality Control
-
-> •	In-depth Assessment of Data Quality
-
-> •	Statistical tests
-
-> •	Versioning of data sets incl. potential reprocessing
-
-•	Training material
+### Formal validation
+### Screening of Submitted Station Data for Quality Control
+### In-depth Assessment of Data Quality
+### Statistical tests
+### Versioning of data sets incl. potential reprocessing
+## Training material
+## Recommendations
 
 To be developed once the other chapters are more mature:
 
-•	Recommendations 
+### To data submitters
+### To data users
+## Future activities
+### Future activities of the DCs to improve their contribution to the value chain
 
-> •	To data submitters
+ 
 
-> •	To data users
-
-•	Future activities
-
-> •	Future activities of the DCs to improve their contribution to the value chain
->  
 
 ## 8. Next meeting: 25 May 2025 11:00-13:00 UTC (13:00-15:00 Geneva) 
 
