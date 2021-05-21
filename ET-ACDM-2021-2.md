@@ -43,11 +43,15 @@ Telecon
 3. [Code list management](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/forET-WDC%20Anna%20Milan.pdf) in WMO [AM, 15' + 10' discussion]
 4. Conclusions from SSC meeting [jkl 10’ + 15’ discussion] 
 5. Use cases for WIGOS metadata and strategies for XML file generation 
+
     a. Use cases and strategies [jkl 10' + 10' discussion]
+
     b. [Helper application](https://oscar.tools.wmo.int/web-client) to generate and upload XML files [Timo Pröscholdt, 10' + 10' discussion]
 6. Progress on [DOI and NetCDF implementation at WDCGG](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/ET-ACDM_2021_2_WDCGGs%20report_20210325.pdf) [AK, 10']
 7. AOB [all 15’] 
+
     a. Outline of [Report on status of QA/QC methodology and procedures at data centers](https://github.com/wmo-cop/et-wdc/wiki/QA-QC-Methodology-and-Work-Flows-at-WMO-GAW-World-Data-Centers-(WDCs)-and-Contributing-Network%E2%80%99s-Data-Centers-(CDCs))
+
 8. Next meeting proposed for 25 May 11:00-13:00 UTC (13:00-15:00 Geneva)
 
 # Minutes
