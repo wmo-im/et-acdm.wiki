@@ -72,7 +72,38 @@ b) Timo Proescholdt, WMO, Infrastructure Commission, presented features and made
 
 ## 6. Progress on DOI and NetCDF implementation at WDCGG
 
-## 7. AOB 
+## 7.  Report on QA/QC Methodology used by WDC and Contributing Networks
+
+Status of QA/QC Methodology and Work-Flows at WMO/GAW World Data Centers (WDCs) and Contributing Network’s Data Centers (CDCs) was presented by Claudia. She proposed the report outline below with the plan for having version 0 for input and comments before GAW symposium.  
+ 
+•	Motivation and Background
+
+•	Generic work-flow for QA/QC of atmospheric observations
+
+•	Formal validation
+
+> •	Screening of Submitted Station Data for Quality Control
+
+> •	In-depth Assessment of Data Quality
+
+> •	Statistical tests
+
+> •	Versioning of data sets incl. potential reprocessing
+
+•	Training material
+
+To be developed once the other chapters are more mature:
+
+•	Recommendations 
+
+> •	To data submitters
+
+> •	To data users
+
+•	Future activities
+
+> •	Future activities of the DCs to improve their contribution to the value chain
+>  
 
 ## 8. Next meeting: 25 May 2025 11:00-13:00 UTC (13:00-15:00 Geneva) 
 
