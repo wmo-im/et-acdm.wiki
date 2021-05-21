@@ -61,5 +61,28 @@ Telecon
 
 ## 7. AOB 
 
+WIGOS training videos
+1.	Check out “OSCAR DataBase Introduction” from WMO - OMM on Vimeo. 
+The video is available for your viewing at [this link](https://vimeo.com/545498448). 
+
+2.	Check out “OSCAR Manual Update Using Download Copy Paste And Submit” from WMO - OMM on Vimeo. 
+The video is available for your viewing at [this link](https://vimeo.com/545498728). 
+
+3.	Check out “OSCAR Manual Update Using Edit And Save” from WMO - OMM on Vimeo. 
+The video is available for your viewing at [this link](https://vimeo.com/545499214). 
+
+4.	Check out “OSCAR Web Interactive Tools” from WMO - OMM on Vimeo. 
+The video is available for your viewing at [this link](https://vimeo.com/545499688). 
+
+5.	Check out “OSCAR Web Interactive Tools” from WMO - OMM on Vimeo. 
+The video is available for your viewing at [this link](https://vimeo.com/545499688). 
+
+6.	Check out “Webinar #23 "OSCAR/Surface Release 1.6.0 & Station Templates&quo”;” from WMO - OMM on Vimeo. 
+The video is available for your viewing at [this link](https://vimeo.com/541665426).  
+
+7.	Check out “INFCOM-1(III) Side Event on WIGOS Tools” from WMO - OMM on Vimeo. 
+The video is available for your viewing at [this link](https://vimeo.com/544591747). 
+
+
 ## 8. Next meeting: xxx 2021 11:00-13:00 UTC (13:00-15:00 Geneva) 
 
