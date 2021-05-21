@@ -97,6 +97,7 @@ A side event on [WIGOS Tools](https://vimeo.com/544591747) took place on 14 Apri
 
 The Session also adopted the following decisions and recommendations of relevance to WIGOS:
 • Recommendation on the update of the Guide to WIGOS (WMO-No. 1165), mainly reflecting changes regarding the implementation of WIGOS Station Identifiers in response to Resolution 35 (Congress 18) for the following programmes/systems: Global Cryosphere Watch (GCW), Global Ocean Observing System (GOOS), Global Atmosphere Watch (GAW), and WMO Radar Database (WRD).
+The issuer of identifier value for observing facilities affiliated with GAW is 20008.
 
 
 Future Operationalization of GAW and integration with INFCOM
@@ -131,6 +132,19 @@ The video is available for your viewing at [this link](https://vimeo.com/5416654
 
 7.	Check out “INFCOM-1(III) Side Event on WIGOS Tools” from WMO - OMM on Vimeo. 
 The video is available for your viewing at [this link](https://vimeo.com/544591747). 
+
+## **Other recourses**
+
+[WIS Manuals](https://community.wmo.int/activity-areas/wis/wis-manuals)
+
+[WIS Guides](https://community.wmo.int/activity-areas/wis/wis-guides)
+
+[Amendment Processes](https://community.wmo.int/activity-areas/wis/amendment-processes-wis-manuals-and-guides)
+
+[WMO Codes Registry](http://codes.wmo.int/)
+
+[Schema Repository](https://schemas.wmo.int/)
+
 
 
 ## 8. Next meeting: 25 May 2021 11:00-13:00 UTC (13:00-15:00 Geneva) 
