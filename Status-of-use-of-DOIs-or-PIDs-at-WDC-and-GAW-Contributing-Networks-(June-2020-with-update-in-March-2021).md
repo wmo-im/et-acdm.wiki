@@ -43,6 +43,9 @@ The original DOI by the data provider is prioritized, and original DOIs are alre
  
 We have been asked by the contributor, "Do DOI be given to submitted data?".  Also we inquiries from users regarding data usage, we think giving a DOI is effective in responding with these inquiries.
 
+[Update 25 March 2021](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/ET-ACDM_2021_2_WDCGGs%20report_20210325.pdf)
+
+Atsuya Kinoshita presented short summary on the progress made by WDCGG in implementing DOIs since March 2021. DOIs provided by the data provider and reserved as the only DOI and no other DOI is provided by WDCGG. Two types of granularity of DOI are provided: a) for gas specie and b) data set. It could be provided at dataset level upon request of data provider. For each data set the same DOI will be used even if data set is updated, yearly fixed dataset from all stations. In addition WDCGG started providing data in NetCDF Data format in March 2021. Data users can choose data format between text data and NetCDF formats. 
 
 ***
 
