@@ -91,6 +91,19 @@ Jörg
 
 ##  WIGOS newsletter
 
+The third part of the first Session of the Infrastructure Commission Virtual Session was held 12-16 April 2021.
+
+A side event on [WIGOS Tools](https://vimeo.com/544591747) took place on 14 April 2021. 
+
+The Session also adopted the following decisions and recommendations of relevance to WIGOS:
+• Recommendation on the update of the Guide to WIGOS (WMO-No. 1165), mainly reflecting changes regarding the implementation of WIGOS Station Identifiers in response to Resolution 35 (Congress 18) for the following programmes/systems: Global Cryosphere Watch (GCW), Global Ocean Observing System (GOOS), Global Atmosphere Watch (GAW), and WMO Radar Database (WRD).
+
+
+Future Operationalization of GAW and integration with INFCOM
+At the ninth virtual INFCOM Management Group meeting on 21 April 2021 Greg Carmichael, the chair of the Environmental Pollution and Atmospheric Chemistry Scientific Steering Committee that governs the Global Atmosphere Watch (GAW), presented the infrastructure components of GAW and the connections between GAW and INFCOM were discussed. Some key points of the discussion related to WIGOS are given here.
+
+Challenges regarding the nature of the observational infrastructure in GAW include: (i) stations are not always proposed/registered by Permanent Representatives (PRs), (ii) stations must be registered in the GAW Station Information System (GAWSIS) (required by the Manual on WIGOS) and use GAWSIS to submit applications for affiliation with GAW; (iii) WIGOS Station Identifiers can be assigned by the Secretariat, GAW National Focal points (NFPs) and Network Focal points in addition to PRs; and (iv) interactions between GAW NFPs and OSCAR/Surface NFPs need to be established. Progress was noted; for example, observational capabilities are in general increasing, new instrumentation is being evaluated (low-cost sensors, ozone instruments), and collaboration with the contributing networks is improving. GAW provides extensive contributions to the Rolling Review of Requirements process.
+
 ## **WIGOS training videos**
 1.	Check out “OSCAR DataBase Introduction” from WMO - OMM on Vimeo. 
 The video is available for your viewing at [this link](https://vimeo.com/545498448). 
