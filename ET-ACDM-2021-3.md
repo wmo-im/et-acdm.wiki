@@ -147,5 +147,5 @@ The video is available for your viewing at [this link](https://vimeo.com/5445917
 
 
 
-## 8. Next meeting: 25 May 2021 11:00-13:00 UTC (13:00-15:00 Geneva) 
+## 8. Next meeting: xx yy 2021 11:00-13:00 UTC (13:00-15:00 Geneva) 
 
