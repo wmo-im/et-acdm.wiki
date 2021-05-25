@@ -40,7 +40,11 @@ Telecon
 1. Welcome, acceptance of agenda (5')
 2. Acceptance of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-2) of previous meeting (5')
 3. Contribution to [GAW Quadrennial Symposium](https://community.wmo.int/meetings/gaw-symposium-2021)
-4. Update on TT-WIGOSMD / WG-ACV [jkl 10’ + 15’ discussion] 
+    1. What are user requirement? For example, see [Difficulties facing data exchange](https://meetings.wmo.int/WMO-Data-Conference/Documents/03_Zeinab%20Salah%20Mahmoud_Difficulties%20facing%20Data%20exchange.pdf) slide 7
+    1. Task obtained from SSC
+    1. How does this team intend to contribute?
+    1. Need a volunteer to write an abstract ... within 2-3 days
+4. Update on TT-WIGOSMD / WG-ACV [jkl 5’ + 10’ discussion] 
 5. Status of linking data centres to OSCAR/Surface [xx, nn']
 6. AOB [all 15’] 
     > Participation in the next [WMO Bulletin](https://public.wmo.int/en/resources/bulletin/guidelines) which will be on Data: atmospheric composition data and research perspective. 
