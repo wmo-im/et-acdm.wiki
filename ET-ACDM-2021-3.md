@@ -7,7 +7,6 @@ Telecon
 # Invitees / Participants
 - Jörg Klausen (@joergklausen, chair)
 - Stoyka Netcheva (@Netcheva, WMO)
-- Judd Welton (@ejwelton)
 - Gao Chen
 - Kjetil Tørseth 
 - Debra Kollonige
@@ -17,23 +16,26 @@ Telecon
 - Tom Kralidis
 - Tomoaki Nishizawa (SKYNET)
 - Jeannette Wild
-- Damien Boulanger
-- Claudia Volosciuk
-- Martine de Mazière
-- Valérie Thouret
-- Christopher Lehmann
-- Ryan Stauffer 
-- Martin Schultz
-- Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
-- Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
-- Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET 
-- Bret Schichtel, Schichtel@cira.colostate.edu, IMPROVE)                    
-- Alex Vermeulen
+- Christopher Lehmann               
 - Dietrich Feist
 - Eduardo Landulfo
+- Øystein Godøy
+- Anatoly V Tsvetkoc 
+
 
 ## Excused
-- ...
+- Judd Welton (@ejwelton)
+- Alex Vermeulen
+- Andreas Petzold
+- Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
+- Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
+- Martin Schultz
+- Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET 
+- Bret Schichtel, Schichtel@cira.colostate.edu, IMPROVE)  
+- Ryan Stauffer  
+- Damien Boulanger
+- Martine de Mazière
+- Valérie Thouret
 
 
 # Agenda
