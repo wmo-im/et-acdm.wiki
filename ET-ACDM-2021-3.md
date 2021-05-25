@@ -7,8 +7,6 @@ Telecon
 # Invitees / Participants
 - Jörg Klausen (@joergklausen, chair)
 - Stoyka Netcheva (@Netcheva, WMO)
-- Anna Milan (@amilan17, WMO)
-- Timo Proescholdt (@kurt-hectic, WMO), partly
 - Judd Welton (@ejwelton)
 - Gao Chen
 - Kjetil Tørseth 
