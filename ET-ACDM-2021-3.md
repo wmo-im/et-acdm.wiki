@@ -35,6 +35,8 @@ Telecon
 - Eduardo Landulfo
 
 ## Excused
+- ...
+
 
 # Agenda
 1. Welcome, acceptance of agenda (5')
@@ -42,7 +44,9 @@ Telecon
 3. Contribution to [GAW Quadrennial Symposium](https://community.wmo.int/meetings/gaw-symposium-2021)
     1. What are user requirement? For example, see [Difficulties facing data exchange](https://meetings.wmo.int/WMO-Data-Conference/Documents/03_Zeinab%20Salah%20Mahmoud_Difficulties%20facing%20Data%20exchange.pdf) slide 7
     1. Task obtained from SSC
-    1. How does this team intend to contribute?
+        1. AI-19.7: SSC requests the ET-ACDM to come up with a proposal for unified metadata for all data centers (D: 4Q2021)
+        1. Very little in terms of other strategic guidance so far
+    1. What are the perspectives for GAW data management for 2025? Role of the WDCs? Role of the contributing DCs? Synergies? Antagonisms? How does this team intend to contribute to the definition of a strategy?
     1. Need a volunteer to write an abstract ... within 2-3 days
 4. Update on TT-WIGOSMD / WG-ACV [jkl 5’ + 10’ discussion] 
 5. Status of linking data centres to OSCAR/Surface [xx, nn']
