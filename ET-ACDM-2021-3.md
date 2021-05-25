@@ -14,7 +14,6 @@ Telecon
 - Keiichi Sato
 - Markus Fiebig
 - Tom Kralidis
-- Tomoaki Nishizawa (SKYNET)
 - Jeannette Wild
 - Christopher Lehmann               
 - Dietrich Feist
@@ -36,6 +35,7 @@ Telecon
 - Damien Boulanger
 - Martine de Mazière
 - Valérie Thouret
+- Tomoaki Nishizawa (SKYNET)
 
 
 # Agenda
