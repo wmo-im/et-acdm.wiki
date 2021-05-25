@@ -52,7 +52,7 @@ Telecon
 5. Status of linking data centres to OSCAR/Surface [xx, nn']
 6. AOB [all 15’] 
     > Participation in the next [WMO Bulletin](https://public.wmo.int/en/resources/bulletin/guidelines) which will be on Data: atmospheric composition data and research perspective. 
-7. Next meeting proposed for xxx 11:00-13:00 UTC (13:00-15:00 Geneva)
+7. Next meeting proposed for 23 June 2021 12:00-13:300 UTC (13:00-14:30 Geneva)
 
 # Minutes
 ## 1. Welcome, acceptance of agenda
@@ -155,5 +155,5 @@ The video is available for your viewing at [this link](https://vimeo.com/5445917
 
 
 
-## 8. Next meeting: 23 June 2021 11:00-13:00 UTC (13:00-15:00 Geneva) 
+## 8. Next meeting: 23 June 2021 12:00-13:30 UTC (13:00-14:30 Geneva) 
 
