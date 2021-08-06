@@ -108,7 +108,7 @@ ImportError: cannot import name 'OscarGUIClient' from oscar_lib' (C:\Users\drale
 
 8.	NASA data centre aircraft studies and NDACC new data center, Contact: Gao Chen gao.chen@nasa.gov
 
-9.	GALION: GAW Aerosol Lidar Observation Network and MPLNET: the NASA Micro Pulse Lidar Network, Contact: Ellsworth Judd Welton (Chair) Ellsworth.J.Welton@nasa.gov
+9.	GALION: GAW Aerosol Lidar Observation Network and MPLNET: the NASA Micro Pulse Lidar Network (EARLINET is the European component of GALION), Contact: Ellsworth Judd Welton (Chair) Ellsworth.J.Welton@nasa.gov  
 
 10.	LALINET: Latin American Lidar Network in Brazil; Contact: Eduardo Landulfo, elandulf@ipen.br ; landulfo@gmail.com
 
