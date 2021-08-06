@@ -92,13 +92,13 @@ ImportError: cannot import name 'OscarGUIClient' from oscar_lib' (C:\Users\drale
 
 # WDCs and CDCs Contact List
 
-1.	WDCGG: World Data Center for Greenhouse Gases inTokyo/Japan; Contact: Mr KINOSHITA Atsuya; a-kinoshita@met.kishou.go.jp Additional contact from Lucia (mail 21/4/20 1:26PM): Keiko Makiyama, makiyama@met.kishou.go.jp
+1.	WDCGG: World Data Center for Greenhouse Gases in Tokyo/Japan; Contact: Atsuya Kinoshita; a-kinoshita@met.kishou.go.jp 
 
-2.	WRDC: World Radiation Data Center in St Petersburg/Russia; Contact: Dr Anatoly Tsvetkov (Head  of WRDC) anatoly.tsvetkov@mail.ru , tsvetkov@main.mgo.rssi.ru , wrdc@main.mgo.rssi.ru 
+2.	WRDC: World Radiation Data Center in St Petersburg/Russia; Contact: Anatoly Tsvetkov (Head  of WRDC) anatoly.tsvetkov@mail.ru , tsvetkov@main.mgo.rssi.ru , wrdc@main.mgo.rssi.ru 
 
-3.	 WDCRG:  World Data Center for Reactive Gasses & WDCA World Data Center for Aerosol in Oslo/Norway; Contacts: Dr Markus Fiebig (Senior Scientist) , markus.fiebig@nilu.no and Dr Kjetil Tørseth (Department Director), kt@nilu.no
+3.	 WDCRG:  World Data Center for Reactive Gasses & WDCA World Data Center for Aerosol in Oslo/Norway; Contacts:  Markus Fiebig (Senior Scientist) , markus.fiebig@nilu.no and  Kjetil Tørseth (Department Director), kt@nilu.no
 
-4.	WOUDC: World Data Center for Ozone and UV Radiation inToronto/Canada; Contact: Mr Tom Kralidis (Head of WOUDC), tom.kralidis@canada.ca
+4.	WOUDC: World Data Center for Ozone and UV Radiation inToronto/Canada; Contact: Tom Kralidis (Head of WOUDC), tom.kralidis@canada.ca
 
 5.	WDCPC: World Data Center for Precipitation Chemistry in USA Collocated with NADP (National Atmospheric Deposition Program); Contact:  Christopher Lehmann (Head of WDCPC)  clehmann@illinois.edu  
 
