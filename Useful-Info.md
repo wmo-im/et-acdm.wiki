@@ -92,32 +92,41 @@ ImportError: cannot import name 'OscarGUIClient' from oscar_lib' (C:\Users\drale
 
 # WDCs and CDCs Contact List
 
-1. WDCGG (Greenhouse Gases)–Tokyo/Japan: Mr KINOSHITA Atsuya;
-a-kinoshita@met.kishou.go.jp
-Additional contact from Lucia (mail 21/4/20 1:26PM):  Keiko Makiyama, makiyama@met.kishou.go.jp 
-2. WRDC (Radiation)–St Petersburg/Russia: Dr Anatoly Tsvetkov (WRDC Head), anatoly.tsvetkov@mail.ru , tsvetkov@main.mgo.rssi.ru , wrdc@main.mgo.rssi.ru
-3./4. WDCRG (Reactive Gasses)&WDCA (Aerosol) –Oslo/Norway: Dr Markus Fiebig (Senior Scientist) , markus.fiebig@nilu.no and Dr Kjetil Tørseth (Department Director) , kt@nilu.no 
-5. WOUDC (Ozone and UV Radiation)–Toronto/Canada: Mr Tom Kralidis (Senior Systems Scientist), tom.kralidis@canada.ca 
-6. WDCPC (Precipitation Chemistry)–USA: Lehmann, Christopher MB, clehmann@illinois.edu
-Collocated with NADP (National Atmospheric Deposition Program) which has several networks. 
-7. SHADOZ (Southern Hemisphere Additional Ozonesondes), 
-SHADOZ contact: Debra E. Kollonige (Data Manager), debra.e.kollonige@nasa.gov and Anne M. Thompson (Head and co-Chair of NDACC ), anne.m.thompson@nasa.gov
-Further Contacts: Martine De Mazière (co-Chair of NDACC), Martine.DeMaziere@bira-iasb.oma.be
-Ryan M. Stauffer (QC/QA): ryan.m.stauffer@nasa.gov Jeannette.Wild@noaa.gov 
-8. NDACC (Network for the Detection of Atmospheric Composition Change): Contact : Dr Gao Chen (NASA Physical Scientist, NDACC data centre aircraft studies), gao.chen@nasa.gov 
-9. MPLNET (The NASA Micro Pulse Lidar Network)/EARLNET/GALION (GAW Aerosol Lidar Observation Network) Dr Ellsworth Judd Welton (GALION Chair), Ellsworth.J.Welton@nasa.gov
-10. LALINET (ALINE) - Latin America São Paulo- Brazil: Dr Eduardo Landulfo, elandulf@ipen.br ; landulfo@gmail.com
-11. INDAAF - INDAAF (Africa) International Network to study Deposition and Atmospheric: Dr Corinne Gally-Lacaux, lacc@aero.obs-mip.fr , corinne.galy-lacaux@aero.obs-mip.fr
-12. CASTNET (Clean Air Status and Trends Network) – EPA (Environment Protection Agency, HQ Washington DC):  /i at CAMD Puchalski.Melissa@epa.gov
-Tel: 202-343-9159; https://www.epa.gov/castnet
-13. TCCON (CO2)- TOTAL CARBON COLUMN OBSERVING NETWORK/CALTEC -  NASA (NDACC-Network for the Detection of Atmospheric Composition Change): Dr Dietrich Feist (TCCON Deputy Chair for Africa & Europe): d.feist@lmu.de
-14. CAPMON - Environment and Climate Change Canada (ECCC): Bill Sukloff: bill.sukloff@canada.ca and Dr Amanda Cole (Boss) amanda.cole@canada.ca
-15. EANET (Acid Deposition Monitoring Network in East Asia): Keiichi Sato, ksato@acap.asia
-private e-mail: vzq13106@nifty.ne.jp
-16. SKYNET – International SKYNET Data Center (ISDC):
-The SKYNET is a ground-based radiation observation network dedicated to aerosol-cloud-solar radiation interaction researches: Terry Nakajima,    terry-nkj@nifty.com; Web site skynet-isdc@skynet-isdc.org
-17. ICOS (Integrated Carbon Observation System)–Lund/Sweden:  Alex Vermuelen (Manager), alex.vermeulen@nateko.lu.se
-18. IMPROVE (AOD-Aerosol Optical Depth) – USA: Dr. Bret Schichtel, Colorado State University, Schichtel@cira.colostate.edu
+1.	WDCGG: World Data Center for Greenhouse Gases inTokyo/Japan; Contact: Mr KINOSHITA Atsuya; a-kinoshita@met.kishou.go.jp Additional contact from Lucia (mail 21/4/20 1:26PM): Keiko Makiyama, makiyama@met.kishou.go.jp
+
+2.	WRDC: World Radiation Data Center in St Petersburg/Russia; Contact: Dr Anatoly Tsvetkov (Head  of WRDC) anatoly.tsvetkov@mail.ru , tsvetkov@main.mgo.rssi.ru , wrdc@main.mgo.rssi.ru 
+
+3.	 WDCRG:  World Data Center for Reactive Gasses & WDCA World Data Center for Aerosol in Oslo/Norway; Contacts: Dr Markus Fiebig (Senior Scientist) , markus.fiebig@nilu.no and Dr Kjetil Tørseth (Department Director), kt@nilu.no
+
+4.	WOUDC: World Data Center for Ozone and UV Radiation inToronto/Canada; Contact: Mr Tom Kralidis (Head of WOUDC), tom.kralidis@canada.ca
+
+5.	WDCPC: World Data Center for Precipitation Chemistry in USA Collocated with NADP (National Atmospheric Deposition Program); Contact:  Christopher Lehmann (Head of WDCPC)  clehmann@illinois.edu  
+
+6.	SHADOZ: Southern Hemisphere Additional Ozonesondes; SHADOZ contacts: Debra E. Kollonige (Data Manager), debra.e.kollonige@nasa.gov and Ryan M. Stauffer (PI/Head and QC/QA): ryan.m.stauffer@nasa.gov Jeannette.Wild@noaa.gov    
+
+7.	NDACC (Network for the Detection of Atmospheric Composition Change): Contacts : Anne M. Thompson (former SHADOZ Head and co-Chair of NDACC expected to retire as co-chair at the end of 2021)   anne.m.thompson@nasa.gov, Martine De Mazière (co-Chair of NDACC), Martine.DeMaziere@bira-iasb.oma.be, NDACC data manager: Jeannette Wild jeannette.wild@noaa.gov 
+
+8.	NASA data centre aircraft studies and NDACC new data center, Contact: Gao Chen gao.chen@nasa.gov
+
+9.	GALION: GAW Aerosol Lidar Observation Network and MPLNET: the NASA Micro Pulse Lidar Network, Contact: Ellsworth Judd Welton (Chair) Ellsworth.J.Welton@nasa.gov
+
+10.	LALINET: Latin American Lidar Network in Brazil; Contact: Eduardo Landulfo, elandulf@ipen.br ; landulfo@gmail.com
+
+11.	INDAAF- Africa: International Network to study Deposition and Atmospheric Africa; Contact: Corinne Gally-Lacaux, lacc@aero.obs-mip.fr , corinne.galy-lacaux@aero.obs-mip.fr
+
+12.	CASTNET: Clean Air Status and Trends Network – EPA (Environment Protection Agency, HQ Washington DC); Contact: Melissa Puchanski  Puchalski.Melissa@epa.gov 
+
+13.	TCCON:  TOTAL CARBON COLUMN OBSERVING NETWORK; Contact: Dietrich Feist (TCCON Deputy Chair for Africa & Europe): d.feist@lmu.de
+
+14.	CAPMON: Canadian Air and Precipitation Monitoring Network by Environment and Climate Change Canada (ECCC); Contacts: Bill Sukloff: bill.sukloff@canada.ca and Amanda Cole amanda.cole@canada.ca
+
+15.	EANET: Acid Deposition Monitoring Network in East Asia; Contact: Keiichi Sato, ksato@acap.asia , vzq13106@nifty.ne.jp
+
+16.	SKYNET: Skyradiometer Network is International ground-based radiation observation network dedicated to aerosol-cloud-solar radiation interaction researches organized in seven regional sub-networks with their Regional SKYNET Data Centers (RSDC) and International SKYNET Data Center (ISDC); Contact: Terry Nakajima (Chair) terry-nkj@nifty.com; Web site skynet-isdc@skynet-isdc.org
+
+17.	ICOS: Integrated Carbon Observation System in Lund, Sweden; Contact: Alex Vermuelen (Manager), alex.vermeulen@nateko.lu.se
+
+18.	IMPROVE:  Interagency Monitoring of Protected Visual Environments based on AOD-Aerosol Optical Depth in USA Colorado State University; Contact: Bret Schichtel Schichtel@cira.colostate.edu
 
 -----------------------------------------------------------------------------------------------------------------------------------
 
