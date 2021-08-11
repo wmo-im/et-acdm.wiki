@@ -49,10 +49,10 @@ Telecon
     1. What are the perspectives for GAW data management for 2025? Role of the WDCs? Role of the contributing DCs? Synergies? Antagonisms? How does this team intend to contribute to the definition of a strategy?
     1. Need a volunteer to write an abstract ... within 2-3 days
 4. Update on TT-WIGOSMD / WG-ACV [jkl 5’ + 10’ discussion] 
-5. Status of linking data centres to OSCAR/Surface [xx, nn']
+5. Status of linking data centres to OSCAR/Surface [all]
 6. AOB [all 15’] 
     > Participation in the next [WMO Bulletin](https://public.wmo.int/en/resources/bulletin/guidelines) which will be on Data: atmospheric composition data and research perspective. 
-7. Next meeting proposed for 23 June 2021 12:00-13:300 UTC (13:00-14:30 Geneva)
+7. Next meeting proposed for 23 June 2021 12:00-13:300 UTC (13:00-14:30 Geneva) subsequently changed to 28 September 2021 12:00-13:30 UTC (13:00-14:30 Geneva) 
 
 # Minutes
 ## 1. Welcome, acceptance of agenda
@@ -111,11 +111,11 @@ Markus: Typing “albedo” and things like single scattering albedo is suggeste
 
 Øystein: what is not clear is how GAW is related to WMO WIGOS and WIS. Those two are important and GAW will link to WMO priorities if those are implemented in GAW. This will straighten the position of Atmospheric Composition in WMO. Such discussions are held in different communities. Also how to work along FAIRNES and anthologies. We have to meet WIGOS and WIS requirements. WMO is not to be isolated from the Research World. Vocabularies server is built but it does not link different variables existing in other communities. It needs to be linked to NDACC community- a link he (Øystein) is eager to see. Links to the academic are indispensable and should be strengthen. It needs to build things outward looking, need the community to develop semantics which is not disconnected from user, inclusive to anthologies, stronger link to the research community.   Try to engage them more- in interoperability. An example is Arctic community Polar vocabularies and semantic working group.  Good example for move forward is Draft Resolution on Data Policy which is not limited only to core WMO activity. 
 
-Dietrich gave an example with TICCON where different organizations try to build one stop shop for all data. GAW and WIGOS are not only ones, Copernicus, GCOS and others exist. They all are good but having different groups puts a lot of burden on data providers, on resources and on making decision on where to go.  Lots of smart search engines provide you with search and find data. Important is what it is for the organizations there to join?   What is in for them to change to WMO MD standard? Will it lower the barrier for access? Get new information or extended reach of data and expert use, integrate with mass market not geo science limited– both are important?  
+Dietrich gave an example with TCCON where different organizations try to build one stop shop for all data. GAW and WIGOS are not only ones, Copernicus, GCOS and others exist. They all are good but having different groups puts a lot of burden on data providers, on resources and on making decision on where to go.  Lots of smart search engines provide you with search and find data. Important is what it is for the organizations there to join?   What is in for them to change to WMO MD standard? Will it lower the barrier for access? Get new information or extended reach of data and expert use, integrate with mass market not geo science limited– both are important?  
 
 Joerg: Is the FAIRness the strategic vision for 2030? Are tools for implementation developed?  What about QA-QC of data and reports will those be of value for DB and users? 
 
-Dietrich: Such things come with price and need justification to fund them. It could work for NHMS but not for everybody. Where data are hosted as well as the user side. International networks are difficult in that regard. They bring not only operational but also political issues. TCCON as archive has been difficult to maintain and would like to integrate with WDCGG or other organization to maintain, or Copernicus Data Store is another option. TICCON was forced to search for a new home with no guarantee for how long it will take to set up and if will not be in the same situation. Hosting centers under NHMS provide stability while might be flexible and provide all services users like to have. 
+Dietrich: Such things come with price and need justification to fund them. It could work for NHMS but not for everybody. Where data are hosted as well as the user side. International networks are difficult in that regard. They bring not only operational but also political issues. TCCON as archive has been difficult to maintain and would like to integrate with WDCGG or other organization to maintain, or Copernicus Data Store is another option. TCCON was forced to search for a new home with no guarantee for how long it will take to set up and if will not be in the same situation. Hosting centers under NHMS provide stability while might be flexible and provide all services users like to have. 
 
 Kjetil emphasized that research data should remain close to /stay with those who know the data. Those Research communities can manage data standards and data accompanying information with overall conventions how to do this – units, and all that is needed. Data now are large and DB should maintain data and information and now required is to build services on top of this. With no scientific lead – this could lead to misinterpretation of data. 
 
@@ -142,6 +142,8 @@ Next WMO Bulletin will be on Data and presents good opportunity to popularize av
 
 Information Collected in excel spreadsheet on QA-QC tools used by different data centers and contributing networks will be send to everybody at the end of the meeting and allow for updates or to add information that might have been initially omitted.  Stoyka will be expecting volunteers to work on WMO Data Bulletin within one-two weeks time.  
 
+
+## 7. Next meeting: 28 September 2021 12:00-13:30 UTC (13:00-14:30 Geneva) 
 ______________________________________________________________________________________________
 # NEWS
 
@@ -229,5 +231,4 @@ The video is available for your viewing at [this link](https://vimeo.com/5445917
 
 
 
-## 8. Next meeting: 28 September 2021 12:00-13:30 UTC (13:00-14:30 Geneva) 
 
