@@ -4,23 +4,22 @@
 # Venue
 Telecon
 
-# Invitees / Participants
-- Jörg Klausen (@joergklausen, chair)
-- Stoyka Netcheva (@Netcheva, WMO)
+# Invitees / Participants (x)
+- Jörg Klausen (@joergklausen, chair) (x)
+- Claudia Volosciuk (WMO) (x)
+- Kjetil Tørseth  (x)
+- Debra Kollonige (x)
+- Keiichi Sato (x)
+- Markus Fiebig (x)
+- Jeannette Wild (x)
+- Eduardo Landulfo (x)
+- Øystein Godøy (x)
+- Judd Welton (@ejwelton) (x)
 - Gao Chen
-- Kjetil Tørseth 
-- Debra Kollonige
-- Atsuya Kinoshita 
-- Keiichi Sato
-- Markus Fiebig
 - Tom Kralidis
-- Jeannette Wild
 - Christopher Lehmann               
 - Dietrich Feist
-- Eduardo Landulfo
-- Øystein Godøy
 - Anatoly V Tsvetkoc 
-- Judd Welton (@ejwelton)
 - Alex Vermeulen
 - Andreas Petzold
 - Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
@@ -35,8 +34,12 @@ Telecon
 - Tomoaki Nishizawa (SKYNET)
 
 ## Excused
+- Atsuya Kinoshita 
+- Stoyka Netcheva (@Netcheva, WMO)
 
-# Agenda [Supporting slide deck](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/2021-09-28_ET-ACDM-4.pdf)
+# Agenda 
+
+[Supporting slide deck](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/2021-09-28_ET-ACDM-4.pdf)
 1. Welcome, acceptance of agenda (5')
 1. Acceptance of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-3) of previous meeting (5')
 1. Review conclusions from GAW Quadrennial Symposium
