@@ -36,10 +36,13 @@ Telecon
 
 ## Excused
 
-# Agenda
+# Agenda [Supporting slide deck](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/2021-09-28_ET-ACDM-4.pdf)
 1. Welcome, acceptance of agenda (5')
 1. Acceptance of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-3) of previous meeting (5')
 1. Review conclusions from GAW Quadrennial Symposium
 1. Take stock of progress made during the summer on linking your various data centers with GAWSIS-OSCAR/Surface
 1. Clarify the process of generating WIGOS Station Identifiers
 1. Any other subjects announced
+
+# Minutes
+
