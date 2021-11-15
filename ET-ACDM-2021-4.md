@@ -41,15 +41,15 @@ Telecon
 
 [Supporting slide deck](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/2021-09-28_ET-ACDM-4.pdf)
 1. Welcome, acceptance of agenda (5')
-1. Acceptance of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-3) of previous meeting (5')
-1. Review conclusions from GAW Quadrennial Symposium
-1. Take stock of progress made during the summer on linking your various data centers with GAWSIS-OSCAR/Surface
-1. Clarify the process of generating WIGOS Station Identifiers
-1. Any other subjects announced
+2. Acceptance of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-3) of previous meeting (5')
+3. Review conclusions from GAW Quadrennial Symposium
+4. Take stock of progress made during the summer on linking your various data centers with GAWSIS-OSCAR/Surface
+5. Clarify the process of generating WIGOS Station Identifiers
+6. Any other subjects announced
 
 # Minutes
 
-Welcome, acceptance of agenda
+**1. Welcome, acceptance of agenda**
 
 Agenda accepted.
 
@@ -57,7 +57,7 @@ JK: The next WMO bulletin will be dedicated to Data. An article titled “The be
 
 The next piece of information is for the WMO expert team on metadata, which, is installed under the Inf Commission which is responsible for all observation systems. ET- metadata is composed of two task teams. One on WIS metadata and the other one on the WIGOS metadata. The chair of this expert team is Tom Kralidis. He has arranged a meeting with the Wiki media foundation who is interested in interacting with WMO and raising both of the profiles of course of Wikimedia, but also the profile of and helping WMO to raise visibility and provide also access to data and information about data in the bigger context of HML. One meeting had been held. Now a project charter is being constructed. We can put the link in GitHub page. The team here is invited to contribute also from this task team because there is a large interest in atmospheric composition data.
 
-Acceptance of minutes of previous meeting
+**2. Acceptance of minutes of previous meeting**
 The second item on the agenda is to accept the minutes of the last Meeting. In absence of any comments they are accepted. Please have a look. These are quite extensive and they provide also some guidance for our future thinking.
 
 Review conclusions from GAW Quadrennial Symposium GAW symposium was overall successful. We had a contribution to the session on enabling exchange and adequate use of data for atmospheric research. It was rather well perceived. The objective laid out in the workshop discussion didn't make it to any really in-depth and meaningful discussion in the end and not to the point where we could draw any substantial conclusions. The general conclusion that further harmonization is welcomed, but we didn't receive any guidance from above, from any governing body. It's still true that WMO expects guidance from us and the rightfully so because we are an expert team. It is our role to come up with proposals for issues and topics that we see are important in the context of GAW data management, but also of data management and in relationship to WMO.
@@ -75,7 +75,8 @@ JK: In the Oscar world guided by WMO, there is such a forum with a monthly prese
 
 CV: GAW Secretariat is working on making all of the material from Symposium available online soon. And at the same time, we will send out a survey with more in-depth questions for the next implementation plan.
 
-Take stock of progress made during the summer on linking your various data centers with GAWSIS-OSCAR/Surface
+**3. Take stock of progress made during the summer on linking your various data centers with GAWSIS-OSCAR/Surface**
+
 Follow up on the plan each center made a commitment to work on for the year in January or February. Oscar database was analysed and did not show any progress on the actual XML file upload which is the basis for this adventure. The system allows to see the status for where either there was a complete success with the upload of XML or a valid XML with some warning and then if anything was rejected or in process or invalid. The system indicated nothing was done from GAW and from the data centers.
 Discussion on what the issues, plans, progress were followed. Pointed out was that Meteo Swiss can help to some limited extent, but when contacted with specific questions and when attempts are done.
 
@@ -91,7 +92,8 @@ Second bilateral meeting to be scheduled by Keiiji to resolve his issues and ans
 
 Eduardo invited Joerg to present WIGOS standard at their committee meeting in more than one month from now.
 
-Clarify the process of generating WIGOS Station Identifiers
+**5. Clarify the process of generating WIGOS Station Identifiers**
+
 JK: The WMO secretariat and the commissions had worked on an update of the WIGOS guide to the WMO which is an official document. It's a document that is approved by the commission and goes to the WMO library. In chapter 10.3 GAW was acknowledged as a program that has authority to manage their own WIGOS IDs in Oscar and GAWSIS. GAW has the authority to mint WIGOS IDs. If the members themselves don't register their stations, then GAW can do it and the affiliated programs of GAW can do that. And the GAW IDs, which are a bit like an IP address, are globally unique. Joerg presented what components of WIGOS ID are.
 
 JK provided clarification on question if GAW IDs are required for stations in WDC. GAW ID on stations is not necessary for reporting data. For your stations, you cannot get a GAW ID unless the station is an official GAW station which requires According to GAW IP 2016-23: for Global (Measure at least two variables in at least three of the six GAW focal areas with the full implementation of GAW’s Quality Assurance system (Box 7.1 (A)).), for Regional (There is a commitment by the responsible agency to long-term observations of at least two variables in at least one GAW focal areas (ozone, aerosols, greenhouse gases, reactive gases, UV radiation, precipitation chemistry/total deposition), for Mobile (Mobile station is the station that uses moving platforms to perform atmospheric composition observations (aircraft, ship, train etc), for Local (Local stations reflect the growing interest in conducting research and supporting services related to urban environments, and in other locations impacted by nearby emissions (e.g. from biomass burning). GAW local stations are to satisfy the same requirements as for regional stations except for the sitting requirement.). In short at least two variables in at least one GAW focal areas must be measured to be GAW station. If it measures one variable it can not be GAW station and can work with WIGOS ID. If it's an affiliated station, you're not supposed to have a GAW ID, but you will need a WIGOS ID and it is the ID you can get. You have to know this because you, if you are the program manager you are the only one who should have an interest in registering new stations and issuing it. They are, listed in the new version of this guide to the WMO integrated global observing system.
