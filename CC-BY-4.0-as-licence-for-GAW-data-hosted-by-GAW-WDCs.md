@@ -1,3 +1,5 @@
+Attn: EPAC SSC Chair Greg Carmichael
+
 # Originators
 Kjetil Torseth (EBAS, hosting WDCRG), Markus Fiebig (WDCA)
 
