@@ -7,35 +7,35 @@ Telecon
 
 
 ### **Invitees / Participants** 
-* •	Jörg Klausen (@joergklausen, chair) 
-* •	Kjetil Tørseth 
-* •	Debra Kollonige 
-* •	Keiichi Sato 
-* •	Markus Fiebig 
-* •	Jeannette Wild 
-* •	Eduardo Landulfo 
-* •	Øystein Godøy 
-* •	Judd Welton (@ejwelton) 
-* •	Gao Chen
-* •	Tom Kralidis
-* •	Christopher Lehmann
-* •	Dietrich Feist
-* •	Anatoly V Tsvetkoc
-* •	Alex Vermeulen
-* •	Andreas Petzold
-* •	Atsuya Kinoshita
-* •	Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
-* •	Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
-* •	Martin Schultz
-* •	Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET
-* •	Bret Schichtel, Schichtel@cira.colostate.edu, IMPROVE)
-* •	Ryan Stauffer
-* •	Damien Boulanger
-* •	Martine de Mazière
-* •	Valérie Thouret
-* •	Tomoaki Nishizawa (SKYNET)
-* •	Lynn Hazan 
-* •	Stoyka Netcheva (@Netcheva, WMO)
+* 	Jörg Klausen (@joergklausen, chair) 
+* 	Kjetil Tørseth 
+* 	Debra Kollonige 
+* 	Keiichi Sato 
+* 	Markus Fiebig 
+* 	Jeannette Wild 
+* 	Eduardo Landulfo 
+* 	Øystein Godøy 
+* 	Judd Welton (@ejwelton) 
+* 	Gao Chen
+* 	Tom Kralidis
+* 	Christopher Lehmann
+* 	Dietrich Feist
+* 	Anatoly V Tsvetkoc
+* 	Alex Vermeulen
+* 	Andreas Petzold
+* 	Atsuya Kinoshita
+* 	Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
+* 	Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
+* 	Martin Schultz
+* 	Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET
+* 	Bret Schichtel, Schichtel@cira.colostate.edu, IMPROVE)
+* 	Ryan Stauffer
+* 	Damien Boulanger
+* 	Martine de Mazière
+* 	Valérie Thouret
+* 	Tomoaki Nishizawa (SKYNET)
+* 	Lynn Hazan 
+* 	Stoyka Netcheva (@Netcheva, WMO)
 
 
 
