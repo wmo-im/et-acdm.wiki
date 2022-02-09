@@ -45,7 +45,7 @@ Telecon
 
 ***
 
-### **Draft Agenda for the meeting**
+### **Draft Agenda**
 
 1.	GAW IDs and data archiving in WDC and Contributing Networks.
 2.	Status of WIGOS Meta Data implementation.
