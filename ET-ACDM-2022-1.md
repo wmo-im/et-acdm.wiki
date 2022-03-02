@@ -47,10 +47,13 @@ Telecon
 
 ### **Draft Agenda**
 
-1.	GAW IDs and data archiving in WDC and Contributing Networks.
-2.	Status of WIGOS Meta Data implementation.
-3.	[ Proposal for adopting Creative Commons Attribution 4.0 International license (CC BY 4.0) as licence for GAW data hosted by GAW WDCs. ](https://github.com/wmo-cop/et-wdc/wiki/CC-BY-4.0-as-licence-for-GAW-data-hosted-by-GAW-WDCs) 
-4.	Briefing on discussions from 9 February brainstorming session dedicated to the preparation of the new GAW Implementation Plan. 
+1.  Welcome _(jkl, 5')_
+1.  Adoption of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-4) of previous meeting _(all, 5')_
+1.  Briefing on discussions from 9 February brainstorming session dedicated to the preparation of the new GAW Implementation Plan. _(jkl, 5')_
+1.  [ Proposal for adopting Creative Commons Attribution 4.0 International license (CC BY 4.0) as licence for GAW data hosted by GAW WDCs. ](https://github.com/wmo-cop/et-wdc/wiki/CC-BY-4.0-as-licence-for-GAW-data-hosted-by-GAW-WDCs)  _(all, decision expected, 30')_
+1.  GAW IDs and data archiving in WDC and Contributing Networks. _(all, discussion and way forward, 20')_
+1.  Status of WIGOS Meta Data implementation at WDCs and other archives. _(WDCs, other archives, 25')_
+1.  Next meeting (tentative): 12 May 2022, 12-14 UTC
 
 
 ***
