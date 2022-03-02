@@ -47,7 +47,7 @@ Telecon
 * 	Tom Kralidis
 * 	Martin Schultz
 
-### **Draft Agenda**
+## **Draft Agenda**
 
 1.  Welcome _(jkl, 5')_
 2.  Adoption of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-4) of previous meeting _(all, 5')_
@@ -60,12 +60,12 @@ Telecon
 
 ***
 
-### **Minutes**
+## **Minutes**
 
 
 
 
-## Results from the discussions of the Proposal for adopting Creative Commons Attribution 4.0 International license (CC BY 4.0)
+# Results from the discussions of the Proposal for adopting Creative Commons Attribution 4.0 International license (CC BY 4.0)
 ET-ACDM members in support of motion:
 * 	Jörg Klausen (chair)  
 * 	Kjetil Tørseth
