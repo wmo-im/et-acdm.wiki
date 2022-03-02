@@ -76,7 +76,7 @@ ET-ACDM members in support of motion:
 * 	Vincent-Henri Peuch
 * 	Atsuya Kinoshita
 
-ET-ACDM members which have not voted:
+ET-ACDM members who have not voted:
 * 	Øystein Godøy
 * 	Christopher Lehmann
 * 	Anatoly V Tsvetkoc
@@ -84,5 +84,5 @@ ET-ACDM members which have not voted:
 ET-ACDM members not supporting the motion:
 * 	None
 
-ET-ACDM members abstain their support:
+ET-ACDM members who abstain from voting:
 * 	Judd Welton 
