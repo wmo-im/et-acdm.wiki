@@ -57,13 +57,31 @@ It would be impractical to solicit active agreement by the originators of existi
 The proposal was discussed by ET-ACDM during its meeting on 2 March 2022. [summary of discussion of ET-ACDM meeting]
 
 # Conclusion and Recommendation to EPAC SSC
+
 ET-ACDM members in support of motion:
 
-- ...
+* Jörg Klausen (chair)
+* Kjetil Tørseth
+* Markus Fiebig
+* Gao Chen
+* Tom Kralidis
+* Martin Schultz
+* Vincent-Henri Peuch
+* Atsuya Kinoshita
 
-ET-ACDM members not in support of motion:
-- ...
+ET-ACDM members who have not voted:
 
+* Øystein Godøy
+* Christopher Lehmann
+* Anatoly V Tsvetkoc
+
+ET-ACDM members not supporting the motion:
+
+* None
+
+ET-ACDM members who abstain from voting:
+
+* Judd Welton
 
 
 
