@@ -1,16 +1,16 @@
-### **Date and Time**
+## **Date and Time**
 2 March 2022 13:00-14:30 UTC (14:00-15:30 Geneva time)
 
 
 ***
 
-### **Venue**
+## **Venue**
 Telecon
 
 
 ***
 
-### **Invitees / Participants** 
+## **Invitees / Participants** 
 * 	Jörg Klausen (@joergklausen, chair) (X) 
 * 	Kjetil Tørseth (X)
 * 	Debra Kollonige (X)
@@ -65,7 +65,7 @@ Telecon
 
 
 
-# Results from the discussions of the Proposal for adopting Creative Commons Attribution 4.0 International license (CC BY 4.0)
+### Results from the discussions of the Proposal for adopting Creative Commons Attribution 4.0 International license (CC BY 4.0)
 ET-ACDM members in support of motion:
 * 	Jörg Klausen (chair)  
 * 	Kjetil Tørseth
