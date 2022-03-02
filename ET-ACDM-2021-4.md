@@ -77,7 +77,7 @@ JK: In the Oscar world guided by WMO, there is such a forum with a monthly prese
 
 CV: GAW Secretariat is working on making all of the material from Symposium available online soon. And at the same time, we will send out a survey with more in-depth questions for the next implementation plan.
 
-**4. Take stock of progress made during the summer on linking your various data centers with GAWSIS-OSCAR/Surface**
+**4. Take stock of progress made during the summer on linking your data centers with GAWSIS-OSCAR/Surface**
 
 Follow up on the plan each center made a commitment to work on for the year in January or February. Oscar database was analysed and did not show any progress on the actual XML file upload which is the basis for this adventure. The system allows to see the status for where either there was a complete success with the upload of XML or a valid XML with some warning and then if anything was rejected or in process or invalid. The system indicated nothing was done from GAW and from the data centers.
 Discussion on what the issues, plans, progress were followed. Pointed out was that Meteo Swiss can help to some limited extent, but when contacted with specific questions and when attempts are done.
