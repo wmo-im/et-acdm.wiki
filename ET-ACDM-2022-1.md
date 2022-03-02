@@ -62,6 +62,10 @@ Telecon
 
 ### **Minutes**
 
+
+
+
+## Results from the discussions of the Proposal for adopting Creative Commons Attribution 4.0 International license (CC BY 4.0)
 ET-ACDM members in support of motion:
 * 	Jörg Klausen (chair)  
 * 	Kjetil Tørseth
