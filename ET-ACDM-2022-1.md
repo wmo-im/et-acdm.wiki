@@ -53,7 +53,7 @@ Telecon
 1.  [ Proposal for adopting Creative Commons Attribution 4.0 International license (CC BY 4.0) as licence for GAW data hosted by GAW WDCs. ](https://github.com/wmo-cop/et-wdc/wiki/CC-BY-4.0-as-licence-for-GAW-data-hosted-by-GAW-WDCs)  _(all, decision expected, 30')_
 1.  [GAW IDs](https://github.com/wmo-cop/et-wdc/wiki/Implementation-of-WIGOS-Station-Identifiers-(WSI)-as-primary-identifiers-for-GAW-stations) and data archiving in WDC and Contributing Networks. _(all, discussion and way forward, 20')_
 1.  Status of WIGOS Meta Data implementation at WDCs and other archives. _(WDCs, other archives, 25')_
-1.  Next meeting (tentative): 12 May 2022, 12-14 UTC
+1.  Next meeting (tentative): 5 May 2022, 12-14 UTC
 
 
 ***
