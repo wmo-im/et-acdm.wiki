@@ -1,16 +1,16 @@
-**## **Date and Time****
+## **Date and Time**
 2 March 2022 13:00-14:30 UTC (14:00-15:30 Geneva time)
 
 
 ***
 
-**## **Venue****
+## **Venue**
 Telecon
 
 
 ***
 
-**## **Invitees / Participants**** 
+## **Invitees / Participants** 
 * 	Jörg Klausen (@joergklausen, chair) (X) 
 * 	Kjetil Tørseth (X)
 * 	Debra Kollonige (X)
@@ -47,7 +47,7 @@ Telecon
 * 	Tom Kralidis
 * 	Martin Schultz
 
-**## **Draft Agenda****
+## **Draft Agenda**
 
 1.  Welcome _(jkl, 5')_
 2.  Adoption of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-4) of previous meeting _(all, 5')_
@@ -60,7 +60,7 @@ Telecon
 
 ***
 
-**## **Minutes****
+## **Minutes**
 
 
 
