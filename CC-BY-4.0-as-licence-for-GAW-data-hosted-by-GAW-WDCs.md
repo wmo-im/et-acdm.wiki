@@ -83,5 +83,7 @@ ET-ACDM members who abstain from voting:
 
 * Judd Welton
 
+# Further discussion of this document
+https://github.com/wmo-cop/et-wdc/issues/19
 
 
