@@ -61,7 +61,8 @@ Telecon
 ***
 
 ## **Minutes**
-**Concerns and questions expressed at discussion of the Proposal for CC BY 4.0 for WDCs ** 
+**Concerns and questions expressed at discussion of the Proposal for CC BY 4.0 for WDCs** 
+
 o	Discussion showed majority support, but also expressed concerns and raised a number of questions:
 * IPR of data submitters vs IPR of WDCs  license should protect the former as a priority
 * Compliance of suggested license with WMO Unified Data policy unclear and needs to be looked at by (WMO) lawyers
