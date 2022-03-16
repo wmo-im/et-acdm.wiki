@@ -75,8 +75,8 @@ o	Vote of members passed motion with 9 in favor (including 3 votes by correspond
 
 
 **Implementation of WSI to replace GAWIDs as primary identifiers for GAW stations**
-o	Proposal was briefly introduced, will be discussed in detail at next meeting
-o	Broad support to consider 3-letter GAWIDs only as (GAW) program-specific identifiers, and to use WSIs as principal identifiers for stations at data archives.
+* Proposal was briefly introduced, will be discussed in detail at next meeting
+* Broad support to consider 3-letter GAWIDs only as (GAW) program-specific identifiers, and to use WSIs as principal identifiers for stations at data archives.
 
 
 
