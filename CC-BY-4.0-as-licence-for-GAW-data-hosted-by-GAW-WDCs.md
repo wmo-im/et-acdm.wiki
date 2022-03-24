@@ -56,6 +56,13 @@ It would be impractical to solicit active agreement by the originators of existi
 # Considerations by ET-ACDM
 The proposal was discussed by ET-ACDM during its meeting on 2 March 2022. [summary of discussion of ET-ACDM meeting]
 
+o Discussion showed majority support, but also expressed concerns and raised a number of questions:
+
+* IPR of data submitters vs IPR of WDCs, license should protect the former as a priority
+* Compliance of suggested license with WMO Unified Data policy is unclear and needs to be looked at by (WMO) lawyers
+* Can WDCs attach a license to something they don’t own?
+* Questions on application of existing data at WDCs, on already licensed data that are submitted to a WDC
+
 # Conclusion and Recommendation to EPAC SSC
 
 ET-ACDM members in support of motion:
