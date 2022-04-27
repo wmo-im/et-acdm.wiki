@@ -42,7 +42,7 @@ Telecon
 1. Welcome, acceptance of agenda (5')
 2. Acceptance of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-2) of previous meeting (5')
 3. Contribution to [GAW Quadrennial Symposium](https://community.wmo.int/meetings/gaw-symposium-2021)
-    1. What are user requirement? For example, see [Difficulties facing data exchange](https://meetings.wmo.int/WMO-Data-Conference/Documents/03_Zeinab%20Salah%20Mahmoud_Difficulties%20facing%20Data%20exchange.pdf) slide 7
+    1. What are the user requirements? For example, see [Difficulties facing data exchange](https://meetings.wmo.int/WMO-Data-Conference/Documents/03_Zeinab%20Salah%20Mahmoud_Difficulties%20facing%20Data%20exchange.pdf) slide 7
     1. Task obtained from SSC
         1. AI-19.7: SSC requests the ET-ACDM to come up with a proposal for unified metadata for all data centers (D: 4Q2021)
         1. Very little in terms of other strategic guidance so far
