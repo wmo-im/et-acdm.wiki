@@ -1,5 +1,6 @@
 # 2022
 * [ET-ACDM 2022-1: 3 Mar 2022](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-1)
+* [ET-ACDM 2022-2: 5 May 2022](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-2)
 # 2021
 * [ET-ACDM 2021-4: 28 Sep 2021](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-4)
 * [ET-ACDM 2021-3: 25 May 2021](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-3)
