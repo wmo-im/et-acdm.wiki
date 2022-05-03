@@ -54,6 +54,6 @@ Excused
 3. A. Redondas, Sharing (EUBREWNET) data with other databases (WOUDC, NDACC, EVDC) (30')
 4. Implementation of WIGOS Station Identifiers (WSI) as primary identifiers for GAW stations or GAW IDs and data archiving in WDC and Contributing Networks. ([link](https://github.com/wmo-cop/et-wdc/wiki/Implementation-of-WIGOS-Station-Identifiers-(WSI)-as-primary-identifiers-for-GAW-stations) to proposal to SSC) (all, discussion and way forward, 20')
 5. Contributions to  new GAW IP  (comments on document sent by Stoyka)
-6. In-person meeting in 2022: Result of survey and further planning (10')
+6. In-person meeting in 2022: Result of [survey](https://forms.gle/KZ9ZSP496w4cVY1u5) and further planning (10')
 7. AOB [all 15’]
 8. Next meeting (tentative): 12 July 2022, 12-14 UTC
