@@ -56,4 +56,4 @@ Excused
 5. Contributions to  new GAW IP  (comments on document sent by Stoyka)
 6. In-person meeting in 2022: Result of [survey](https://forms.gle/KZ9ZSP496w4cVY1u5) and further planning (10')
 7. AOB [all 15’]
-8. Next meeting (tentative): 12 July 2022, 12-14 UTC
+8. Next meeting (tentative): 5 July 2022, 12-14 UTC
