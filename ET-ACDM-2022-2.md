@@ -29,7 +29,7 @@ Telecon
 * Andreas Petzold
 * Atsuya Kinoshita (x)
 * John Rimmer (x)
-* Richard Olav Rud 
+* Richard Olav Rud (x)
 * Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
 * Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
 * Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET
