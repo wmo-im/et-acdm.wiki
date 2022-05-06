@@ -64,9 +64,12 @@ Excused
 
 3. Alberto Redondos presented EUBREWNET work on linking data with WOUDC and NDACC. 
 
-Joining EUBREWNET, data levels, data types, processing, reprocessing, archiving, sharing. Discussion on use of DOIs by EUBREWNET led to proposal to develop  Best practices/Recommendations for assignment and use of DOI (PID) for GAW datacenters and contributing networks. Work will be carried out within following couple of months, consultations will include review of used cases, existing practices, objectives, link to FAIR practices, how they are mint and used and speakers will be invited at next meetings. Markus will leave, Dietrich, Alex and others to contribute.    
+Joining EUBREWNET, data levels, data types, processing, reprocessing, archiving, sharing. Discussion on use of DOIs by EUBREWNET led to proposal to develop  Best practices/Recommendations for assignment and use of DOI (PID) for GAW datacenters and contributing networks. http://evdc.esa.int/documentation/doi-docs/.  Alex noted that it is actually a weakness in the Datacite DOI metadata model that it does not provide a link to the digital resource itself. 
+Work will be carried out within following couple of months, consultations will include review of used cases, existing practices, objectives, link to FAIR practices, how they are mint and used and speakers will be invited at next meetings. Markus will leave, Dietrich, Alex (some assistance from Maggie Hellström involved in RDA on this topic), Gao and others to contribute.    
 
 4. Proposal to move from GAW ID to WIGOS SI. GAW IDs are 3 letters station IDs, used to be managed by GAWSIS but conflicts have been found with other programs using their 3 letters for identification.   
+
+Alex: In ICOS we just implemented the WIGOS IDs for atmosphere stations in our station landing pages and other metadata, see for example https://meta.icos-cp.eu/resources/stations/AS_HTM. 
 
 ET-ACDM members in support:
 * Judd Welton
@@ -75,6 +78,7 @@ ET-ACDM members in support:
 * John Rimmer 
 * Kjetil Tørseth
 * Kjetil Tørseth in behalf of Markus Fiebig (WDCA) 
+* Joerg Klausen
 * Alex Vermeulen
 
 ET-ACDM members who have not voted:
