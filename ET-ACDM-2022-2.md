@@ -52,7 +52,7 @@ Excused
 1. Welcome (jkl, 5')
 2. Adoption of [minutes](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-1#minutes) of previous meeting (all, 5')
 3. A. Redondas, [Sharing (EUBREWNET) data with other databases (WOUDC, NDACC, EVDC)](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/ACDM_2022_Eubrewnet.pdf) (30')
-4. Implementation of WIGOS Station Identifiers (WSI) as primary identifiers for GAW stations or GAW IDs and data archiving in WDC and Contributing Networks. ([link](https://github.com/wmo-cop/et-wdc/wiki/Implementation-of-WIGOS-Station-Identifiers-(WSI)-as-primary-identifiers-for-GAW-stations) to proposal to SSC) (all, discussion and way forward, 20')
+4. Implementation of WIGOS Station Identifiers (WSI) as primary identifiers for GAW stations or GAW IDs and data archiving in WDC and Contributing Networks ([link](https://github.com/wmo-cop/et-wdc/wiki/Implementation-of-WIGOS-Station-Identifiers-(WSI)-as-primary-identifiers-for-GAW-stations) to proposal to SSC) (all, discussion and way forward, 20')
 5. Contributions to  new GAW IP  (comments on document sent by Stoyka)
 6. In-person meeting in 2022: Result of [survey](https://forms.gle/KZ9ZSP496w4cVY1u5) and further planning (10')
 7. AOB [all 15’]
@@ -109,6 +109,6 @@ Suggestions made:
 
 6. In-person meeting in 2022: in November. Doodle will be made to determine most suitable time for all. Host/place to be decided as Kjetil (NILU), Alex (ICOS) and Stoyka (WMO) volunteered. 
 
-7. AOB - NDACC might hold its meeting week of 14 November - to try to avoid overlaps. 
+7. AOB - NDACC might hold its meeting week of 14 November, ICOS meeting- to try to avoid overlaps. 
 
 8. Next meeting (tentative): 5 July 2022, 12-14 UTC
