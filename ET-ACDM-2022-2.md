@@ -64,34 +64,39 @@ Excused
 
 3. Alberto Redondos presented EUBREWNET work on linking data with WOUDC and NDACC. 
 
+Joining EUBREWNET, data levels, data types, processing, reprocessing, archiving, sharing, 
 
-Proposed was development of Guidance for DOI (PID) for GAW datacenters. Work will be carried out within following couple of months, consultations will include review of used cases, existing practices, objectives, link to FAIR practices, how they are mint and used and speakers will be invited at next meetings. Markus will leave, Dietrich, Alex and others to contribute.    
+Proposed was development of Best practices/Recommendations for assignment and use of DOI (PID) for GAW datacenters and contributing networks. Work will be carried out within following couple of months, consultations will include review of used cases, existing practices, objectives, link to FAIR practices, how they are mint and used and speakers will be invited at next meetings. Markus will leave, Dietrich, Alex and others to contribute.    
 
-4. Proposal to move from GAW ID to WIGOS SI. GAW IDs 
+4. Proposal to move from GAW ID to WIGOS SI. GAW IDs are 3 letters station IDs, used to be managed by GAWSIS but conflicts have been found with other programs using their 3 letters for identification.   
+
 ET-ACDM members in support:
-Judd Welton
-Gao Chen  
-Atsuya Kinoshita 
-John Rimmer 
-Kjetil Tørseth
-Kjetil Tørseth in behalf of Markus Fiebig (WDCA) 
-Alex Vermeulen
+* Judd Welton
+* Gao Chen  
+* Atsuya Kinoshita 
+* John Rimmer 
+* Kjetil Tørseth
+* Kjetil Tørseth in behalf of Markus Fiebig (WDCA) 
+* Alex Vermeulen
 
 ET-ACDM members who have not voted:
-Christopher Lehmann
-Anatoly V Tsvetkoc
-Tom Kralidis
-Martin Schultz
-Vincent-Henri Peuch 
-Øystein Godøy
+* Christopher Lehmann
+* Anatoly V Tsvetkoc
+* Tom Kralidis
+* Martin Schultz
+* Vincent-Henri Peuch 
+* Øystein Godøy
 
 ET-ACDM members not supporting the motion:
+
 None
 
 ET-ACDM members who abstain from voting:
+
 None
 
 5.Stoyka presented main points on status and development plan for the new GAW IP 
+
 Suggestions made:
 
 *  WIS and WIGOS. WMO should find a strategy how these 2 could join forces in a better way, e.g. by improving interoperability. That would make it easier for GAW partners to contribute.
