@@ -19,15 +19,16 @@ The GAW program formally adopts the WIGOS Station Identifiers (WSI) as the prima
 It is expected that WDCs become compliant with the proposal formulated here by end of 2022.
 
 # Considerations by ET-ACDM
-The proposal was discussed by ET-ACDM during its meeting on 2 March 2022. [summary of discussion of ET-ACDM meeting]
+The proposal was presented by the chair to ET-ACDM during its meeting on 5 May 2022. It was received as non-controversial. The EPAC SSC is requested to 1) endorse the proposal, and 2) to provide feedback to the GAWSIS-OSCAR/Surface Application Board on the need to maintain a broker for 3-letter GAW IDs as program-specific IDs for GAW stations.
 
 # Conclusion and Recommendation to EPAC SSC
 ET-ACDM members in support of motion:
 
-- ...
+- Ellsworth J. Welton, Gao Chen, Atsuya Kinoshita, Markus Fiebig, Kjetil Tørseth, John Rimmer, Alex Vermeulen, Jörg Klausen
 
 ET-ACDM members not in support of motion:
-- ...
+- none
+
 
 
 
