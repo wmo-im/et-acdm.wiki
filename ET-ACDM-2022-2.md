@@ -9,7 +9,7 @@ Telecon
 ***
 
 ### Invitees / Participants
-* Jörg Klausen (@joergklausen, chair) 
+* Jörg Klausen (@joergklausen, chair) (x)
 * Kjetil Tørseth (x)
 * Debra Kollonige (x)
 * Keiichi Sato
