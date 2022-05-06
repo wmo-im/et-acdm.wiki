@@ -64,9 +64,7 @@ Excused
 
 3. Alberto Redondos presented EUBREWNET work on linking data with WOUDC and NDACC. 
 
-Joining EUBREWNET, data levels, data types, processing, reprocessing, archiving, sharing, 
-
-Proposed was development of Best practices/Recommendations for assignment and use of DOI (PID) for GAW datacenters and contributing networks. Work will be carried out within following couple of months, consultations will include review of used cases, existing practices, objectives, link to FAIR practices, how they are mint and used and speakers will be invited at next meetings. Markus will leave, Dietrich, Alex and others to contribute.    
+Joining EUBREWNET, data levels, data types, processing, reprocessing, archiving, sharing. Discussion on use of DOIs by EUBREWNET led to proposal to develop  Best practices/Recommendations for assignment and use of DOI (PID) for GAW datacenters and contributing networks. Work will be carried out within following couple of months, consultations will include review of used cases, existing practices, objectives, link to FAIR practices, how they are mint and used and speakers will be invited at next meetings. Markus will leave, Dietrich, Alex and others to contribute.    
 
 4. Proposal to move from GAW ID to WIGOS SI. GAW IDs are 3 letters station IDs, used to be managed by GAWSIS but conflicts have been found with other programs using their 3 letters for identification.   
 
