@@ -1,0 +1,58 @@
+### Date and Time
+5 July 2022 12:00-13:30 UTC (14:00-15:30 Geneva time)
+
+***
+
+### Venue
+Telecon
+
+***
+
+### Invitees / Participants
+Jörg Klausen (@joergklausen, chair) 
+Kjetil Tørseth 
+Debra Kollonige 
+Keiichi Sato
+Markus Fiebig
+Tom Kralidis
+Martin Schultz
+Jeannette Wild
+Eduardo Landulfo
+Øystein Godøy
+Judd Welton (@ejwelton) 
+Gao Chen 
+Vincent-Henri Peuch
+Christopher Lehmann
+Dietrich Feist 
+Anatoly V Tsvetkoc
+Alex Vermeulen 
+Vincent-Henri Peuch
+Andreas Petzold
+Atsuya Kinoshita 
+John Rimmer 
+Richard Olav Rud 
+Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
+Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
+Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET
+Bret Schichtel, Schichtel@cira.colostate.edu, IMPROVE)
+Ryan Stauffer
+Damien Boulanger
+Martine de Mazière
+Valérie Thouret
+Tomoaki Nishizawa (SKYNET)
+Lynn Hazan
+Stoyka Netcheva (@Netcheva, WMO) 
+
+***
+
+### Draft Agenda
+Welcome (jkl, 5')
+Adoption of minutes of previous meeting (all, 5')
+Good practices for PIDs within GAW community (all, discussion and way forward, 20')
+In-person meeting in 2022: second week of November (10')
+AOB [all 15’]
+Next meeting (tentative):  2022, 12-14 UTC
+
+***
+
+### Notes
