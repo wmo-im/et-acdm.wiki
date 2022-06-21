@@ -9,39 +9,41 @@ Telecon
 ***
 
 ### Invitees / Participants
-* Jörg Klausen (@joergklausen, chair) 
-* Kjetil Tørseth 
-* Debra Kollonige 
-* Keiichi Sato
-* Markus Fiebig
-* Tom Kralidis
-* Martin Schultz
-* Jeannette Wild
-* Eduardo Landulfo
-* Øystein Godøy
-* Judd Welton (@ejwelton) 
-* Gao Chen 
-* Vincent-Henri Peuch
-* Christopher Lehmann
-* Dietrich Feist 
-* Anatoly V Tsvetkoc
-* Alex Vermeulen 
-* Vincent-Henri Peuch
-* Andreas Petzold
-* Atsuya Kinoshita 
-* John Rimmer 
-* Richard Olav Rud 
-* Bill Sukloff (bill.sukloff@canada.ca), CAPMON - Environment and Climate Change Canada (ECCC)
-* Melissa Puchalski (Puchalski.Melissa@epa.gov, CASTNET Clean Air Status and Trends Network, https://www.epa.gov/castnet)
-* Terry Nakajima (terry-nkj@nifty.com; skynet-isdc@skynet-isdc.org), SKYNET
-* Bret Schichtel, Schichtel@cira.colostate.edu, IMPROVE)
-* Ryan Stauffer
-* Damien Boulanger
-* Martine de Mazière
-* Valérie Thouret
-* Tomoaki Nishizawa (SKYNET)
-* Lynn Hazan
-* Stoyka Netcheva (@Netcheva, WMO) 
+Name|present|excused
+--|--|--
+Jörg Klausen (@joergklausen, chair)
+Øystein Godøy||
+Judd Welton (@ejwelton) ||
+Gao Chen ||
+Alex Vermeulen ||
+Vincent-Henri Peuch||
+Martin Schultz||
+John Rimmer ||
+--|--|--
+Atsuya Kinoshita (WDCGG)||
+Kjetil Tørseth (WDCRG)||
+Markus Fiebig (WDCA)||
+Tom Kralidis (WOUDC)||
+Christopher Lehmann (WDCPC)||
+Anatoly V Tsvetkov (WRDC)||
+--|--|--
+Debra Kollonige (SHADOZ)||
+Ryan Stauffer (SHADOZ)||
+Keiichi Sato (EANET)||
+Jeannette Wild (NDACC)||
+Eduardo Landulfo (LALINET)||
+Dietrich Feist (TCCON)||
+Andreas Petzold (IAGOS)||
+Bill Sukloff (CAPMON)||
+Melissa Puchalski (CASTNET)||
+Terry Nakajima (SKYNET)||
+Tomoaki Nishizawa (SKYNET)||
+Bret Schichtel (IMPROVE)||
+Damien Boulanger (IAGOS)||
+Martine de Mazière (NDACC)||
+Valérie Thouret (IAGOS)||
+--|--|--
+Stoyka Netcheva (@Netcheva, WMO) ||
 
 ***
 
