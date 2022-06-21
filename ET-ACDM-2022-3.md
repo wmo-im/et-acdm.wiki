@@ -48,10 +48,13 @@ Telecon
 ### Draft Agenda
 * Welcome (jkl, 5')
 * Adoption of minutes of previous meeting (all, 5')
-* Good practices for PIDs within GAW community (all, discussion and way forward, 20')
+* Good practices for PIDs within GAW community (all, discussion and way forward, 40')
+    * granularity, e.g., per data set, per year, per deployment, ...
+    * scope, e.g., individual variable time series, per country, per variable, ...
+    * formulate requirements for WIGOS metadata standard
 * In-person meeting in 2022: second week of November (10')
-* AOB [all 15’]
-* Next meeting (tentative):  2022, 12-14 UTC
+* News from WDCs, other archives (all 20’)
+* Next meeting (tentative):  1 Sep 2022, 12:30-14 UTC
 
 ***
 
