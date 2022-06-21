@@ -18,7 +18,7 @@
 * [Physical meeting in Hampton, VA](https://wmo-cop.github.io/et-wdc/meetings/2019/)
 # 2018
 * [meetings](https://wmo-cop.github.io/et-wdc/meetings/2018/)
-* [Concept note on NRT data services from GAW]()
+* [Concept note on NRT data services from GAW](https://github.com/wmo-cop/et-wdc/blob/master/docs/wiki/NRT_data_services_from_GAW_v1.0.pdf)
 # [2017](https://wmo-cop.github.io/et-wdc/meetings/2017/)
 # [2016](https://wmo-cop.github.io/et-wdc/meetings/2016/)
 # [2015](https://wmo-cop.github.io/et-wdc/meetings/2015/)
