@@ -56,6 +56,7 @@ Stoyka Netcheva (@Netcheva, WMO) ||
     * formulate requirements for WIGOS metadata standard
 * In-person meeting in 2022: second week of November (10')
 * News from WDCs, other archives (all 20’)
+    * WDCGG creation of WMDR XML files: current status (10')
 * Next meeting (tentative):  1 Sep 2022, 12:30-14 UTC
 
 ***
