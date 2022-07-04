@@ -51,7 +51,7 @@ Stoyka Netcheva (@Netcheva, WMO) ||
 * Welcome (jkl, 5')
 * Adoption of minutes of previous meeting (all, 5')
 * News from WMO and SSC (Stoyka, 10')
-    * Reorganisation of GAW Secretariat
+    * Reorganisation of GAW Secretariat, potential consequences for ET-ACDM
     * Decision by SSC regarding a) CC-BY 4.0; b) GAWIDs
 * In-person meeting in 2022: second week of November (10')
 * News from WDCs, other archives (all 20’)
