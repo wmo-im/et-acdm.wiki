@@ -50,13 +50,16 @@ Stoyka Netcheva (@Netcheva, WMO) ||
 ### Draft Agenda
 * Welcome (jkl, 5')
 * Adoption of minutes of previous meeting (all, 5')
-* Good practices for PIDs within GAW community (all, discussion and way forward, 40')
-    * granularity, e.g., per data set, per year, per deployment, ...
-    * scope, e.g., individual variable time series, per country, per variable, ...
-    * formulate requirements for WIGOS metadata standard
+* News from WMO and SSC (Stoyka, 10')
+    * Reorganisation of GAW Secretariat
+    * Decision by SSC regarding a) CC-BY 4.0; b) GAWIDs
 * In-person meeting in 2022: second week of November (10')
 * News from WDCs, other archives (all 20’)
     * WDCGG creation of WMDR XML files: current status (10')
+* Good practices for PIDs within GAW community (all, discussion and way forward, 30')
+    * granularity, e.g., per data set, per year, per deployment, ...
+    * scope, e.g., individual variable time series, per country, per variable, ...
+    * formulate requirements for WIGOS metadata standard
 * Next meeting (tentative):  1 Sep 2022, 12:30-14 UTC
 
 ***
