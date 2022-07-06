@@ -11,7 +11,7 @@ Telecon
 ### Invitees / Participants
 Name|present|excused
 --|--|--
-Jörg Klausen (@joergklausen, chair)  X
+Jörg Klausen (@joergklausen, chair) 
 Øystein Godøy||
 Judd Welton (@ejwelton) ||
 Gao Chen ||
@@ -65,3 +65,4 @@ Stoyka Netcheva (@Netcheva, WMO) ||
 ***
 
 ### Notes
+
