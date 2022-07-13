@@ -1,5 +1,7 @@
 Attn: EPAC SSC Chair Greg Carmichael
 
+# Status: APPROVED BY SSC EPAC (5 July 2022
+
 # Originators
 Jörg Klausen (Chair ET-ACDM), Atsuya Kinoshita (WDCGG), Stoyka Netcheva (WMO)
 
