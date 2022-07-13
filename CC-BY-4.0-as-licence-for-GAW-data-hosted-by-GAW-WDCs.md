@@ -1,6 +1,6 @@
 Attn: EPAC SSC Chair Greg Carmichael
 
-*Status: APPROVED BY SSC EPAC (5 July 2022*
+*Status: APPROVED BY SSC EPAC (5 July 2022)*
 
 # Originators
 Kjetil Torseth (EBAS, hosting WDCRG), Markus Fiebig (WDCA), Jörg Klausen (Chair ET-ACDM)
