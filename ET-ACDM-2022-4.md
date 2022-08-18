@@ -1,5 +1,5 @@
 ### Date and Time
-1 Sepy 2022 12:00-13:30 UTC (14:00-15:30 Geneva time)
+1 Sep 2022 12:30-14:00 UTC (14:30-16:00 Geneva time)
 
 ***
 
