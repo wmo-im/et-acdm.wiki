@@ -1,4 +1,5 @@
 # 2022
+* [ET-ACDM 2022-5: 7-8 Nov 2022 (physical)](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-5)
 * [ET-ACDM 2022-4: 1 Sep 2022](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-4)
 * [ET-ACDM 2022-3: 5 July 2022](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-3)
 * [ET-ACDM 2022-2: 5 May 2022](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-2)
