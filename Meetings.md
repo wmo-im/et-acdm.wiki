@@ -1,4 +1,5 @@
 # 2022
+* [ET-ACDM 2022-4: 1 Sep 2022](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-4)
 * [ET-ACDM 2022-3: 5 July 2022](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-3)
 * [ET-ACDM 2022-2: 5 May 2022](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-2)
 * [ET-ACDM 2022-1: 3 Mar 2022](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-1)
@@ -9,7 +10,7 @@
 * [ET-ACDM 2021-1: 2 Feb 2021](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2021-1)
 # 2020
 * [ET-WDC 2020-6: 16 Oct 2020](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-6)
-* [ET-WDC 2020-5: 1 Sep 2020](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-5-1-September-2020)
+* [ET-WDC 2020-5: 1 Sep 2020](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-5)
 * [ET-WDC 2020-4: 7 Jul 2020](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-4)
 * [ET-WDC 2020-3: 11 Jun 2020](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-3)
 * [ET-WDC 2020-2: 28 Apr 2020](https://github.com/wmo-cop/et-wdc/wiki/ET-WDC-2020-2)
