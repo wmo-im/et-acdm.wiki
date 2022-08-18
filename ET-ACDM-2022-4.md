@@ -56,7 +56,7 @@ Sergi Moreno (@sergimorenovalero, WMO) ||
     * highlights
     * challenges
     * progress with XML upload to OSCAR/Surface
-* Next meeting:  6-7 Nov 2022, Lund (SE)
+* Next meeting: [7-8 Nov 2022](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-5), Lund (SE)
 
 ***
 
