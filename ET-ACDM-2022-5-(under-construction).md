@@ -50,19 +50,29 @@ Time|Item|Topic|Who|Document
 *18:00*||*Adjourn, informal dinner*
 
 ### Tuesday (09:00-18:00)
-#### Making atmospheric composition data management fit for services
+#### Making atmospheric composition data management fit for the future
 
 Time|Item|Topic|Who|Document
 ---|---|---|---|---
-09:00|...|...|...
+09:00||...|...
 *10:30*||*Coffee break (30')*
 11:00||Split into 2-3 sub-groups|...
 *12:30*||*Lunch break (90')*
 14:00||Work in sub-groups|...
 *15:30*||*Coffee break (30')*
-16:00||Reports from sub-groups, discussion|...
-17:30||Wrap-up & Conclusions|Klausen, all
-*18:00*||*Close of meeting, informal dinner*
+16:00||Briefing on status and plans from sub-groups|Rapporteurs
+16:30||Work in sub-groups|...
+17:45||Wrap-up in plenary|...
+*18:00*||*Adjourn, informal dinner*
+
+### Wednesday (09:00-11:00)
+#### Making atmospheric composition data management fit for services
+
+Time|Item|Topic|Who|Document
+---|---|---|---|---
+09:00||Reports from sub-groups, discussion|...
+10:30||Wrap-up & Conclusions|Klausen, all
+*11:00*||*Close of meeting*
 
 Possible Topics for discussion (non-prioritized brain-dump at this stage)
 - WIS and WIGOS. WMO should find a strategy how these 2 could join forces in a better way, e.g. by improving interoperability. That would make it easier for GAW partners to contribute.
