@@ -89,6 +89,7 @@ Role of data center or repository
 - Establish individual action items for 2023
 - WMDR2.0 based on OGC/OMS & I-Adopt: Status and plan  
 - Assess readiness to support operational and research needs
+- Atmospheric composition in Urban environment
 - Good practices for PIDs within GAW community
   - granularity, e.g., per data set, per year, per deployment, ...
   - scope, e.g., individual variable time series, per country, per variable, ...
