@@ -17,9 +17,10 @@ Time|Item|Topic|Who|Document
 
 Time|Item|Topic|Who
 ---|---|---|---
-11:00||Earth System Modeling, digital twins|Peuch
-11:30||WMO Greenhouse Gas Initiative|Riishojgaard, Tarasova
-12:00||WMO requirements and opportunities, WIS & WIGOS| Fucile
+11:00||Earth System Modeling, digital twins|Peuch, Dentener
+11:20||WMO Greenhouse Gas Initiative|Riishojgaard, Tarasova
+11:40||WMO requirements and opportunities, WIS & WIGOS| Fucile
+12:00||Urban workshop outcomes and interaction Urban & AC| Sokhi
 *12:30*||*Lunch break (90')*
 
 #### GAW WDCs: Achievements and plans w.r.t. to GAW ACDM (15' each)
