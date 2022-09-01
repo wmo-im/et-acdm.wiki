@@ -65,4 +65,32 @@ Stoyka Netcheva (@Netcheva, WMO) ||
 ***
 
 ### Notes
+* Adoption of minutes of previous meeting (all, 5')
+    
+Minutes were adopted.
+* News from WMO and SSC (Stoyka, 10')
+    * Reorganisation of GAW Secretariat, potential consequences for ET-ACDM
 
+    No notes available.
+    
+    * Decision by SSC regarding a) CC-BY 4.0; b) GAWIDs
+
+    SSC EPAC approves proposals without giving any further guidance.
+
+* In-person meeting in 2022: second week of November (10')
+
+    Planning in progress, no minutes.
+
+* News from WDCs, other archives (all 20’)
+    * WDCGG creation of WMDR XML files: current status (10')
+
+    WDCGG has made significant progress, way forward is clear, no firm deadlines available.
+
+* Good practices for PIDs within GAW community (all, discussion and way forward, 30')
+    * granularity, e.g., per data set, per year, per deployment, ...
+    * scope, e.g., individual variable time series, per country, per variable, ...
+    * formulate requirements for WIGOS metadata standard
+
+    Topic was postponed due to lack of time.
+
+    This meeting was the last meeting supported by Stoyka. The team thanks Stoyka for her support and diligence and wishes her all the best for her next career moves.
