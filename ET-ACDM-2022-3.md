@@ -93,4 +93,4 @@ Minutes were adopted.
 
     Topic was postponed due to lack of time.
 
-    This meeting was the last meeting supported by Stoyka. The team thanks Stoyka for her support and diligence and wishes her all the best for her next career moves.
+This meeting was the last meeting supported by Stoyka. The team thanks Stoyka for her support and diligence and wishes her all the best for her next career moves.
