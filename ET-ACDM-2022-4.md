@@ -13,15 +13,15 @@ Name|present|excused
 --|--|--
 Jörg Klausen (@joergklausen, chair) 
 Øystein Godøy||
-Judd Welton (@ejwelton) ||
-Gao Chen ||
+Judd Welton (@ejwelton) |X|
+Gao Chen |X|
 Alex Vermeulen ||
-Vincent-Henri Peuch||
-Martin Schultz||
-John Rimmer ||
+Vincent-Henri Peuch||X
+Martin Schultz||X
+John Rimmer |X|
 --|--|--
-Atsuya Kinoshita (WDCGG)||
-Kjetil Tørseth (WDCRG)||
+Atsuya Kinoshita (WDCGG)|X|
+Kjetil Tørseth (WDCRG)||X
 Markus Fiebig (WDCA)||
 Tom Kralidis (WOUDC)||
 Christopher Lehmann (WDCPC)||
@@ -30,11 +30,11 @@ Anatoly V Tsvetkov (WRDC)||
 Debra Kollonige (SHADOZ)||
 Ryan Stauffer (SHADOZ)||
 Keiichi Sato (EANET)||
-Jeannette Wild (NDACC)||
+Jeannette Wild (NDACC)|X|
 Eduardo Landulfo (LALINET)||
 Dietrich Feist (TCCON)||
 Andreas Petzold (IAGOS)||
-Bill Sukloff (CAPMON)||
+Bill Sukloff (CAPMON)||X
 Melissa Puchalski (CASTNET)||
 Terry Nakajima (SKYNET)||
 Tomoaki Nishizawa (SKYNET)||
@@ -43,7 +43,7 @@ Damien Boulanger (IAGOS)||
 Martine de Mazière (NDACC)||
 Valérie Thouret (IAGOS)||
 --|--|--
-Sergi Moreno (@sergimorenovalero, WMO) ||
+Sergi Moreno (@sergimorenovalero, WMO) |X|
 
 ***
 
