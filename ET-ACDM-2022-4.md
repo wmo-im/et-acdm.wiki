@@ -53,7 +53,7 @@ Sergi Moreno (@sergimorenovalero, WMO) |X|
 * News from WMO and SSC (Sergi, jkl, 20')
     * Reorganisation of GAW Secretariat, Sergi Moreno interim focal point for ET-ACDM
     * Joint Study Group on Greenhouse Gas Monitoring, interaction with ET-ACDM
-    * GAW IP 2023-2026 inputs, feed-back received to [survey on GAW IP 2024-2026](https://forms.gle/jKYTX38eybKp1HM69)
+    * GAW IP 2023-2026 inputs, feed-back received to [survey on GAW IP 2024-2027](https://forms.gle/jKYTX38eybKp1HM69)
 * In-person [ET-ACDM meeting 2022](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-5) (jkl, 10')
 * News from WDCs, other archives (all, 40’)
     * highlights
