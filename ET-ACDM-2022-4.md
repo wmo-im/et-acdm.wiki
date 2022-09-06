@@ -103,6 +103,6 @@ Action: Everyone to please sign up ASAP for the meeting.
 #### AOB
 There was a discussion about members from WDC been more focused in their host institutions interests other than the ones of the group, so the group needs to be balanced by independent members as Judd or Gao for example.
 
-####  Next meeting: [7-8 Nov 2022](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-5), Lund (SE)
+####  Next meeting: [7-9 Nov 2022](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2022-5), Lund (SE)
 
 
