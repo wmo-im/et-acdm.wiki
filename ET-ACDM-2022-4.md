@@ -97,7 +97,7 @@ Action: Everyone to please sign up ASAP for the meeting.
 #### News from WDCs, other archives
 * Gao pointed that data from different WDC requires different ways of accessing. That is a tedious process, standardisation should be a common goal.
 * Jeannette announced the signature of a Memorandum of Understanding with WMO, meaning a formal relation has been established.
-* John was preparing a presentation and needed to meet with Alberto.
+* John was preparing a presentation about EUBREWNET and needed to meet with Alberto.
 * Jörg updated about OSCAR and GAWSIS life-cycle project, the collection of requirements has started, for example from the Expert Team on WIGOS Tools. Members have received a questionnaire enquiring if GAWSIS is needed or could be fully integrated into OSCAR/Surface. Changes in OSCAR/Surface to simplify processes, for example adding data representations. A new standard for WIGOS metadata representation is being developed and this work will be presented at TECO 2022 in Paris. UML model experts from the group were welcomed to collaborate.
 
 #### AOB
