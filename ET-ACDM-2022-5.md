@@ -1,6 +1,6 @@
 # 2022 Meeting of the WMO Expert Team on Atmospheric Composition Data Management (ET-ACDM)
 ## (Doc 1.4) PROVISIONAL AGENDA
-### Monday (09:00-18:00)
+### Monday 7 Nov 2022 (09:00-18:00)
 #### Opening Session
 
 Time|Item|Topic|Who|Document
@@ -50,7 +50,7 @@ Time|Item|Topic|Who|Document
 17:45||Wrap-up|Klausen
 *18:00*||*Adjourn, informal dinner*
 
-### Tuesday (09:00-18:00)
+### Tuesday 8 Nov 2022 (09:00-18:00)
 #### Making atmospheric composition data management fit for the future
 
 Time|Item|Topic|Who|Document
@@ -66,7 +66,7 @@ Time|Item|Topic|Who|Document
 17:45||Wrap-up in plenary|...
 *18:00*||*Adjourn, informal dinner*
 
-### Wednesday (09:00-11:00)
+### Wednesday 9 Nov 2022 (09:00-11:00)
 #### Making atmospheric composition data management fit for services
 
 Time|Item|Topic|Who|Document
