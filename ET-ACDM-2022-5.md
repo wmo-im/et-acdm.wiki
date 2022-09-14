@@ -32,12 +32,13 @@ Time|Item|Topic|Who|Document
 .|4.4|WOUDC|Kralidis|
 .|4.5|WRDC|Tsvetkov|
 .|4.6|WDCPC|Lehmann|
-*15:30*||*Coffee break (30')*
+.|4.7|WDC-RSAT|Goussev|
+*15:45*||*Coffee break (30')*
 
 #### Contributing/Regional programs/data archives: Achievements and plans w.r.t. GAW ACDM
 Time|Item|Topic|Who|Document
 ---|---|---|---|---
-16:00||GALION/MPLNET|Welton
+16:15||GALION/MPLNET|Welton
 .||TCCON|Feist
 .||SHADOZ|Stauffer, Kollonige
 .||NDACC|De Mazière
