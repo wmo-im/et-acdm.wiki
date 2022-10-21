@@ -105,3 +105,6 @@ Role of data center or repository
   - granularity, e.g., per data set, per year, per deployment, ...
   - scope, e.g., individual variable time series, per country, per variable, ...
   - formulate requirements for WIGOS metadata standard
+
+Take note of following doc (and others from INFCOM-2):
+- https://meetings.wmo.int/INFCOM-2/_layouts/15/WopiFrame.aspx?sourcedoc=/INFCOM-2/English/1.%20DRAFTS%20FOR%20DISCUSSION/INFCOM-2-d06-3(2)-UPDATE-OF-GUIDE-TO-WIS-draft1_en.docx&action=default
