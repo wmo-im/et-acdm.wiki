@@ -78,6 +78,16 @@ Time|Item|Topic|Who|Document
 
 Possible Topics for discussion (non-prioritized brain-dump at this stage)
 - WIS and WIGOS. WMO should find a strategy how these 2 could join forces in a better way, e.g. by improving interoperability. That would make it easier for GAW partners to contribute.
+- Responding to the requirements expressed in the [WIGOS Vision 2020-2040](https://library.wmo.int/doc_num.php?explnum_id=10278) as the relate to atmospheric composition
+![image](https://user-images.githubusercontent.com/34302947/197141191-c7e28e74-bb4f-4b8b-bce1-43c17b5cfbe0.png)
+![image](https://user-images.githubusercontent.com/34302947/197141301-64a706a5-80ac-4cb6-b6b7-95e6cb61aa16.png)
+![image](https://user-images.githubusercontent.com/34302947/197140882-478a1179-911d-4929-9a9f-dc8bd4373f6c.png)
+![image](https://user-images.githubusercontent.com/34302947/197141469-e8e66524-623f-4a74-bf1a-00b81054fcd5.png)
+![image](https://user-images.githubusercontent.com/34302947/197141608-d07c670b-2d9d-4448-93c9-852225014eec.png)
+![image](https://user-images.githubusercontent.com/34302947/197141663-7143e5ca-76f6-4692-941a-6629d485cf8c.png)
+![image](https://user-images.githubusercontent.com/34302947/197141769-723003e1-8a7b-4e6c-bcac-a80afd10683c.png)
+![image](https://user-images.githubusercontent.com/34302947/197142159-da7bd5d0-600b-4829-831e-ed89598dfb35.png)
+
 - More cross-cutting exchange between WGs in GAW. Some connections for information exchange have been lost when introducing the last reform of WGs, and cross-cutting information exchange could ad-dress that problem.
 - More harmonized structure, more consistency of WDC in terms on access, what is available, data for-mat, MD- we work on for some time. Perhaps virtual federated structure could be a solution.
 - Development and use of appropriate data exchange formats and harmonization of the GAW data and metadata standards with WIGOS
