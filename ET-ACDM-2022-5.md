@@ -1,4 +1,8 @@
 # 2022 Meeting of the WMO Expert Team on Atmospheric Composition Data Management (ET-ACDM)
+# Location:
+- [Lund University, Geocenter 1, room Gotland](https://www.nateko.lu.se/student/our-buildings)
+- [Address: Sölvegatan 10, Lund](https://www.google.com/maps/place/S%C3%B6lvegatan+10,+223+62+Lund,+Sweden/@55.7086787,13.1980384,17z/data=!3m1!4b1!4m5!3m4!1s0x465397cf1ff13e3f:0x683c74bfbb7c97b8!8m2!3d55.7086757!4d13.2002271)
+
 ## (Doc 1.4) PROVISIONAL AGENDA
 ### Monday 7 Nov 2022 (09:00-18:00)
 #### Opening Session
