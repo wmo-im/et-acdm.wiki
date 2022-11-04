@@ -21,9 +21,8 @@ Time|Item|Topic|Who|Document
 
 Time|Item|Topic|Who
 ---|---|---|---
-11:00||Earth System Modeling, digital twins|Peuch, Dentener
-11:20||WMO Greenhouse Gas Initiative|Riishojgaard, Tarasova
-11:40||WIS 2.0 data and metadata exchange to support WIGOS| Fucile
+11:00||WMO Greenhouse Gas Initiative|Riishojgaard, Tarasova
+11:30||WIS 2.0 data and metadata exchange to support WIGOS| Fucile
 12:00||Urban workshop outcomes and interaction Urban & AC| Sokhi
 *12:30*||*Lunch break (90')*
 
@@ -43,6 +42,7 @@ Time|Item|Topic|Who|Document
 Time|Item|Topic|Who|Document
 ---|---|---|---|---
 16:15||GALION/MPLNET|Welton
+16:30||Earth System Modeling, digital twins|Peuch
 .||TCCON|Feist
 .||SHADOZ|Stauffer, Kollonige
 .||NDACC|De Mazière
