@@ -63,17 +63,13 @@ How a contributing network respond to that?
 Jörg showed the schematic of the metadata.
 what is observed?:
 - where is the sensor?
-- what are you measurering?
+- what are you measuring?
 - is that measurement representative of the reality?
 do the contributing networks need to provide all that information?
 not all the camps are mandatory and the WDC can complete the information.
 still lack of funding can be an issue.
 What would you do if you are using a different standard?
-Example CO2 in ocean/air:
-mode of describe the measurement of CO2.
-
-Example CO2 in ocean/air:
-mode of describe the measurement of CO2.
+Exercise to compare 2 different systems of metadata: WIGOS vs GEON.
 
  
 
