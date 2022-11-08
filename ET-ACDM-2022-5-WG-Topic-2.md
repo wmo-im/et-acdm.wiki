@@ -4,7 +4,7 @@
 - Fully engage in WIS for data exchange
 - Position GAW ACDM facilities in WIS and INFCOM/SERCOM
 
-# Notes
+# Team B Notes
 - Fully engage in evolving and promoting WIGOS metadata to enable adequate use of data
      * WOUDC uses for push/pull from OSCAR, pull used for assilimiation (planning for push, ops for pull)
      * GALION planning for push/pull from OSCAR, pull for search & discovery tool 
