@@ -58,6 +58,18 @@ mostly of national stations don't have the capability to upload data like WIS 2.
 The idea is 1 system built for all the WDC. WIS 2.0 could be very beneficial for GAW, for certain data for sure. What happens when the IT instruments fail? GAW needs to be alert about the use of raw (lower quality) data. 
 In ICOS you receive a notification when you have a persistent identifier, and the data is uploaded, that is not in WIS 2.0.
 GAW would need a guarantee that the information is received.
+To apply I-ADOPT to everything which attributes should be there?
+How a contributing network respond to that?
+Jörg showed the schematic of the metadata.
+what is observed?:
+- where is the sensor?
+- what are you measurering?
+- is that measurement representative of the reality?
+do the contributing networks need to provide all that information?
+not all the camps are mandatory and the WDC can complete the information.
+
+Example CO2 in ocean/air:
+mode of describe the measurement of CO2.
 
  
 
