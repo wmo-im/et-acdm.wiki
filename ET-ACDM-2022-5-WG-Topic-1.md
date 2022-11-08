@@ -6,11 +6,21 @@
 - Review input/requirements coming from next session of this meeting
 
 # Notes
-A-DM-1. Establish and implement a federated data management infrastructure including 
-GAW Data Centres, data centres of contributing networks, and GAWSIS that 
-enables interoperable data discovery and access mechanisms.
+A-DM-1. Establish and implement a federated data management infrastructure including GAW Data Centres, data centres of contributing networks, and GAWSIS that enables interoperable data discovery and access mechanisms.
+
 The concept was to have a federated infrastructure that hides complexity of providers.
-Problems on the providers with the PI. repository to redirect users to the data providers. OSCAR is the foundation on which we should built the metadata repository. We can suggest WIGOS metadata format. Another way is the provider to choose their format and then be translated to the wdc. WDC needs to provide the support to help the provider to accomplish. Metadata you need it for discovery. Improve the current support to the providers to take advantage of the metadata scheme. a possibility would be to test the metadata before, a dedicated pilot. Volunteers required to test. We do need a single schema for all the data. WDC should implement libraries. WIGOS metadata can't satisfy all the areas. There is extension. Target WDC to run a pilot to map the WIGOS metadata and the ET review it. It should not take to long at least to find out about deficiencies. Map the atributes from the WDC into the WIGOS.2-way action WIGOS-WDC. What is the purpose? Where is that metadata going? the records can be centrally collected in OSCAR f. ex. In ICOS data file is not simple, f.ex. ancillary data. You need a goal to make the changes, otherwise is only a concept. Documentation needs to be described in this model, the target is harmonisation. Use cases: 1 variable from an area and period or 1 geographical region and look for one specific species. CO2 is a complex example, however it would be great to have a data centre with other measurements that can support to understand the processes.
+
+Problems on the providers with the PI. repository to redirect users to the data providers. WIGOS MD is the foundation on which we should build the metadata mgt.  Another way is the provider to choose their format and then be translated to the wdc. WDC needs to provide the support to help the provider to accomplish. 
+
+Metadata you need it for discovery. Improve the current support to the providers to take advantage of the metadata scheme. a possibility would be to test the metadata before, a dedicated pilot. Volunteers required to test. We do need a single schema for all the data. 
+
+WDC should implement libraries. WIGOS metadata can't satisfy all the areas directly, but there are extension points to satisfy specific requirements. 
+
+Target WDC to run a pilot to map their metadata to WIGOS metadata and for the ET to review it. It should not take too long at least to find out about deficiencies. 
+
+Map the attributes from the WDC into the WMDR2.0 -way action WIGOS-WDC. Need to be clear about the purpose. Where is that metadata going? the records can be centrally collected in OSCAR, but not all complexity f. ex. In ICOS data file is not simple, f.ex. ancillary data. You need a goal to make the changes, otherwise is only a concept. Documentation needs to be described in this model, the target is harmonisation. 
+
+Use cases: 1 variable from an area and period; or 1 geographical region and look for all species. For example, to assess CO2, it would be great to have access to other measurments that can support to understand the processes in a seamless way.
 
 A-DM-2. Improve open access to data and comprehensive metadata including calibration 
 histories of ground-based, aircraft and satellite observations for the primary GAW 
