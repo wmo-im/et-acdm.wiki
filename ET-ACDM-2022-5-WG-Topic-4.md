@@ -45,14 +45,24 @@ WDCGG no QC/QA in NRT and no archived, just streamed to users.
 ICOS could do NRT on GHG but would be difficult to change the way of working.
 What would be added to the NRT data? version number?
 Starting with the existing facilities: NOAA, ICOS or WDCGG; engage with the local communities in regions where capacity building is needed.
-'cloud infrastructure' unavoidable, everything is moving into. Public recommended. Problems about security and data control. The architecture becomes more flexible, you can leave the services apart. Issues about reliability with non-commercial clouds, mechanisms of mitigation exist.
+'cloud infrastructure' unavoidable, everything is moving into. Public recommended. Security issues and data control need to be properly addressed. The architecture becomes more flexible, more modular, more easily transferable if a given center has to give up a service. Issues about reliability with non-commercial clouds, mechanisms of mitigation exist.
 Perhaps a WMO cloud would be an idea with WDC dealing with their portions. it can be outsourced.
 Recommendation to be cloud ready, docker. WDCGG don't use cloud, is planning to change or changed 2 years ago their system and it's not cloud.
 To be cloud ready needs to be discussed if there will have advantages for contributing networks, what is the gain for the contributing networks?
 Contributing networks should decide independently.
 JMA is developing a parallel computer to assimilate more satellite data in 2 years.
-Cloud readiness as a motivation, f.ex. contingency plan.
+Service continuity as motivation for efforts to become cloud ready, cloud readiness as part of a contingency plan.
 All WDC need to be open source recommended.
 NASA supports user registration.
 You should be able to look at data or metadata without need to log in. If no visibility, the potential users escape.
 
+
+Draft for IP:
+
+WDCs to document their service continuity contingency plans and carry out a peer review process by 2027. Recommendation for all WDCs to become at least cloud-ready, recommendation to DCs of contributing networks to evaluate the benefit of becoming cloud-ready to their operations.
+
+ET-ACDM to work with SC-IMT and RB SSC EPAC to establish requirements for including crowd-sourced and/or IoT-based atmospheric composition data in the portfolio of data management and archiving of WDCs.
+
+ET-ACDM to work with SC-IMT and RB SSC EPAC to establish cooperation with national centers of large WMO Members (specifically, China, India, Indonesia) and/or under-represented Regions (specifically, Africa) to improve access and exchange of atmospheric composition data.
+
+ET-ACDM to promote and advise on the use of WIS2.0 for rapid delivery of atmospheric composition data, in particular GHG, ozone and aerosol in support of service providers such as the WMO GHG Initiative, CAMS, GURME, etc.
