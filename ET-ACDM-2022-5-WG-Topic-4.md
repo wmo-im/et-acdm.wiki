@@ -26,10 +26,12 @@
            * SAG and GAW leadership should determine if such data sources are acceptable in GAW first
 
     - Model data
+           * responses non-operational models (e.g., custom WRF for field campaigns, etc)
+           * there is a need for capturing smaller atmos comp modeling efforts (archive, DOI, etc)
 
     - Big public (e.g. ECMWF, EEA, …) and private (e.g., IBM, Google) service providers?
            * CDS at public providers:  need for data licensing, data mirror issues? Is CDS storing data locally or pointing back to data center. Regardless, could be opaque to CDS users.
 
     - Possible role of large national infrastructures (China, India, US) in GAW ACDM
-
+           * SAG and GAW leadership issue?
 
