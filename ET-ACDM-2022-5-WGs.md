@@ -34,6 +34,10 @@
 | (Markus)                        | (VHP) |
 | (Enrico)                        | 
 
+# MS Teams Links
+Group A: https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODVlZTk5MGYtZGI5NS00NDc2LWFlYzYtOTkzY2IxMDZkZjUy%40thread.v2/0?context=%7b%22Tid%22%3a%22eaa6be54-4687-40c4-9827-c044bd8e8d3c%22%2c%22Oid%22%3a%22fe909e20-0383-4074-97b6-0b6b801d219b%22%7d
+
+
 # Assignment & schedule
 | - | A | B |
 | --- | --- | --- |
