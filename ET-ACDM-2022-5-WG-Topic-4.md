@@ -47,6 +47,11 @@ What would be added to the NRT data? version number?
 Starting with the existing facilities: NOAA, ICOS or WDCGG; engage with the local communities in regions where capacity building is needed.
 'cloud infrastructure' unavoidable, everything is moving into. Public recommended. Problems about security and data control. The architecture becomes more flexible, you can leave the services apart. Issues about reliability with non-commercial clouds, mechanisms of mitigation exist.
 Perhaps a WMO cloud would be an idea with WDC dealing with their portions. it can be outsourced.
-
+Recommendation to be cloud ready, docker. WDCGG don't use cloud, is planning to change or changed 2 years ago their system and it's not cloud.
+To be cloud ready needs to be discussed if there will have advantages for contributing networks, what is the gain for the contributing networks?
+Contributing networks should decide independently.
+JMA is developing a parallel computer to assimilate more satellite data in 2 years.
+Cloud readiness as a motivation, f.ex. contingency plan.
+All WDC need to be open source recommended.
  
 
