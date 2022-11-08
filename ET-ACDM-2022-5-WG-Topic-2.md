@@ -37,3 +37,27 @@
 - Position GAW ACDM facilities in WIS2 and INFCOM/SERCOM
   - we are supportive of this
   - promotion of WIS2 to end users is needed
+
+#Discussion Topic 2 Team 2 (Atsuya, Alex, Gao, Jörg, Jeanette, Sergi)
+
+For pulling data from OSCAR the WDC need to create an API. Challenges: managing ID for elements you want to upload. WDCGG is working for push mechanism. Ideally WDC push data to OSCAR. Gao changed an erroneous station name and notified to OSCAR about the error. Documentation about the process would be very useful. How to set up the API? who to contact about the errors? GAW suggests sending mails, however doesn't seems the best option. The correction is a problem of the metadata owner. You can create an API where you can modify your own data. 
+Some people confuse WIGOS metadata from OSCAR.
+
+who provides the wis 2.0 metadata? could be linked to OSCAR or WIGOS metadata.
+WIGOS and WIS metadata have different speciation, it can be built in WIGOS the missing points from the WIS MD though.
+you can attach JSON metadata and add it to WIS 2.0. How consistent WIS MD would be? as it's very simple and flexible, you provide a URL and it queues. To upload in WIS you pack your data and add a limited amount of metadata.
+are we going to ask the WDC to fully engage in WIS 2.0? likewise. How are you going to do it? that implies that all the data is going to be push to wis 2.0. It's not persistent, it's only a cache. There could be data gaps, there are not checking. Is WIS 2.0 able to support data uploading as now happens?
+There is not guarantee that the client is going to receive all the data depending on the speed of the cache.
+Global cache for data is important!
+Data could be lost. The data in the cache would be still in the WDC. It could be seen as a transport mechanism. Useful for NRT.
+O3 not submitted once a year but in NRT.
+The examples from WIS 2.0 were shown for NRT, but for longer latency it doesn't seem so useful. Calibrations could take time, some data could need time.
+We could submit 2 sets of data NRT and fully processed.
+Perhaps the mechanism doesn't have value in ICOS but maybe in other contributing networks.
+mostly of national stations don't have the capability to upload data like WIS 2.0. Still the WDC would need to do the calibration.
+The idea is 1 system built for all the WDC. WIS 2.0 could be very beneficial for GAW, for certain data for sure. What happens when the IT instruments fail? GAW needs to be alert about the use of raw (lower quality) data. 
+In ICOS you receive a notification when you have a persistent identifier, and the data is uploaded, that is not in WIS 2.0.
+GAW would need a guarantee that the information is received.
+
+ 
+
