@@ -33,9 +33,13 @@
 | Jörg               | Debra |
 | (Markus)                        | (VHP) |
 
-# Assignment
+# Assignment & schedule
 | - | A | B |
 | --- | --- | --- |
 | Session 1: 11:00-12:30 | T1 | T2 |
 | Session 2: 14:00-15:30 | T2 | T4 |
 | Session 3: 16:30-17:45 | T4 | T3 |
+
+# Wiki pages for work-groups
+A: 
+B: 
