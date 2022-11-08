@@ -43,5 +43,10 @@ NDACC NRT data was required by ESA. For GHG monitoring initiative NRT data would
 Would need meas. protocols or regional processing centres, ICOS can be an example. WDC have a different focus, no capacity for NRT.
 WDCGG no QC/QA in NRT and no archived, just streamed to users.
 ICOS could do NRT on GHG but would be difficult to change the way of working.
+What would be added to the NRT data? version number?
+Starting with the existing facilities: NOAA, ICOS or WDCGG; engage with the local communities in regions where capacity building is needed.
+'cloud infrastructure' unavoidable, everything is moving into. Public recommended. Problems about security and data control. The architecture becomes more flexible, you can leave the services apart. Issues about reliability with non-commercial clouds, mechanisms of mitigation exist.
+Perhaps a WMO cloud would be an idea with WDC dealing with their portions. it can be outsourced.
+
  
 
