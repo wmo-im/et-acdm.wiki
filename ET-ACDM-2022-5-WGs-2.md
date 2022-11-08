@@ -25,11 +25,13 @@
 # Groups
 | A                       | B | C |
 |-                        |-        |-|
-| Alex                    | Tom     | Gao       |
-| Sergi                   | Kjetil  | Judd      |
-| Atsuya + JMA colleagues | Kaisa   | Oleg      |
-| Markus                  | VHP     | Jeannette |
-|                         |         | Debra     |  
+| Alex                    | Tom     |        |
+| Sergi                   | Kjetil  |       |
+| Atsuya + JMA colleagues | Kaisa   |      |
+| Gao                     | Judd     | |
+| Jeannette                |  (VHP)       |      |  
+| (Markus)               | Oleg |
+
 
 # Assignment
 | - | A | B | C |
