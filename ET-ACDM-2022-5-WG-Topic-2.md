@@ -67,6 +67,10 @@ what is observed?:
 - is that measurement representative of the reality?
 do the contributing networks need to provide all that information?
 not all the camps are mandatory and the WDC can complete the information.
+still lack of funding can be an issue.
+What would you do if you are using a different standard?
+Example CO2 in ocean/air:
+mode of describe the measurement of CO2.
 
 Example CO2 in ocean/air:
 mode of describe the measurement of CO2.
