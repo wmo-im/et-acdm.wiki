@@ -53,5 +53,6 @@ Contributing networks should decide independently.
 JMA is developing a parallel computer to assimilate more satellite data in 2 years.
 Cloud readiness as a motivation, f.ex. contingency plan.
 All WDC need to be open source recommended.
- 
+NASA supports user registration.
+You should be able to look at data or metadata without need to log in. If no visibility, the potential users escape.
 
