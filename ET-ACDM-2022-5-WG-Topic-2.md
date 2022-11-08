@@ -6,7 +6,7 @@
 
 # Team B Notes (Judd, Oleg, Tom, Kjetil, Kaisa)
 - Fully engage in evolving and promoting WIGOS metadata to enable adequate use of data
-  - WOUDC uses for push/pull from OSCAR, pull used for assilimiation (planning for push, ops for pull)
+  - WOUDC uses for push/pull from OSCAR, pull used for assimilation (planning for push, ops for pull)
   - GALION planning for push/pull from OSCAR, pull for search & discovery tool 
   - WDC-RSAT planning for push to OSCAR
   - EBAS planning for push to OSCAR
