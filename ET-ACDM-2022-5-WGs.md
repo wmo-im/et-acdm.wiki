@@ -32,6 +32,7 @@
 | Jeannette                |  Oleg   |
 | Jörg               | Debra |
 | (Markus)                        | (VHP) |
+| (Enrico)                        | 
 
 # Assignment & schedule
 | - | A | B |
