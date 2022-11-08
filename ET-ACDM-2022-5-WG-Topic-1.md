@@ -6,7 +6,7 @@
 - Review input/requirements coming from next session of this meeting
 
 # Notes
-A-DM-1. Establish and implement a federated data management infrastructure including GAW Data Centres, data centres of contributing networks, and GAWSIS that enables interoperable data discovery and access mechanisms.
+*A-DM-1. Establish and implement a federated data management infrastructure including GAW Data Centres, data centres of contributing networks, and GAWSIS that enables interoperable data discovery and access mechanisms.*
 
 The concept was to have a federated infrastructure that hides complexity of providers.
 
@@ -22,23 +22,24 @@ Map the attributes from the WDC into the WMDR2.0 -way action WIGOS-WDC. Need to 
 
 Use cases: 1 variable from an area and period; or 1 geographical region and look for all species. For example, to assess CO2, it would be great to have access to other measurments that can support to understand the processes in a seamless way.
 
-A-DM-2. Improve open access to data and comprehensive metadata including calibration 
+*A-DM-2. Improve open access to data and comprehensive metadata including calibration 
 histories of ground-based, aircraft and satellite observations for the primary GAW 
-variables.
-A-DM-3. Harmonize GAW data management activities with the WIGOS framework, in 
-particular with regards to metadata documentation.
+variables.*
 
-A-DM-4. Develop and promote support of data archiving and analysis centres that address 
-the needs of applications and service delivery.
+*A-DM-3. Harmonize GAW data management activities with the WIGOS framework, in 
+particular with regards to metadata documentation.*
 
-A-DM-5. Ensure that data collected and archived by WMO/GAW WDCs and archives of 
+*A-DM-4. Develop and promote support of data archiving and analysis centres that address 
+the needs of applications and service delivery.*
+
+*A-DM-5. Ensure that data collected and archived by WMO/GAW WDCs and archives of 
 contributing networks are of known quality, adequate for their intended use and 
-documented comprehensively.
+documented comprehensively.*
 
-A-DM-6. Promote delivery of those variables pertinent to air quality and forecasting in NRT, 
+*A-DM-6. Promote delivery of those variables pertinent to air quality and forecasting in NRT, 
 using WMO GTS/WIS as it evolves into an open, decentralized and node-oriented 
 structure. Continue to seize opportunities to expand the NRT delivery services for 
-GAW variables.
+GAW variables.*
 
 A-DM-7. Develop data submission and data use procedures with the inclusion of 
 uncertainties with the GAW data products, making it possible to select and use data
