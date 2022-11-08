@@ -41,12 +41,12 @@ using WMO GTS/WIS as it evolves into an open, decentralized and node-oriented
 structure. Continue to seize opportunities to expand the NRT delivery services for 
 GAW variables.*
 
-A-DM-7. Develop data submission and data use procedures with the inclusion of 
+*A-DM-7. Develop data submission and data use procedures with the inclusion of 
 uncertainties with the GAW data products, making it possible to select and use data
-in accordance to the criteria set out by the RRR process.
+in accordance to the criteria set out by the RRR process.*
 
-A-DM-8. Continue to make best efforts towards programme-wide adoption of digital object 
+*A-DM-8. Continue to make best efforts towards programme-wide adoption of digital object 
 identifiers (DOIs) for GAW datasets to facilitate proper recognition of the data 
 contributors in scientific analyses and reports and it will also allow for better 
-monitoring of the actual data use.
+monitoring of the actual data use.*
 
