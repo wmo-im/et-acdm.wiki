@@ -35,3 +35,13 @@
     - Possible role of large national infrastructures (China, India, US) in GAW ACDM
            * SAG and GAW leadership issue?
 
+Team A discussion about Topic 4
+
+In NDACC they have a metadata rapid delivery but they don't want the data to be copied. From NDACC data would be pushed to wis 2.0, then the data users will have a single point for pulling data.
+Which metrics, metadata attributes the wis 2.0 must have? wis 2.0 it needs to develop the metrics yet. 
+NDACC NRT data was required by ESA. For GHG monitoring initiative NRT data would be important.
+Would need meas. protocols or regional processing centres, ICOS can be an example. WDC have a different focus, no capacity for NRT.
+WDCGG no QC/QA in NRT and no archived, just streamed to users.
+ICOS could do NRT on GHG but would be difficult to change the way of working.
+ 
+
