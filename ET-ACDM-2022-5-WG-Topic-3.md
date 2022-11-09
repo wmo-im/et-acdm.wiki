@@ -15,6 +15,7 @@ Use WIGOS variable metadata standards to unambiguously identify measurements wit
 
 
 Review objectives of WIGOS 2040, identify challenges and opportunities for GAW ACDM
+
 **Remote sensing upper-air observations**
 * The evolution and trends section is not capturing increasing use of HSRL systems for accurate profiling of aerosol properties. These will likely outpace use of Raman into the future, and are also being combined together with micro pulse DIAL systems for combined capability.
 
