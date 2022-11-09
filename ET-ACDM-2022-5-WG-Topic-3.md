@@ -26,7 +26,6 @@ Review objectives of WIGOS 2040, identify challenges and opportunities for GAW A
 
 
 **Atmospheric Composition upper-air observations**
-	Replace current lidar bullet with following:
-	As lidar networks continue to expand, more lidar sites will be able to retrieve profiles of aerosol properties.
+* Replace current lidar bullet with following: As lidar networks continue to expand, more lidar sites will be able to retrieve profiles of aerosol properties.
 
 
