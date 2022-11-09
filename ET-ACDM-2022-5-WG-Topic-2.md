@@ -106,14 +106,15 @@ Exercise to compare 2 different systems of metadata: WIGOS vs GEOM.
 ## Fully engage in WIS2 for data exchange
 - need access metrics from WIS2 global services for WDCs
 - need topic hierarchy development for atmospheric composition
-- need guidance for WDCs to integrate with WIS2
+- need guidance for WDCs to integrate and engage with WIS2
   - guidance on MQTT, software options
   - guidance on discovery metadata curation
     - need dataset identification, granularity exercises
   - WIS2 guide will be able to help, need add-on for ACDM
 
-
-## Position GAW ACDM facilities in WIS and INFCOM/SERCOM
+## Position GAW ACDM facilities in WIS2 and INFCOM/SERCOM
+- supportive
+- need to be involved in WIS2, promote/participate
 
  
 
