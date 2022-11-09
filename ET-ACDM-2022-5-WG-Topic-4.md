@@ -65,4 +65,4 @@ ET-ACDM to work with SC-IMT and RB SSC EPAC to establish requirements for includ
 
 ET-ACDM to work with SC-IMT and RB SSC EPAC to establish cooperation with national centers of large WMO Members (specifically, China, India, Indonesia) and/or under-represented Regions (specifically, Africa) to improve access and exchange of atmospheric composition data.
 
-ET-ACDM to promote and advise on the use of WIS2.0 for rapid delivery of atmospheric composition data, in particular GHG, ozone and aerosol in support of service providers such as the WMO GHG Initiative, CAMS, GURME, etc.
+ET-ACDM to promote and advise on the use of WIS2.0 for rapid delivery of atmospheric composition data, in particular GHG, ozone and aerosol in support of service providers such as the WMO GHG Initiative, CAMS, GURME, NCEP re-analysis, JMA, GMAO, etc.
