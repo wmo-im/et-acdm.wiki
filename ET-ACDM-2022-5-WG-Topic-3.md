@@ -13,6 +13,7 @@ Enable machine-to-machine accessibility with predictable process
 * R:  license should not be too restrictive, harmonization between WIS2 and WIGOS metadata
 Use WIGOS variable metadata standards to unambiguously identify measurements with proper description of measurand and measurement, including sampling, sample treatment, detection, and reporting
 
+------------------------------------------------------------------------------------
 
 Review objectives of WIGOS 2040, identify challenges and opportunities for GAW ACDM
 
