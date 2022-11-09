@@ -3,7 +3,8 @@
 - Review objectives of WIGOS 2040, identify challenges and opportunities for GAW ACDM
 
 # Team B Notes
-- Define tangible objectives to improve data F.A.I.R.ness
+
+Define tangible objectives to improve data F.A.I.R.ness
 * F:  Develop WIGOS and WIS2 variable metadata standards with persistent and controlled vocabulary with adequate measurement coverage and consistent with I-ADOPT guidelines and literature terminology. OSCAR surface requires improvements with user interface and the upload API to populate the database and provide accurate, up-to-date query results. 
 
 * A:  data should be open, no credentials/access control. Some data may require licensing in this case.
@@ -12,7 +13,8 @@ Enable machine-to-machine accessibility with predictable process
 * R:  license should not be too restrictive, harmonization between WIS2 and WIGOS metadata
 Use WIGOS variable metadata standards to unambiguously identify measurements with proper description of measurand and measurement, including sampling, sample treatment, detection, and reporting
 
-- Review objectives of WIGOS 2040, identify challenges and opportunities for GAW ACDM
+
+Review objectives of WIGOS 2040, identify challenges and opportunities for GAW ACDM
 **Remote sensing upper-air observations**
 	The evolution and trends section is not capturing increasing use of HSRL systems for accurate profiling of aerosol properties. These will likely outpace use of Raman into the future, and are also being combined together with micro pulse DIAL systems for combined capability.
 
