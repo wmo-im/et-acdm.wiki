@@ -88,5 +88,23 @@ What would you do if you are using a different standard?
 
 Exercise to compare 2 different systems of metadata: WIGOS vs GEOM.
 
+# Summary
+
+## Fully engage in evolving and promoting WIGOS metadata to enable adequate use of data
+- near term
+  - need OSCAR feedback, guidance and focused examples for the WDCs
+  - need testing and experimentation
+- medium term
+  - reduce complexity of OSCAR metadata API workflow for publishing to OSCAR
+
+## Review WMDR2.0 UML model draft
+- need clear examples
+  - e.g. cookbooks for stations, satellites
+- simplify workflow
+- existing standard with additional representations may help (GeoJSON?)
+
+## Fully engage in WIS for data exchange
+## Position GAW ACDM facilities in WIS and INFCOM/SERCOM
+
  
 
