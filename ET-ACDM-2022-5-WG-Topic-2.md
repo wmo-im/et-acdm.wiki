@@ -117,8 +117,8 @@ Exercise to compare 2 different systems of metadata: WIGOS vs GEOM.
 - need to be involved in WIS2, promote/participate
 
 # Action items (commitment for the next IP)
-- work with SC-IMT develop topic hierarchy
-- develop implementation plan for WIS2
-- work with TT-WIGOSMD to develop evolution of WMDR (representation)
-- work with TT-WIGOSTools to ensure easier metadata management workflow (API)
+- ET-ACDM to work with SC-IMT develop topic hierarchy
+- ET-ACDM to develop implementation plan for WIS2
+- ET-ACDM to work with TT-WIGOSMD to develop evolution of WMDR (representation)
+- ET-ACDM to work with TT-WIGOSTools to ensure easier metadata management workflow (API)
 
