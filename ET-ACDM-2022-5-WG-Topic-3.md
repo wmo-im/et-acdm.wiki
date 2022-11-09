@@ -13,4 +13,17 @@ Enable machine-to-machine accessibility with predictable process
 Use WIGOS variable metadata standards to unambiguously identify measurements with proper description of measurand and measurement, including sampling, sample treatment, detection, and reporting
 
 - Review objectives of WIGOS 2040, identify challenges and opportunities for GAW ACDM
+**Remote sensing upper-air observations**
+	The evolution and trends section is not capturing increasing use of HSRL systems for accurate profiling of aerosol properties. These will likely outpace use of Raman into the future, and are also being combined together with micro pulse DIAL systems for combined capability.
+
+	Remove the ceilometer statement, and replace with following new bullets:
+	Commercially available backscatter lidar systems have been providing information on cloud and aerosol profiles and properties, and evolution of mixed layer height for a long time and will continue into the future as lower cost options for more dense surface-based profiling.
+	Ceilometers have provided information on low cloud base height and mixed layer height for a long time, and more advanced ceilometers will increasingly be used to provide information on cloud and aerosol profiles.
+	Newer low cost DIAL systems may be able to provide information on cloud and aerosol profiles in the lower atmosphere.
+
+
+**Atmospheric Composition upper-air observations**
+	Replace current lidar bullet with following:
+	As lidar networks continue to expand, more lidar sites will be able to retrieve profiles of aerosol properties.
+
 
