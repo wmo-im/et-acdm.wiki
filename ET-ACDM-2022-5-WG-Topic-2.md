@@ -92,7 +92,7 @@ Exercise to compare 2 different systems of metadata: WIGOS vs GEOM.
 
 ## Fully engage in evolving and promoting WIGOS metadata to enable adequate use of data
 - near term
-  - need OSCAR feedback, guidance and focused examples for the WDCs
+  - need OSCAR feedback, guidance and focused examples for the data centres
   - need testing and experimentation
 - medium term
   - reduce complexity of OSCAR metadata API workflow for publishing to OSCAR
@@ -104,9 +104,9 @@ Exercise to compare 2 different systems of metadata: WIGOS vs GEOM.
 - existing standard with additional representations may help (GeoJSON?)
 
 ## Fully engage in WIS2 for data exchange
-- need access metrics from WIS2 global services for WDCs
+- need access metrics from WIS2 global services for data centres
 - need topic hierarchy development for atmospheric composition
-- need guidance for WDCs to integrate and engage with WIS2
+- need guidance for data centres to integrate and engage with WIS2
   - guidance on MQTT, software options
   - guidance on discovery metadata curation
     - need dataset identification, granularity exercises
