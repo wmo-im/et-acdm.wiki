@@ -23,7 +23,7 @@ Review objectives of WIGOS 2040, identify challenges and opportunities for GAW A
 * Remove the ceilometer statement, and replace with following new bullets:
 * Commercially available backscatter lidar systems have been providing information on cloud and aerosol profiles and properties, and evolution of mixed layer height for a long time and will continue into the future as lower cost options for more dense surface-based profiling.
 * Ceilometers have provided information on low cloud base height and mixed layer height for a long time, and more advanced ceilometers will increasingly be used to provide information on cloud and aerosol profiles.
-	Newer low cost DIAL systems may be able to provide information on cloud and aerosol profiles in the lower atmosphere.
+* Newer low cost DIAL systems may be able to provide information on cloud and aerosol profiles in the lower atmosphere.
 
 
 **Atmospheric Composition upper-air observations**
