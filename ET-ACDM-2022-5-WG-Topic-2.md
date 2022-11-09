@@ -1,7 +1,7 @@
 # Topic 2
 - Fully engage in evolving and promoting WIGOS metadata to enable adequate use of data
 - Review WMDR2.0 UML model draft
-- Fully engage in WIS for data exchange
+- Fully engage in WIS2 for data exchange
 - Position GAW ACDM facilities in WIS and INFCOM/SERCOM
 
 # Team B Notes (Judd, Oleg, Tom, Kjetil, Kaisa)
@@ -19,7 +19,7 @@
     - must be clearly presented and documented to users, with clear examples 
     - OSCAR can address issues by minimizing API upload requirements, doesn't affect WMDR2 model
 
-- Fully engage in WIS for data exchange
+- Fully engage in WIS2 for data exchange
   - comments for WIS2 (NRT data)
   - data centers require brokers (MQTT server). When publish new data, send to broker (link to data). Global WIS2 services subscribe to broker. 
     - action item: how-to guide for dummies
@@ -45,7 +45,7 @@ Some people confuse WIGOS metadata from OSCAR.
 
 
 who provides the wis 2.0 metadata? could be linked to OSCAR or WIGOS metadata.
-WIGOS and WIS metadata have different speciation, it can be built in WIGOS the missing points from the WIS MD though.
+WIGOS and WIS2 metadata have different speciation, it can be built in WIGOS the missing points from the WIS MD though.
 you can attach JSON metadata and add it to WIS 2.0. How consistent WIS MD would be? as it's very simple and flexible, you provide a URL and it queues. To upload in WIS you pack your data and add a limited amount of metadata.
 
 are we going to ask the WDC to fully engage in WIS 2.0? likewise. How are you going to do it? that implies that all the data is going to be push to wis 2.0. It's not persistent, it's only a cache. There could be data gaps, there are not checking. Is WIS 2.0 able to support data uploading as now happens?
@@ -103,7 +103,16 @@ Exercise to compare 2 different systems of metadata: WIGOS vs GEOM.
 - simplify workflow
 - existing standard with additional representations may help (GeoJSON?)
 
-## Fully engage in WIS for data exchange
+## Fully engage in WIS2 for data exchange
+- need access metrics from WIS2 global services for WDCs
+- need topic hierarchy development for atmospheric composition
+- need guidance for WDCs to integrate with WIS2
+  - guidance on MQTT, software options
+  - guidance on discovery metadata curation
+    - need dataset identification, granularity exercises
+  - WIS2 guide will be able to help, need add-on for ACDM
+
+
 ## Position GAW ACDM facilities in WIS and INFCOM/SERCOM
 
  
