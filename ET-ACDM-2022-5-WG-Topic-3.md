@@ -17,6 +17,19 @@ Use WIGOS variable metadata standards to unambiguously identify measurements wit
 
 Review objectives of WIGOS 2040, identify challenges and opportunities for GAW ACDM
 
+WIGOS vision 2040 is too large, dedicated meeting would be an option. No special items for LIDAR area, just more data is expected.
+Action:
+ET will develop and maintain mappings for relevant standards.
+Provide use cases for vocabulary.
+Discover other existing ontologies.
+FAIR principles discussion should be fitted to our domain.
+Should be compliant with Unified Data Policy, underpinned with licenses.
+ET will pay particular attention on how UDP would be underpinned by licenses.
+Data providers are responsible for the licensing.
+Proposal: Metadata should be licensed CC0 for open use, otherwise problems could rise.
+Clarifying the requirements for licensing metadata. (for example adding an statement)
+
+
 **Remote sensing upper-air observations**
 * The evolution and trends section is not capturing increasing use of HSRL systems for accurate profiling of aerosol properties. These will likely outpace use of Raman into the future, and are also being combined together with micro pulse DIAL systems for combined capability.
 
