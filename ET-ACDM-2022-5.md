@@ -242,10 +242,10 @@ Judd:
 •	Partner portal in MPLNET:
 o	Logging system
 o	New data ordering tool
-o	NRT data not available to download only for partners
+o	NRT data not available to download, only for partners
 •	GALION has established standards for calibration and processing methods.
 •	GALION data center in preparation, problems to report data in oscar: name of lidars, missing variables and aerosol variables.
-•	Galion is trying to be the centre to upload data to oscar instead of every user doing it.
+•	GALION is trying to be the centre to upload data to oscar instead of every user doing it.
 •	NASA Amazon web Services contract.
 
 Kaisa:
