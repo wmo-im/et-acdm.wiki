@@ -19,6 +19,7 @@ WDC should implement libraries. WIGOS metadata can't satisfy all the areas direc
 Target WDC to run a pilot to map their metadata to WIGOS metadata and for the ET to review it. It should not take too long at least to find out about deficiencies. 
 
 Map the attributes from the WDC into the WMDR2.0 -way action WIGOS-WDC. Need to be clear about the purpose. Where is that metadata going? What is the metadata for? The records can be centrally collected in OSCAR, but not all complexity f. ex. In ICOS data file is not simple, f.ex. ancillary data. You need a goal to make the changes, otherwise is only a concept. Documentation needs to be described in this model, the target is harmonisation. 
+Large amounts of data, current mgt system is not fit for purpose, however no clear ambition from the Data Centres to manage that data. For the current data mgt, easier the access, data format should not be an issue. Large users have less problem than small ones with harmonisation.
 
 Use cases: 1 variable from an area and period; or 1 geographical region and look for all species. For example, to assess CO2, it would be great to have access to other measurments that can support to understand the processes in a seamless way.
 
