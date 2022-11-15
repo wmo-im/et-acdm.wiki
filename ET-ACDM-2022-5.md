@@ -115,6 +115,9 @@ Take note of following doc (and others from INFCOM-2):
 
 **SUMMARY OF THE MEETING**
 
+**Presentations:** https://wmoomm-my.sharepoint.com/:f:/g/personal/smoreno_wmo_int/Eowq5m8099RKne9N_q56QDAB2GwifglHLZ_jkZmxuj8Wgg?e=TiWfqe
+
+
 Alex Vermeulen welcomed the participants and introduced Lund University, a reputed education institution in Sweden, he also commented about the currently building ESS infrastructure.
 
 Jörg presentation:
