@@ -116,11 +116,13 @@ Take note of following doc (and others from INFCOM-2):
 **SUMMARY OF THE MEETING**
 
 Alex Vermeulen welcomed the participants and introduced Lund University, a reputed education institution in Sweden, he also commented about the currently building ESS infrastructure.
+
 Jörg presentation:
 -	Changes in the membership to be confirmed (Schultz, Peuch, Goday...) and new members to be appointed with priority for Asian/African women. Sergi to contact Oylstein Goday about his commitment with ET-ACDM.
 -	Concerns about the level of interaction with WRDC, WDCPC and WDC-RSAT. Discussions about the Global Energy Balance Archive in Switzerland, status of WRDC unclear at the moment. Action: Sergi to clarify the involvement of WDC-RSAT in GAW.
 -	WMO web site is quite messy and the ET are not reflected, urgent action required.
 -	The idea of a federated data management has not been achieved, open for discussion/alternatives.
+
 Sergi’s presentation:
 -	Changes in the Secretariat: Oksana moved to Infrastructure Department to work in the GHG Monitoring Infrastructure, Jürg Luterbacher interim Head of GAW.
 -	Unified Data Policy approved.
@@ -132,6 +134,7 @@ Tiered networks concept note:
 Harmonization of uncertainty:
 [INFCOM-2-d07-4(2)-UNCERTAINTY-ASSESSMENTS-AND-HARMONIZATION-TERMINOLOGY-approved_en.docx (wmo.int)](https://meetings.wmo.int/INFCOM-2/_layouts/15/WopiFrame.aspx?sourcedoc=/INFCOM-2/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/INFCOM-2-d07-4(2)-UNCERTAINTY-ASSESSMENTS-AND-HARMONIZATION-TERMINOLOGY-approved_en.docx&action=default)
 Current draft of the GAW IP (new version to be released soon): [0.1_Draft_GAW_IP.docx (sharepoint.com)](https://wmoomm.sharepoint.com/:w:/s/wmocpdb/EfZWAWsNgfhGjGnbxaPTvNEBHH4Z1aaOKKVyPdB7JPZTFg?CID=D96CE985-24F0-48B6-813F-145AD90AD581&wdLOR=c68C5958F-7956-4E44-9661-9853B00E3845)
+
 Oksana’s presentation: 
 GHG Monitoring Infrastructure: https://meetings.wmo.int/INFCOM-2/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/INFCOM-2-d04-2-GHG-MONITORING-INFRASTRUCTURE-approved_en.docx?Web=1
 -	WDCGG in JMA supports the calculation of global GG global averages from a climatological perspective.
@@ -146,6 +149,7 @@ Comments:
 -	Satellite and in-situ data would be included, there is a priority list.
 -	Groups from WMO like ET-Data, ET-Metadata, ET-ACDM would be included as far as the initiative advances. Sawa-san is included in the initiative.
 -	Consultations in the IG3IS group with the private sector, they will make sure about the data sharing providing.
+
 Ranjeet presentation: 
 -	GURME projects include not traditional sources of data, for example crowd-sourced data.
 -	Impact of climate more important for cities. Also, different episodes like sandstorm, wildfires, etc... create different problems.
@@ -155,6 +159,7 @@ Ranjeet presentation:
 -	There is a need for complex requirements for AC in urban areas.
 -	It is possible to have some sets of data, but QA/QC could be an issue.
 Discussion about including more local stations within GAW, can Ranjeet contact them and ask them to be included, could it be discussed with UNEP?
+
 Enrico’s presentation: 
 Wis 2: [WIS 2.0 Demo - YouTube](https://www.youtube.com/watch?v=r6fmKC508BA&t=1s)
 -	Data providers send data to a global cache and global broker via a WIS2 node (WIS2 BOX), users receive notifications of new data uploaded.
@@ -171,6 +176,7 @@ The wide use of the data can be a good mechanism for getting more funding.
 Requirements to have metrics for the cached downloads would help to identify the providers and they can get more funding.
 WIS topic hierarchy: [wmo-im/wis2-topic-hierarchy (github.com)](https://github.com/wmo-im/wis2-topic-hierarchy)
 [wis2-topic-hierarchy/earth-system-discipline.csv at main · wmo-im/wis2-topic-hierarchy (github.com)](https://github.com/wmo-im/wis2-topic-hierarchy/blob/main/topic-hierarchy/earth-system-discipline.csv)
+
 Kjetil:
 •	EBAS database moved to Postgres platform, upgraded EBAS home.
 •	ACTRIS European Research Infrastructure for aerosols, clouds and trace gases; costs: 100 M x all national facilities, 15M for the central facilities. 
@@ -180,6 +186,7 @@ Kjetil:
 •	ACTRIS also promotes data history: Provenance.
 •	Data never delete it; any version of the data set from any time can be reproduced.
 •	It is important to have a hierarchy for vocabulary: I-adopt as an example, WIS 2.0 will have also a vocabulary hierarchy, needs to be defined.
+
 Atsuya:
 •	WDCGG progressed assigning DOIs and adding OCO-2 data, still needs to integrate metadata in GAWSIS and uncertainty.
 •	They do averages of data and monthly mean, published in the GHG bulletin.
@@ -187,6 +194,7 @@ Atsuya:
 •	Visualization with concentration colour.
 •	Discussion about sending an observation in order to register a station in OSCAR.
 •	Concerns about having to ask the national representative to be able to become a member of GAWSIS.
+
 Tom: 
 •	WOUDC corrects the metadata for QA/QC because providers sent wrong metadata on several occasions. Sometimes errors can’t be easily fixed and providers received an error report, however the errors are not fixed.
 •	Difficulties moving to OGC, users reluctant to changes.
@@ -194,6 +202,7 @@ Tom:
 •	Recommended a single source, one only representation of the same set of data.
 •	Question about uploading pieces into OSCAR.
 •	Analysis ready data, it needs to be self documented. 
+
 Oleg:
 •	Services for Science approach: 
 o	Data on demand
@@ -204,6 +213,7 @@ o	Operating on demand
 •	WDC-RSAT also works with infrared images.
 •	Not possible to track users due to the European law of data protection.
 •	Discussion on WDC-RSAT been a real WDC.
+
 Vincent-Henri:
 •	Digital twins help to:
 o	 have better simulations, 
@@ -215,12 +225,14 @@ o	and be more interactive than NWP
 •	Analysis ready data should be self documented (metadata).
 •	Unknown data can be assessed considering time series or location for example.
 •	In DT machine learning is needed in some parts both for modeling and for data assimilation.
+
 Debra:
 •	Shadoz is a gold standard for ozone measurements in tropics and southern hemisphere.
 •	NRT data not practical, usually data delivered from weekly to quarterly year.
 •	Around 400 ozone profiles each year.
 •	New DOI for ozonesonde and uncertainty recently created. Next steps: DOI for each station, data delivery to WOUDC and core metadata updated.
 •	Thanks to the Measurement Guidance ASOPOS 2.0 data is traceable to a single reference standard.
+
 Judd: 
 •	Lidar network is very expensive, so it needs to be shared by different networks: GALION.
 •	Different data products.
@@ -232,6 +244,7 @@ o	NRT data not available to download only for partners
 •	GALION data center in preparation, problems to report data in oscar: name of lidars, missing variables and aerosol variables.
 •	Galion is trying to be the centre to upload data to oscar instead of every user doing it.
 •	NASA Amazon web Services contract.
+
 Kaisa:
 •	Different products produced by EUBREWNET that can be downloaded in CSV
 •	EUBREWNET is not officially linked to WMO? Perhaps SSC EPAC should decide.
@@ -240,6 +253,7 @@ Kaisa:
 •	Discussions happened about what and where the people submit data
 •	Action for the next IP. Architect the data from EUBREWNET needs to be codesign, we can’t impose it. (similar issues with NDACC).
 •	Similar status with UV radiation. European UV initiative led by Austria, it would be interesting to contact them.
+
 Alex: 
 •	ICOS follows GAW calibration scale. Calibration labs used for atm & ocean data. In the repository and in the carbon portal you can find raw data, curated and calibrated data.
 •	Machine to machine automated, open-source software. Highly FAIR data. Attribution of data providers, sponsor/funding.
