@@ -14,7 +14,7 @@ Problems on the providers with the PI. repository to redirect users to the data 
 
 Metadata you need it for discovery. Improve the current support to the providers to take advantage of the metadata scheme. a possibility would be to test the metadata before, a dedicated pilot. Volunteers required to test. We do need a single schema for all the data. 
 
-WDC should implement libraries. WIGOS metadata can't satisfy all the areas directly, but there are extension points to satisfy specific requirements. 
+WDC should implement libraries. WIGOS metadata may not satisfy all the specialized areas directly, but there are extension points to satisfy specific requirements. 
 
 Target WDC to run a pilot to map their metadata to WIGOS metadata and for the ET to review it. It should not take too long at least to find out about deficiencies. 
 
