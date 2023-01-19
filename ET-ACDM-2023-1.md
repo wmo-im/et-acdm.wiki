@@ -1,11 +1,14 @@
 # Date and Time
 
-***
-
 14 February 2023 13:00-15:00 UTC (14:00-16:00 Geneva time)
+
+***
 
 Venue
 Telecon
+
+***
+
 
 1. feedback to current draft (version 16 Jan 2023) of GAW IP 2024-2026 (20')
 2. assessment of progress made on action items from [current GAW IP]() (20')
