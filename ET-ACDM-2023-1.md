@@ -21,3 +21,4 @@ Bio-break (10')
 
 4. ideas for action items for next GAW IP 2024-2026 (20')
 5. discussion and possible adoption of https://copdess.org/enabling-fair-data-project/ ?! If there is support, we would write a short position paper with an explicit commitment of the WDCs and other DCs. (20')
+6. implementation of topic hierarchy for WIS2 (https://github.com/wmo-im/wis2-topic-hierarchy) (10')
