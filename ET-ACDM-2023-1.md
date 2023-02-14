@@ -25,11 +25,12 @@ Bio-break (10')
 
 ## Notes
 ...
+
 3. work plan 2023: 
     - [Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023)
-    - [Topics/actions that team would like to address/discuss]()
+    - [Topics/actions that team would like to address/discuss](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-requirements-on-GAWSIS-in-the-context-of-OSCAR-nextGen)
 
-3b.
+...
 
 6. implementation of topic hierarchy for WIS2
     - https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy
