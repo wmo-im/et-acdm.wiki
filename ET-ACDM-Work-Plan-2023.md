@@ -1,0 +1,43 @@
+Please list specific actions/tasks that your DC is working on this year in support of the current GAW IP 2016-2023.
+
+**A-DM-1.** Establish and implement a federated data management infrastructure including GAW Data Centres, data centres of contributing networks, and GAWSIS that enables interoperable data discovery and access mechanisms.
+Data center|Action/task #|Description
+--|--|--
+blah|blah|blah
+
+**A-DM-2.** Improve open access to data and comprehensive metadata including calibration histories of ground-based, aircraft and satellite
+observations for the primary GAW variables.
+Data center|Action/task #|Description
+--|--|--
+blah|blah|blah
+
+**A-DM-3.** Harmonize GAW data management activities with the WIGOS framework, in particular with regards to metadata documentation.
+Data center|Action/task #|Description
+--|--|--
+blah|blah|blah
+
+**A-DM-4.** Develop and promote support of data archiving and analysis centres that address the needs of applications and service delivery.
+Data center|Action/task #|Description
+--|--|--
+blah|blah|blah
+
+**A-DM-5.** Ensure that data collected and archived by WMO/GAW WDCs and archives of contributing networks are of known quality, adequate for their  intended use and documented comprehensively.
+Data center|Action/task #|Description
+--|--|--
+blah|blah|blah
+
+**A-DM-6.**Promote delivery of those variables pertinent to air quality and forecasting in NRT, using WMO GTS/WIS as it evolves into an open, decentralized and nodeoriented structure. Continue to seize opportunities to expand the NRT delivery services for GAW variables.
+Data center|Action/task #|Description
+--|--|--
+blah|blah|blah
+
+**A-DM-7.** Develop data submission and data use procedures with the inclusion of uncertainties with the GAW data products, making it possible to select and use data in accordance to the criteria set out by the RRR process.
+Data center|Action/task #|Description
+--|--|--
+blah|blah|blah
+
+**A-DM-8.** Continue to make best efforts towards programwide adoption of digital object identifiers (doi) for GAW datasets to facilitate proper
+recognition of the data contributors in scientific analyses and reports and it will also allow for better monitoring of the actual data use.
+Data center|Action/task #|Description
+--|--|--
+blah|blah|blah
