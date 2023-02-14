@@ -1,0 +1,3 @@
+...
+
+- Support registration of new stations (issue of WIGOS IDs) of GAW Contributing and other networks of trans-boundary extent.
