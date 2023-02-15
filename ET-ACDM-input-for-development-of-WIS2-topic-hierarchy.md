@@ -15,3 +15,5 @@ level 9:observations should have children (level 10)
    - reactive gases
    - total atmospheric deposition
    - ozone & UV radiation
+
+Tom K Note: we should update AC [level 9](https://github.com/wmo-im/wis2-topic-hierarchy/blob/main/topic-hierarchy/atmospheric-composition.csv) and below as we wish.
