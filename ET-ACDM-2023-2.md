@@ -27,7 +27,7 @@ Telecon
     - 25 May 12-15:30 UTC
 
 ## Notes
-1. Approval of agenda and minutes of previous meeting
+ Approval of agenda and minutes of previous meeting
     - Minutes of 2023-1 meeting were made available only shortly before the meeting. Approval postponed.
     - Agenda approved.
 1. GAW IP and EC outcome
