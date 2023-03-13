@@ -107,14 +107,14 @@ TK:
 * TK: other domains are working at the same time with different levels? he suggested to focus in level 9 & 10.
 * JK: I-adopt as an example?
 
-7. discussion and possible adoption of https://copdess.org/enabling-fair-data-project/
+**7. discussion and possible adoption of https://copdess.org/enabling-fair-data-project/**
 
-JK: we don't have enough time unless people had a look at it.
-MF: can you give us a short introduction?
-JK: COPDESS can be a competition of data archives or a complement. Is there a possibility that GAW or WMO becomes a partner?
-MF: the rest of partners seem very high level ones. 
-JK: keep it on the agenda and a discussion can take place in the future.
-JK: asked MF to take the lead in topic 7.
+* JK: we don't have enough time unless people had a look at it.
+* MF: can you give us a short introduction?
+* JK: COPDESS can be a competition of data archives or a complement. Is there a possibility that GAW or WMO becomes a partner?
+* MF: the rest of partners seem very high level ones. 
+* JK: keep it on the agenda and a discussion can take place in the future.
+* JK: asked MF to take the lead in topic 7.
 
  
  
