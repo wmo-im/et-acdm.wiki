@@ -48,7 +48,7 @@ WMO Secretariat: Sergi Moreno (SM)
 
 > Assessment needs to be done individually. The link belongs to the work done in the November 2022 meeting TT. Assessment can be done in the same page.
 An action to be done before the next meeting.
-What we have achieved so far? Please make it clear in the notes.
+What we have achieved so far? Please make it clear in the notes: https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023
 
 4.[Specific requirements on GAWSIS in future](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-requirements-on-GAWSIS-in-the-context-of-OSCAR-nextGen) deadline: mid-April 2023
 
@@ -71,14 +71,14 @@ Jörg asked for an comments on that.
 
 6. Implementation of topic hierarchy for WIS2 (20')
 
-TK
+TK:
 * Wis 2.0 provides data and (discovery) metadata via notifications 
 * Example: can/eccc-msc/data/core/hydrology
 * Topic hierarchy is used for publishing, notifying, discovering or filtering
 * People can subscribe to wis 2.0 for specific channels; example: ozone or hydrology.
 * Topic hierarchy primary topic level:
 * 1-3 infrastructure
-* 4-8 ET Metadata TT-wismd
+* 4-8 ET Metadata TT-wis metadata
 * Level 8 is earth system discipline (from cg-ex-2021)
 * (ET-ACDM) is one of the domains
 * Where the licensing would go?
@@ -98,22 +98,23 @@ TK
 * GC: for aerosols should we have clouds?
 * TK: revise the level 9 and make a proposal for ET-Metadata. WIS 2.0 timeline: 2023 pilot phase, 2024 preoperational, 2025 transition. 
 * MF: if you construct a hierarchy, the position needs to be unambiguous, should WMO history would be on guidance for the hierarchy? ACTRIS could be an example. 
-* JK: open an issue related to that page or can be edited directly.
+* JK: open an issue in Github related to that page or can be edited directly.
 * TK: building up the topic hierarchy, an issue tracker label for wis 2.0 could be created.
 * TK: when do the people think to have a first draft? JK: in one month, for next meeting?
 * JW: clouds and atmospheric dynamics are not Atmospheric Composition, should be capture somewhere else?
 * TK: willing to share how other groups are doing it (in response to Jörg).
-* TK: we generate the level 10 however we wish and the TT on metadata would need to deal with that.
+* TK: we generate the level 10 however the TT on metadata would need to deal with that.
 * TK: other domains are working at the same time with different levels? he suggested to focus in level 9 & 10.
 * JK: I-adopt as an example?
 
 7. discussion and possible adoption of https://copdess.org/enabling-fair-data-project/
-Topic 5: JK: we don't have enough tie unless people had a look at it.
+
+JK: we don't have enough time unless people had a look at it.
 MF: can you give us a short introduction?
 JK: COPDESS can be a competition of data archives or a complement. Is there a possibility that GAW or WMO becomes a partner?
 MF: the rest of partners seem very high level ones. 
 JK: keep it on the agenda and a discussion can take place in the future.
-JK: asked MF to take the lead in topic 5.
+JK: asked MF to take the lead in topic 7.
 
  
  
