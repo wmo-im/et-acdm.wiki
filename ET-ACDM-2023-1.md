@@ -63,9 +63,9 @@ AV stated that the ET should also recommend to not require a log in to search fo
 
 **2.Assessment of progress made on action items from current GAW IP** 
 
-**Postponed. **
+**Postponed.**
 
-**3.Work plan for 2023 in support of current GAW IP **
+**3.Work plan for 2023 in support of current GAW IP**
 
 Specific action items with milestones from the various partners that can be used to highlight commitment 
 
@@ -81,7 +81,7 @@ Comment from TK: consider how we approach WIS2 requirements – had to leave at 
 
  
 
-**4.Implementation of topic hierarchy for WIS2: https://github.com/wmo-im/wis2-topic-hierarchy **
+**4.Implementation of topic hierarchy for WIS2: https://github.com/wmo-im/wis2-topic-hierarchy**
 
 Brief explanation from TK: A pilot phase is being undertaken to test the architecture, discussed at the f2f meeting in Lund. 
 
