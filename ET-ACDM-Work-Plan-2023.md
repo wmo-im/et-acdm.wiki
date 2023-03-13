@@ -41,3 +41,4 @@ recognition of the data contributors in scientific analyses and reports and it w
 Data center|Action/task #|Description
 --|--|--
 blah|blah|blah
+WDCA / WDCRG | DOIs on all archived datasets being rolled out | DOIs with associated landing pages are being defined for all archived datasets in several granularities: 1) per submsission; 2) per version of whole dataset; 3) all versions of dataset by one specific instrument at station.
