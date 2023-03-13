@@ -17,3 +17,6 @@ level 9:observations should have children (level 10)
    - ozone & UV radiation
 
 Tom K Note: we should update AC [level 9](https://github.com/wmo-im/wis2-topic-hierarchy/blob/main/topic-hierarchy/atmospheric-composition.csv) and below as we wish.
+
+Issues:
+[https://github.com/wmo-im/et-acdm/issues/20](https://github.com/wmo-im/et-acdm/issues/20)
