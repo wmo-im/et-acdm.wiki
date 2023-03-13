@@ -33,4 +33,30 @@ Telecon
 1. GAW IP and EC outcome
     - GAW IP approved w/o much discussion
     - GGMI approved, funding uncertain.
+6. implementation of topic hierarchy for WIS2 (20')
+Tom:
+Basic idea wis 2.0 notes (architecture) consist of notes would include discovery metadata, data will be provided via notification. 
+Wis 2.0 provides data and metadata notificatoions 
+Discovery metadata is part of different parts for the architectures
+Example: can/eccc-msc/data/core/hydrology
+Topic hierarchy is used for publish, notify, discover or filering
+People can subscrivebe to wis 20 for specipic channels? F example: ozone or hidrology.
+Topic hierarchy primary topic level:
+1-3 infrastructure
+4-8 ET Metadata TT-wismd
+Level 8 is earth system discipline (from cg-ex-2021)
+(ET-ACDM) is oe of the domains
+Licensing would go to the
+Not in the topic hierarchy.
+What happens wit the attribution then?
+MF can send a mail question?
+MF: users are more interested in the licensing. Difference in between core and recommnedded. 
+Gao: what happens with the low quality data? 
+TK: we probably need to have a data classification.
+JK: national/international? Regional?
+Recommended data with licensing, in the discovering metadata std you can give access with access control, 
+TK: we shouln't overengineering the tool.
+JK: can you choose what to subscribe? TK: absolutely you choose your menu. (smart subscription)
+
+
 
