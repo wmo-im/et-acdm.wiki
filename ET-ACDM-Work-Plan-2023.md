@@ -41,6 +41,7 @@ blah|blah|blah
 Data center|Action/task #|Description
 --|--|--
 blah|blah|blah
+WDCA / WDCRG | Uncertainties supported | Uncertainties are supported per dataset. Systematic and statistical uncertainties supported. Data providers are encouraged to report uncertainties by including them in data reporting templates.
 
 **A-DM-8.** Continue to make best efforts towards programwide adoption of digital object identifiers (doi) for GAW datasets to facilitate proper
 recognition of the data contributors in scientific analyses and reports and it will also allow for better monitoring of the actual data use.
