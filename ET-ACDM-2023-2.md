@@ -10,7 +10,7 @@ Telecon
 ***
 
 ## Draft Agenda
-
+1. Approval of agenda and minutes of previous meeting
 1. GAW IP 2024-2026 (10')
     - EC-76 provisional approved docs: https://meetings.wmo.int/EC-76/English/Forms/AllItems.aspx?RootFolder=%2FEC-76%2FEnglish%2F2.%20PROVISIONAL%20REPORT%20(Approved%20documents)&FolderCTID=0x0120002E248E5BDF8F774FB72A5FDD5565F016&View={BF176166-EC65-44AF-AED2-269501CD0FA0}
 3. work plan for 2023 in support of current GAW IP (20')
@@ -27,5 +27,7 @@ Telecon
     - 25 May 12-15:30 UTC
 
 ## Notes
-...
+1. Approval of agenda and minutes of previous meeting
+    - Minutes of 2023-1 meeting were made available only shortly before the meeting. Approval postponed.
+    - Agenda approved.
 
