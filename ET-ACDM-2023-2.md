@@ -31,15 +31,15 @@ Participants: Jörg Klausen (JK), Gao Chen (GC), Tom Kradilis (TK), Jeanette Wil
 
 WMO Secretariat: Sergi Moreno (SM) 
  
-1.Approval of agenda and minutes of previous meeting
+**1.Approval of agenda and minutes of previous meeting**
     - Minutes of 2023-1 meeting were made available only shortly before the meeting. Approval postponed.
     - Agenda approved.
 
-2. GAW IP and EC outcome
+**2. GAW IP and EC outcome**
     - GAW IP approved w/o much discussion
     - GGMI approved, funding uncertain.
 
-3. work plan for 2023 in support of current GAW IP
+**3. work plan for 2023 in support of current GAW IP**
 
 - assessment of progress made on action items from [current GAW IP](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2022-5-WG-Topic-1)
     - [Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
@@ -50,7 +50,7 @@ WMO Secretariat: Sergi Moreno (SM)
 An action to be done before the next meeting.
 What we have achieved so far? Please make it clear in the notes: https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023
 
-4.[Specific requirements on GAWSIS in future](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-requirements-on-GAWSIS-in-the-context-of-OSCAR-nextGen) deadline: mid-April 2023
+**4.[Specific requirements on GAWSIS in future](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-requirements-on-GAWSIS-in-the-context-of-OSCAR-nextGen) deadline: mid-April 2023**
 
 **What are the requirements from the WDC regarding the GAWSIS integration into OSCAR?**
 
@@ -63,13 +63,13 @@ ET-WT leads the task integration of GAWSIS in OSCAR.
 
 
 
-5. Develop action items for next GAW IP 2024-2026
+**5. Develop action items for next GAW IP 2024-2026**
 
 Which guidance should we take to develop action items?
 Take the actions we have in the current IP, use that level of specificivity.
 Jörg asked for an comments on that.
 
-6. Implementation of topic hierarchy for WIS2 (20')
+**6. Implementation of topic hierarchy for WIS2 (20')**
 
 TK:
 * Wis 2.0 provides data and (discovery) metadata via notifications 
@@ -77,10 +77,10 @@ TK:
 * Topic hierarchy is used for publishing, notifying, discovering or filtering
 * People can subscribe to wis 2.0 for specific channels; example: ozone or hydrology.
 * Topic hierarchy primary topic level:
-* 1-3 infrastructure
-* 4-8 ET Metadata TT-wis metadata
-* Level 8 is earth system discipline (from cg-ex-2021)
-* (ET-ACDM) is one of the domains
+*      1-3 infrastructure
+*      4-8 ET Metadata TT-wis metadata
+*      Level 8 is earth system discipline (from cg-ex-2021)
+*      (ET-ACDM) is one of the domains
 * Where the licensing would go?
 * Not in the topic hierarchy.
 * What happens with the attribution then?
