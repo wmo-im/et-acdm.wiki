@@ -30,4 +30,7 @@ Telecon
 1. Approval of agenda and minutes of previous meeting
     - Minutes of 2023-1 meeting were made available only shortly before the meeting. Approval postponed.
     - Agenda approved.
+1. GAW IP and EC outcome
+    - GAW IP approved w/o much discussion
+    - GGMI approved, funding uncertain.
 
