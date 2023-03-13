@@ -42,6 +42,13 @@ WMO Secretariat: Sergi Moreno (SM)
 
 3. work plan for 2023 in support of current GAW IP
 
+> Assessment needs to be done individually. The link belongs to the work done in the in person meeting TT.
+We can do it in the same page.
+An action to be done before the next meeting.
+Action for this year.
+What we have achieved so far? Please make it clear in the notes.
+
+
 4. develop action items for next GAW IP 2024-2026
 
 5. discussion and possible adoption of https://copdess.org/enabling-fair-data-project/
