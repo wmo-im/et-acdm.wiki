@@ -12,7 +12,7 @@ Telecon
 ## Draft Agenda
 
 1. GAW IP 2024-2026 (10')
-* EC-76 provisional approved docs: https://meetings.wmo.int/EC-76/English/Forms/AllItems.aspx?RootFolder=%2FEC-76%2FEnglish%2F2.%20PROVISIONAL%20REPORT%20(Approved%20documents)&FolderCTID=0x0120002E248E5BDF8F774FB72A5FDD5565F016&View={BF176166-EC65-44AF-AED2-269501CD0FA0}
+    - EC-76 provisional approved docs: https://meetings.wmo.int/EC-76/English/Forms/AllItems.aspx?RootFolder=%2FEC-76%2FEnglish%2F2.%20PROVISIONAL%20REPORT%20(Approved%20documents)&FolderCTID=0x0120002E248E5BDF8F774FB72A5FDD5565F016&View={BF176166-EC65-44AF-AED2-269501CD0FA0}
 3. work plan for 2023 in support of current GAW IP (20')
     - assessment of progress made on action items from [current GAW IP](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2022-5-WG-Topic-1)
     - [Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
@@ -21,7 +21,7 @@ Telecon
 4. develop action items for next GAW IP 2024-2026 (5')
 6. implementation of topic hierarchy for WIS2 (20')
     - https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy
-5. discussion and possible adoption of https://copdess.org/enabling-fair-data-project/ ?! If there is support, we would write a short position paper with an explicit commitment of the WDCs and other DCs. (10') [postponed at ET-ACDM 2023 - 1 for lack of time]
+5. discussion and possible adoption of https://copdess.org/enabling-fair-data-project/ ?! If there is support, we would write a short position paper with an explicit commitment of the WDCs and other DCs. (10')
 7. next meeting
     - 24 April (listen in to ad-hoc meeting at EGU)
     - 25 May 12-15:30 UTC
