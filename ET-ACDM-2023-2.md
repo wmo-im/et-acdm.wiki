@@ -33,9 +33,9 @@ Telecon
 1. GAW IP and EC outcome
     - GAW IP approved w/o much discussion
     - GGMI approved, funding uncertain.
-6. implementation of topic hierarchy for WIS2 (20')
-Tom:
-Basic idea wis 2.0 notes (architecture) consist of notes would include discovery metadata, data will be provided via notification. 
+6. Implementation of topic hierarchy for WIS2 (20')
+TK:
+**Basic idea wis 2.0 notes (architecture) consist of notes would include discovery metadata, data will be provided via notification. 
 Wis 2.0 provides data and metadata notifications 
 Discovery metadata is part of different parts for the architectures
 Example: can/eccc-msc/data/core/hydrology
@@ -63,6 +63,16 @@ GC: Titles for data? (field campaign, ground-based, etc
 Discussion about the 4 elements of level 9 for AC, JK: 
 GC: for aerosols should we have clouds?
 TK: revise the level 9 and make a proposal for ET-Metadata. WIS 2.0 timeline: 2023 pilot phase, 2024 preop, 2025 transition. 
+MF: if you construct a hierarchy, the position needs to be unambiguous, should WMO history would be on guidance for the hierarchy? He is trained with ACTRIS. 
+JK: open an issue related to that page or can be edited directly.
+TK: building up the topic hierarchy, an issue tracker label for wis 2.0 could be created.
+TK: when do the people think to have a first draft? JK: in one month, for next meeting?
+JW: clouds and atm dynamics are not AC, should be capture somewhere else?
+TK: to share how other groups are doing it.
+TK: we generate the level 10 however we wish and the TT on metadata would need to deal with that.
+TK: other domains are working at the same time with different levels? he suggested to focus in level 9 & 10.
+
+
 
 
 
