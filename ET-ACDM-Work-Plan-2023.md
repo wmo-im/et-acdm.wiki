@@ -13,39 +13,74 @@ blah|blah|blah
 
 **A-DM-2.** Improve open access to data and comprehensive metadata including calibration histories of ground-based, aircraft and satellite
 observations for the primary GAW variables.
+Achievements so far:
+   - ...
+   - ...
+
+Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
 blah|blah|blah
 
 **A-DM-3.** Harmonize GAW data management activities with the WIGOS framework, in particular with regards to metadata documentation.
+Achievements so far:
+   - ...
+   - ...
+
+Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
 blah|blah|blah
 
 **A-DM-4.** Develop and promote support of data archiving and analysis centres that address the needs of applications and service delivery.
+Achievements so far:
+   - ...
+   - ...
+
+Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
 blah|blah|blah
 
 **A-DM-5.** Ensure that data collected and archived by WMO/GAW WDCs and archives of contributing networks are of known quality, adequate for their  intended use and documented comprehensively.
+Achievements so far:
+   - ...
+   - ...
+
+Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
 blah|blah|blah
 
-**A-DM-6.**Promote delivery of those variables pertinent to air quality and forecasting in NRT, using WMO GTS/WIS as it evolves into an open, decentralized and nodeoriented structure. Continue to seize opportunities to expand the NRT delivery services for GAW variables.
+**A-DM-6.** Promote delivery of those variables pertinent to air quality and forecasting in NRT, using WMO GTS/WIS as it evolves into an open, decentralized and nodeoriented structure. Continue to seize opportunities to expand the NRT delivery services for GAW variables.
+Achievements so far:
+   - ...
+   - ...
+
+Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
 blah|blah|blah
 
 **A-DM-7.** Develop data submission and data use procedures with the inclusion of uncertainties with the GAW data products, making it possible to select and use data in accordance to the criteria set out by the RRR process.
+Achievements so far:
+   - ...
+   - ...
+
+Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
-blah|blah|blah
 WDCA / WDCRG | Uncertainties supported | Uncertainties are supported per dataset. Systematic and statistical uncertainties supported. Data providers are encouraged to report uncertainties by including them in data reporting templates.
+blah|blah|blah
 
 **A-DM-8.** Continue to make best efforts towards programwide adoption of digital object identifiers (doi) for GAW datasets to facilitate proper
 recognition of the data contributors in scientific analyses and reports and it will also allow for better monitoring of the actual data use.
+Achievements so far:
+   - ...
+   - ...
+
+Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
-blah|blah|blah
 WDCA / WDCRG | DOIs on all archived datasets being rolled out | DOIs with associated landing pages are being defined for all archived datasets in several granularities: 1) per submsission; 2) per version of whole dataset; 3) all versions of dataset by one specific instrument at station.
+blah|blah|blah
