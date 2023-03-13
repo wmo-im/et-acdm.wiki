@@ -1,3 +1,5 @@
+Please review assessment of progress made on action items from [current GAW IP](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2022-5-WG-Topic-1) and carry over impotarnt elements to the lists below.
+
 Please list specific actions/tasks that your DC is working on this year in support of the current GAW IP 2016-2023.
 
 **A-DM-1.** Establish and implement a federated data management infrastructure including GAW Data Centres, data centres of contributing networks, and GAWSIS that enables interoperable data discovery and access mechanisms.
