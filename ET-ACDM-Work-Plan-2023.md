@@ -63,6 +63,7 @@ Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
 blah|blah|blah
+WDCA / WDCRG | Extension of existing RT data service | WDCA, in collaboration with the European research infrastructure ACTRIS, has had a RT data production and dissemination service running since 2013. This service is presently being upgraded and extended to more stations and variables, including WDCRG variables, in an ongoing project for the European Copernicus infrastructure.
 
 **A-DM-7.** Develop data submission and data use procedures with the inclusion of uncertainties with the GAW data products, making it possible to select and use data in accordance to the criteria set out by the RRR process.
 Achievements so far:
