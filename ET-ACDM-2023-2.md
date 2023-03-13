@@ -27,6 +27,10 @@ Telecon
     - 25 May 12-15:30 UTC
 
 ## Notes
+
+Participants: Jörg Klausen (JK), Gao Chen (GC), Tom Kradilis (TK), Jeanette Wild (JDW), Markus Fiebig (MF), Debra Kollonige (DK), Atsuya Kinoshita (AK), Eduardo Landulfo (EL), Judd Welton (JW)
+WMO Secretariat: Sergi Moreno (SM) 
+ 
  Approval of agenda and minutes of previous meeting
     - Minutes of 2023-1 meeting were made available only shortly before the meeting. Approval postponed.
     - Agenda approved.
@@ -73,6 +77,12 @@ TK
 * TK: other domains are working at the same time with different levels? he suggested to focus in level 9 & 10.
 * JK: I-adopt as an example?
 
-
+Topic 5: JK: we don't have enough tie unless people had a look at it.
+MF: can you give us a short introduction?
+JK: COPDESS can be a competition of data archives or a complement. Is there a possibility that GAW or WMO becomes a partner?
+MF: the rest of partners seem very high level ones. 
+JK: keep it on the agenda and a discussion can take place in the future.
+ 
+ 
 
 
