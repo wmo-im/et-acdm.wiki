@@ -37,10 +37,15 @@ WMO Secretariat: Sergi Moreno (SM)
 2. GAW IP and EC outcome
     - GAW IP approved w/o much discussion
     - GGMI approved, funding uncertain.
+
 3. work plan for 2023 in support of current GAW IP
+
 4. develop action items for next GAW IP 2024-2026
+
 5. discussion and possible adoption of https://copdess.org/enabling-fair-data-project/
+
 6. Implementation of topic hierarchy for WIS2 (20')
+
 TK
 * Basic idea wis 2.0 notes (architecture) consist of notes would include discovery metadata, data will be provided via notification. 
 * Wis 2.0 provides data and metadata notifications 
