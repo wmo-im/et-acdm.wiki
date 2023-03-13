@@ -29,6 +29,7 @@ Telecon
 ## Notes
 
 Participants: Jörg Klausen (JK), Gao Chen (GC), Tom Kradilis (TK), Jeanette Wild (JDW), Markus Fiebig (MF), Debra Kollonige (DK), Atsuya Kinoshita (AK), Eduardo Landulfo (EL), Judd Welton (JW)
+
 WMO Secretariat: Sergi Moreno (SM) 
  
 1.Approval of agenda and minutes of previous meeting
