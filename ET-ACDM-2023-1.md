@@ -61,7 +61,7 @@ Vote on a recommendation: Agree to recommend not to require log in for data acce
 
 AV stated that the ET should also recommend to not require a log in to search for data. In general, this recommendation should be more specifically articulated in the IP. Recommendations as part of the general principles should be mentioned. 
 
-**2.Assessment of progress made on action items from current GAW IP **
+**2.Assessment of progress made on action items from current GAW IP** 
 
 **Postponed. **
 
