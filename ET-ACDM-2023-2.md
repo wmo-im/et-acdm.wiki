@@ -11,7 +11,7 @@ Telecon
 
 ## Draft Agenda
 1. Approval of agenda and minutes of previous meeting
-1. GAW IP 2024-2026 (10')
+2. GAW IP 2024-2026 (10')
     - EC-76 provisional approved docs: https://meetings.wmo.int/EC-76/English/Forms/AllItems.aspx?RootFolder=%2FEC-76%2FEnglish%2F2.%20PROVISIONAL%20REPORT%20(Approved%20documents)&FolderCTID=0x0120002E248E5BDF8F774FB72A5FDD5565F016&View={BF176166-EC65-44AF-AED2-269501CD0FA0}
 3. work plan for 2023 in support of current GAW IP (20')
     - assessment of progress made on action items from [current GAW IP](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2022-5-WG-Topic-1)
@@ -31,12 +31,15 @@ Telecon
 Participants: Jörg Klausen (JK), Gao Chen (GC), Tom Kradilis (TK), Jeanette Wild (JDW), Markus Fiebig (MF), Debra Kollonige (DK), Atsuya Kinoshita (AK), Eduardo Landulfo (EL), Judd Welton (JW)
 WMO Secretariat: Sergi Moreno (SM) 
  
- Approval of agenda and minutes of previous meeting
+1.Approval of agenda and minutes of previous meeting
     - Minutes of 2023-1 meeting were made available only shortly before the meeting. Approval postponed.
     - Agenda approved.
-1. GAW IP and EC outcome
+2. GAW IP and EC outcome
     - GAW IP approved w/o much discussion
     - GGMI approved, funding uncertain.
+3. work plan for 2023 in support of current GAW IP
+4. develop action items for next GAW IP 2024-2026
+5. discussion and possible adoption of https://copdess.org/enabling-fair-data-project/
 6. Implementation of topic hierarchy for WIS2 (20')
 TK
 * Basic idea wis 2.0 notes (architecture) consist of notes would include discovery metadata, data will be provided via notification. 
@@ -82,6 +85,8 @@ MF: can you give us a short introduction?
 JK: COPDESS can be a competition of data archives or a complement. Is there a possibility that GAW or WMO becomes a partner?
 MF: the rest of partners seem very high level ones. 
 JK: keep it on the agenda and a discussion can take place in the future.
+JK: asked MF to take the lead in topic 5.
+
  
  
 
