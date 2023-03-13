@@ -57,6 +57,7 @@ JK: national/international? Regional?
 Recommended data with licensing, in the discovering metadata std you can give access with access control, 
 TK: we shouln't overengineering the tool.
 JK: can you choose what to subscribe? TK: absolutely you choose your menu. (smart subscription)
-
+TK: country is defined by ISO... in the case of WOUDC we use an extension (257- WMO Global Services)
+GC: Titles for data? (field campaingn, ground-based, etc 
 
 
