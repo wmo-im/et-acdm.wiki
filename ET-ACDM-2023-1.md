@@ -26,7 +26,7 @@ Bio break (10')
 
 ## Notes
 
-...**Expert Team on Atmospheric Composition Data Management**
+**Expert Team on Atmospheric Composition Data Management**
 
 
 **Meeting Minutes** 
