@@ -42,6 +42,11 @@ WMO Secretariat: Sergi Moreno (SM)
 
 3. work plan for 2023 in support of current GAW IP
 
+- assessment of progress made on action items from [current GAW IP](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2022-5-WG-Topic-1)
+    - [Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
+    - [Topics/actions that team would like to address/discuss](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Discussion-items-for-2023)
+    - [Specific requirements on GAWSIS in future](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-requirements-on-GAWSIS-in-the-context-of-OSCAR-nextGen) deadline: mid-April 2023
+
 > Assessment needs to be done individually. The link belongs to the work done in the in person meeting TT.
 We can do it in the same page.
 An action to be done before the next meeting.
