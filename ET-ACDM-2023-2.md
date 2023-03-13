@@ -12,6 +12,7 @@ Telecon
 ## Draft Agenda
 
 1. feedback to current draft (version 16 Jan 2023) of GAW IP 2024-2026 (10')
+* EC-76 provisional approved docs: https://meetings.wmo.int/EC-76/English/Forms/AllItems.aspx?RootFolder=%2FEC-76%2FEnglish%2F2.%20PROVISIONAL%20REPORT%20(Approved%20documents)&FolderCTID=0x0120002E248E5BDF8F774FB72A5FDD5565F016&View={BF176166-EC65-44AF-AED2-269501CD0FA0}
 2. assessment of progress made on action items from [current GAW IP]() (15')
 3. work plan for 2023 in support of current GAW IP (30')
     - [Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023)
