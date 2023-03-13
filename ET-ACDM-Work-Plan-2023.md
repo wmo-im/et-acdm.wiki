@@ -1,6 +1,11 @@
 Please list specific actions/tasks that your DC is working on this year in support of the current GAW IP 2016-2023.
 
 **A-DM-1.** Establish and implement a federated data management infrastructure including GAW Data Centres, data centres of contributing networks, and GAWSIS that enables interoperable data discovery and access mechanisms.
+
+Achievements so far:
+   - ...
+   - ...
+
 Data center|Action/task #|Description
 --|--|--
 blah|blah|blah
