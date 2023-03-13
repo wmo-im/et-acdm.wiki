@@ -26,9 +26,10 @@ Bio break (10')
 
 ## Notes
 
-...Expert Team on Atmospheric Composition Data Management 
+...**Expert Team on Atmospheric Composition Data Management**
 
-Meeting Minutes 
+
+**Meeting Minutes** 
 
 February 14, 2023 – 14:00 – 16:00 CET 
 
@@ -40,7 +41,7 @@ Absent:
 
 Agenda available [here](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-1) 
 
-Feedback to current draft (version 16 Jan 2023) of GAW IP 2024-2026 
+**1.Feedback to current draft (version 16 Jan 2023) of GAW IP 2024-2026** 
 
 Jörg Klausen opened the floor for any member to comment on the GAW IP. 
 
@@ -60,11 +61,11 @@ Vote on a recommendation: Agree to recommend not to require log in for data acce
 
 AV stated that the ET should also recommend to not require a log in to search for data. In general, this recommendation should be more specifically articulated in the IP. Recommendations as part of the general principles should be mentioned. 
 
-Assessment of progress made on action items from current GAW IP 
+**2.Assessment of progress made on action items from current GAW IP **
 
-Postponed. 
+**Postponed. **
 
-Work plan for 2023 in support of current GAW IP 
+**3.Work plan for 2023 in support of current GAW IP **
 
 Specific action items with milestones from the various partners that can be used to highlight commitment 
 
@@ -80,7 +81,7 @@ Comment from TK: consider how we approach WIS2 requirements – had to leave at 
 
  
 
-Implementation of topic hierarchy for WIS2: https://github.com/wmo-im/wis2-topic-hierarchy 
+**4.Implementation of topic hierarchy for WIS2: https://github.com/wmo-im/wis2-topic-hierarchy **
 
 Brief explanation from TK: A pilot phase is being undertaken to test the architecture, discussed at the f2f meeting in Lund. 
 
