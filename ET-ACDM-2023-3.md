@@ -17,6 +17,7 @@ Telecon
     - [Topics/actions that team would like to address/discuss](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Discussion-items-for-2023)
 4. [Specific requirements on GAWSIS in future](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-requirements-on-GAWSIS-in-the-context-of-OSCAR-nextGen) deadline: mid-April 2023 (5')
 5. develop action items for next GAW IP 2024-2026 (15')
-6. implementation of topic hierarchy for WIS2 (20')
+6. other topics (20'):
+    updates on the implementation of topic hierarchy for WIS2 
     - https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy
 7. next meeting
