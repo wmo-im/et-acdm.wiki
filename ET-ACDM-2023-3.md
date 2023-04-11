@@ -21,5 +21,6 @@ Telecon
 
     updates on the implementation of topic hierarchy for WIS2 
     - https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy
+    
     follow up with the discussion at the GAW Splinter meeting at EGU23 
 7. next meeting
