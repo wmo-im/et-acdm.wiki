@@ -16,11 +16,10 @@ Telecon
     - [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs (**Please send your inputs by the 8th of May in order to facilitate the discussion during the meeting)**
     - [Topics/actions that team would like to address/discuss](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Discussion-items-for-2023)
 4. [Specific requirements on GAWSIS in future](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-requirements-on-GAWSIS-in-the-context-of-OSCAR-nextGen) deadline: mid-April 2023 (5')
-5. develop action items for next GAW IP 2024-2026 (15')
-6. other topics (20'):
+5.  other topics (30'):
 
     updates on the implementation of topic hierarchy for WIS2 
     - https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy
     
     follow up with the discussion at the GAW Splinter meeting at EGU23 
-7. next meeting
+6. next meeting
