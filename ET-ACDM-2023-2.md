@@ -22,8 +22,8 @@ Telecon
     - https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy
 7. discussion and possible adoption of https://copdess.org/enabling-fair-data-project/ ?! If there is support, we would write a short position paper with an explicit commitment of the WDCs and other DCs. (10')
 8. next meeting
-    - 24 April (listen in to ad-hoc meeting at EGU)
-    - 25 May 12-15:30 UTC
+    - 24 April at EGU (Room 2.61 (38)) and online 10:45 - 13:45 CEST(listen in to ad-hoc meeting at EGU)
+    - 8 June 12-13:30 UTC (14:00-15:30 CEST)
 
 ## Notes
 
