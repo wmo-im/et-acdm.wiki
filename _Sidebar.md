@@ -1,6 +1,6 @@
 # [Home](https://wmo-im.github.io/et-acdm/)
 # [Team](https://wmo-im.github.io/et-acdm/team/)
-# [Meetings](https://github.com/wmo-im/et-wdc/wiki/Meetings)
+# [Meetings](https://github.com/wmo-im/et-acdm/wiki/Meetings)
 # [Terms of Reference](https://github.com/wmo-im/et-acdm/wiki/Terms-of-Reference)
 # [Guidelines](https://github.com/wmo-im/et-acdm/wiki/Guidelines)
 # [Acronyms](https://github.com/wmo-im/et-acdm/wiki/Acronyms)
