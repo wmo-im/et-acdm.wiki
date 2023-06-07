@@ -16,12 +16,13 @@ blah|blah|blah
 **A-DM-2.** Improve open access to data and comprehensive metadata including calibration histories of ground-based, aircraft and satellite
 observations for the primary GAW variables.
 Achievements so far:
-   - ...
+   - SHADOZ Network: Latest version of ozone profile data is already open access (no passwords needed).  Comprehensive metadata provided within each data file.
    - ...
 
 Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
+SHADOZ Network | Make Latest data and uncertainties available on WOUDC | Deliver V06 data and V01 uncertainties to WOUDC for all for 14 stations.  
 blah|blah|blah
 
 **A-DM-3.** Harmonize GAW data management activities with the WIGOS framework, in particular with regards to metadata documentation.
