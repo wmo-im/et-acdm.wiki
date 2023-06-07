@@ -46,12 +46,13 @@ blah|blah|blah
 
 **A-DM-5.** Ensure that data collected and archived by WMO/GAW WDCs and archives of contributing networks are of known quality, adequate for their  intended use and documented comprehensively.
 Achievements so far:
-   - ...
+   - SHADOZ Network: As a part of the Assessment for Standard Operating Procedures for OzoneSondes (ASOPOS) team, the network (and its stations) have adopted recommended Standard Operating Procedures (SOPs) for the measurements, data processing and homogenization, uncertainty calculations and data quality indicators from the WMO/GAW Report 268 (SHADOZ team members are co-authors on this report).  
    - ...
 
 Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
+SHADOZ Team (with ASOPOS team) | Global/Regional webinars on GAW Report 268 | Organized in the manner of SHADOZ Regional Station meetings, ASOPOS is hosting regional webinars on the ozonesonde best practices for measurement, data processing, and data quality assurance SOPs.  
 blah|blah|blah
 
 **A-DM-6.** Promote delivery of those variables pertinent to air quality and forecasting in NRT, using WMO GTS/WIS as it evolves into an open, decentralized and nodeoriented structure. Continue to seize opportunities to expand the NRT delivery services for GAW variables.
