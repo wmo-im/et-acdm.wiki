@@ -24,7 +24,7 @@ Telecon
 1. Implementation of [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy) (10')
 1. Follow-up on https://copdess.org/enabling-fair-data-project/ (MF, 10')
 1. Next meetings 
-    - 13 July, 12-15:30 UTC (work plan 2023; priority 1 discussion/action item 2023)
+    - 13 July, 12-13:30 UTC (work plan 2023; priority 1 discussion/action item 2023)
     - 31 August, 12-13:30 UTC (tbd)
     - 12 October, 12-13:30 UTC (renewal of membership, work plan 2024)
     - 16 November, 12-13:30 UTC (tbd)
