@@ -26,4 +26,9 @@ Alex V Note: I would like to propose the following Level 10 children for level 9
  - vertical exchange of surface fluxes (including atmospheric deposition, but can be also O3, NO2, CO2, CH4 etc fluxes, from land or water surfaces)
  - energy fluxes to/from the surface (including UV, Short/Longwave incoming and outgoing etc, Sensible heat and latent heat, soil heat flux, SIF)
 
+Judd W Note:
+- Alex, are you suggesting that there be a Level 11 for atmos constituents? With a listing like what is currently shown above for Level 10? I guess that could work, but I'm not sure how onerous WIS would be with a deep number of levels. I prefer the original proposal of Level 10 above, or at least a level configuration that allows logical search for users and connection back to the SAG structure.
+- Alot of work has already been done with WIGOS metadata descriptions and codification for atmos composition. At least for aerosols, we just recently went through a large scale effort of updating the code lists etc.. So I hope that such work migrates in some way to WIS2 Level 10 (or 11) hierarchies. Perhaps some other topic areas need updating before consideration for WIS2? But at least for aerosols I think we are in a good situation (to focus on good vs perfect as Jorg said).
+- As with the WIGOS vocabulary team, the WIS2 structure orphans important atmos comp variables such as cloud properties and boundary layer. Are those to be captured with other hierarchies? or should we include them here? Alot of the work was also done recently in WIGOS, so migration/porting to WIS2 should be considered. Just not sure where.
+
 
