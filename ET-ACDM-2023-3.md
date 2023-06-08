@@ -10,7 +10,7 @@ Telecon
 ***
 
 ## Draft Agenda
-1. Approval of agenda and minutes of [previous](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-2) meeting (5')
+1. Approval of agenda and [minutes of previous meeting](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-2) meeting (5')
 2. GAW updates from Secretariat and outcomes from the WMO Congress (Cg-19) (10-15')
 3. Work Plan for 2023 in support of current GAW IP (20')
     - [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs (**Please send your inputs by the 8th of May in order to facilitate the discussion during the meeting)**
