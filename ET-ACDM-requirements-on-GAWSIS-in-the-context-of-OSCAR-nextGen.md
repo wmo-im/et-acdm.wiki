@@ -20,7 +20,7 @@ NB: Please identify yourself or your institution as the source of a requirement 
 - Support OpenAPI as the API description language (MSC/Tom Kralidis)
 - Support OGC API standards for the API interface (OGC API - Features/OGC API - Records (MSC/Tom Kralidis)
 - The application should support data discovery AND access of surface-based (and ideally, co-located space-based)  observations. Data access should be supported by producing lists of data URLs in the GUI as well as via API. (source: SSC-EPAC)
-
+- I support these recommendations, and also do not see a conflict between building a pull capability (harvest) in OSCAR, the current push option, nor the request for push support specific to WIS2. To me these are different API options that should be considered, vs only one currently difficult API. (NASA/Judd Welton)
 
 # Encoding
 - Provide a stable GeoJSON representation of WMDR1 (MSC/Tom Kralidis):
