@@ -5,12 +5,13 @@ Please list specific actions/tasks that your DC is working on this year in suppo
 **A-DM-1.** Establish and implement a federated data management infrastructure including GAW Data Centres, data centres of contributing networks, and GAWSIS that enables interoperable data discovery and access mechanisms.
 
 Achievements so far:
-   - ...
+   - GAW Data Centres, data centres of contributing networks are discoverable in GAWSIS explicitly. No specific visibility in OSCAR/Surface, but links to data holdings can be provided for each observation (=data set)
    - ...
 
 Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
+ET-ACDM|Finalize GAW-specific requirements for OSCAR/Surface NextGen|Specific GAW requirements for the next generation OSCAR/Surface will be handed over to ET-WT and the project team at MeteoSwiss.
 blah|blah|blah
 
 **A-DM-2.** Improve open access to data and comprehensive metadata including calibration histories of ground-based, aircraft and satellite
@@ -27,12 +28,14 @@ blah|blah|blah
 
 **A-DM-3.** Harmonize GAW data management activities with the WIGOS framework, in particular with regards to metadata documentation.
 Achievements so far:
-   - ...
+   - GAWSIS metadata holdings are fully integrated into WIGOS (OSCAR/Surface)
+   - GAWID considered a platform-specific ID for the GAW program; primary ID is WIGOS Station Identifier (WSI)
    - ...
 
 Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
+...|Map metadata hierarchies/elements to WMDR1, identify issues|This is a pre-requisite for adoption of WMDR by ... and an opportunity to influence the evolution towards WMDR2
 blah|blah|blah
 
 **A-DM-4.** Develop and promote support of data archiving and analysis centres that address the needs of applications and service delivery.
@@ -58,14 +61,14 @@ blah|blah|blah
 
 **A-DM-6.** Promote delivery of those variables pertinent to air quality and forecasting in NRT, using WMO GTS/WIS as it evolves into an open, decentralized and nodeoriented structure. Continue to seize opportunities to expand the NRT delivery services for GAW variables.
 Achievements so far:
-   - ...
+   - WDCA, in collaboration with the European research infrastructure ACTRIS, has had a RT data production and dissemination service running since 2013. 
    - ...
 
 Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
 blah|blah|blah
-WDCA / WDCRG | Extension of existing RT data service | WDCA, in collaboration with the European research infrastructure ACTRIS, has had a RT data production and dissemination service running since 2013. This service is presently being upgraded and extended to more stations and variables, including WDCRG variables, in an ongoing project for the European Copernicus infrastructure.
+WDCA / WDCRG | Extension of existing RT data service | This service is presently being upgraded and extended to more stations and variables, including WDCRG variables, in an ongoing project for the European Copernicus infrastructure.
 
 **A-DM-7.** Develop data submission and data use procedures with the inclusion of uncertainties with the GAW data products, making it possible to select and use data in accordance to the criteria set out by the RRR process.
 Achievements so far:
