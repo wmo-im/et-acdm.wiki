@@ -22,8 +22,8 @@ Issues:
 * [https://github.com/wmo-im/et-acdm/issues/20](https://github.com/wmo-im/et-acdm/issues/20)
 
 Alex V Note: I would like to propose the following Level 10 children for level 9:observations:
-- atmospheric constituents (breaking down in gases and aerosol particles, either troposphere or stratosphere)
+ - atmospheric constituents (breaking down in gases and aerosol particles, either troposphere or stratosphere, including stable isotope ratios, O2/N2, COS etc)
  - vertical exchange of surface fluxes (including atmospheric deposition, but can be also O3, NO2, CO2, CH4 etc fluxes, from land or water surfaces)
- - energy fluxes to/from the surface (including UV, Short/Longwave incoming and outgoing etc, Sensible heat and latent heat, soil heat flux)
+ - energy fluxes to/from the surface (including UV, Short/Longwave incoming and outgoing etc, Sensible heat and latent heat, soil heat flux, SIF)
 
 
