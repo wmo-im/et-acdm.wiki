@@ -37,7 +37,7 @@ Telecon
 
 Agenda has been modified by Jörg, minutes from 2023 previous meetings adopted. **In particular the not requirement to log in for data access affecting WDCGG**.
 
-Enquiry about GAW stations applications:
+open discussion about GAW stations applications:
 
 JK: The current IP defines the procedures and the responsibility for station applications the SSC and SAGs.
 
@@ -49,20 +49,19 @@ JK: governance question, rules from Executive Council? Members should register t
 
 JW: 40 to 50 sites which are not GAW stations. OSCAR website has a listing of national focal points. Downloading the file for all contacts works, but does not include the emails or phone numbers! Do I have to ask 40-50 of my colleagues to search through the OSCAR website individually to find this information? not an option.
 
-JK: do you have evidence of the stations been rejected?
-
 MF: we accept data and perform QA/QC, we are the only doing the QA/QC.
 We would need a workflow for station uptake with a clear definition of roles and responsibilities. The same for routine data quality control.
 The QA/QC for aerosols should be done before sending the data to the WDC. 
 
 Proposal for a meeting: Judd, Markus, Jörg, Luis, Etienne, Greg?
 
-Jörg: to check the regulations for the new stations.
-Alex: for the G3W we will need hundreds of new stations and we need a simpler process. We just assume that the data sent is of good quality, but we don’t check much of the data. Registration with the NFP but many research centres are disconnected from those NFP.
-Leilani: to draft the flow diagram for how to register a station in the WIGOS or GAW framework with reference to the technical regulations, for data centers and providers to refer to that and help people understand these procedures
-Meteo: mostly of the meteo services have automatic QA/QC.
+AV: for the G3W we will need hundreds of new stations and we need a simpler process. We just assume that the data sent is of good quality, but we don’t check much of the data. Registration with the NFP but many research centres are disconnected from those NFP.
 
-Markus: about copdess: you can’t deal with fairness as one topic. Fairness is a bunch of services that data  centres need to apply.
+For SM & LD: to draft the flow diagram for how to register a station in the WIGOS or GAW framework with reference to the technical regulations, for data centers and providers to refer to that and help people understand these procedures.
+
+Discussion about Copdess:
+
+MF: about copdess: you can’t deal with fairness as one topic. Fairness is a bunch of services that data  centres need to apply.
 Agree to take down as item 7, pick up topic again at next meeting. Focus next meeting, Markus to propose to team progress proposal. Put link in minutes so it can be assigned as an action item for people later. (Action Item for all data people)
 https://fip-wizard.ds-wizard.org/dashboard
 https://www.f-uji.net/
