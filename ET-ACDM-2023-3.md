@@ -52,7 +52,7 @@ Technical Regulations of WIS2.0. Comment from JK: want web links to documents re
 
 -RB: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d04-3(3)-REVISED-TOR-OF-THE-RESEARCH-BOARD-approved_en.docx?d=w53e749cf0f4b41268c102c557ca4e910
 
-Open discussion about GAW stations applications:
+Open discussion about GAW station application:
 
 JK: The current IP defines the procedures and the responsibility for station applications the SSC and SAGs.
 
