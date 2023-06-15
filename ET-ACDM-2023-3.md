@@ -34,19 +34,29 @@ Telecon
 ## Notes
 
 1.	Approval of agenda and [minutes of previous meeting](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-2) meeting (5')
-Agenda has been modified by Jörg, minutes from 2023 previous meetings adopted. In particular the not requirement to log in for data access affecting WDCGG.
-Jörg: The current IP defines the procedures and the responsibility is for station applications the SSC and SAGs.
-The SSC should give guidance about egg and hen.
-Discussion about procedure for naming stations. Simplify for data submitters to get more data.
-Procedure looks clear to become new station. People send application form, ask for data, who checks the data. better for the process to be streamlined. Doesn’t need to pass through
-Judd: for contributing net not needed to submit data to WDC only to submit it to OSCAR, howevre is not possible to create a station, unless you have NMHS representatives. 
-Jörg: governance question, rules from EC? Members should register the station in OSCAR, if they are not able Secretariat can do it. That would include contributing networks.
-Judd: 40 to 50 sites which are not GAW stations. OSCAR website has a listing of national focal points. Downloading the file for all contacts works, but does not include the emails or phone numbers! Do I have to ask 40-50 of my colleagues to search thru the OSCAR website individually to find this information? This is ridiculous.
-Jörg: do you have evidence of the stations been rejected?
-Markus: we accept data and perform QA/QC, we are the only doing the QA/QC.
+
+Agenda has been modified by Jörg, minutes from 2023 previous meetings adopted. **In particular the not requirement to log in for data access affecting WDCGG**.
+
+Enquiry about GAW stations applications:
+
+JK: The current IP defines the procedures and the responsibility for station applications the SSC and SAGs.
+
+Procedure to become new station: application form sent, data requested, data checked. Time frame to be added.
+
+JW: for contributing networks not needed to submit data to WDC only to submit it to OSCAR, however is not possible to create a station, unless you have NMHS representatives. 
+
+JK: governance question, rules from Executive Council? Members should register the station in OSCAR, if they are not able Secretariat can do it. That would include contributing networks.
+
+JW: 40 to 50 sites which are not GAW stations. OSCAR website has a listing of national focal points. Downloading the file for all contacts works, but does not include the emails or phone numbers! Do I have to ask 40-50 of my colleagues to search through the OSCAR website individually to find this information? not an option.
+
+JK: do you have evidence of the stations been rejected?
+
+MF: we accept data and perform QA/QC, we are the only doing the QA/QC.
 We would need a workflow for station uptake with a clear definition of roles and responsibilities. The same for routine data quality control.
-Markus: the QA/QC for aerosols should be done before sending the data to the WDC. 
-Meeting: Judd, Markus, Jörg, Luis, Ettiene, Greg?
+The QA/QC for aerosols should be done before sending the data to the WDC. 
+
+Proposal for a meeting: Judd, Markus, Jörg, Luis, Etienne, Greg?
+
 Jörg: to check the regulations for the new stations.
 Alex: for the G3W we will need hundreds of new stations and we need a simpler process. We just assume that the data sent is of good quality, but we don’t check much of the data. Registration with the NFP but many research centres are disconnected from those NFP.
 Leilani: to draft the flow diagram for how to register a station in the WIGOS or GAW framework with reference to the technical regulations, for data centers and providers to refer to that and help people understand these procedures
