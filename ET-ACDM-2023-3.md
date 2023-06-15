@@ -40,13 +40,17 @@ Agenda has been modified by Jörg, minutes from 2023 previous meetings adopted. 
 2.	GAW updates from Secretariat and outcomes from the WMO Congress (Cg-19) (10-15')
 Technical Regulations of WIS2.0. Comment from JK: want web links to documents referred.
 
-         -EW4ALL: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d03-2(1)-EW4All-approved_en.docx?d=w930200e5725a45cab05dbec6e5d6a13c
-         -G3W: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d03-2(2)-GHG-MONITORING-INFRASTRUCTURE-approved_en.docx?d=w75f5615d8b4d47dbb6d43dcec0ff79eb
-         -WSV: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d04-2(3)-WMO-STANDARD-VOCABULARY-approved_en.docx?d=w710e0d0f81f34e47bcdfcd1fd91349f8
-         -GAW SIP: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d04-3(2)-GAW-SCIENCE-AND-IMPLEMENTATION-PLAN-2024-2027-approved_en.docx?d=wc3e0b86d47b84ee5993032031f06bfec
-         -SAP: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d04-3(4)-SAP-RECOMMENDATIONS-AND-RB-APPRAISAL-approved_en.docx?d=w3cf9f4a581224588923988692126f5be
-         -RB: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d04-3(3)-REVISED-TOR-OF-THE-RESEARCH-BOARD-approved_en.docx?d=w53e749cf0f4b41268c102c557ca4e910
+-EW4ALL: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d03-2(1)-EW4All-approved_en.docx?d=w930200e5725a45cab05dbec6e5d6a13c
 
+-G3W: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d03-2(2)-GHG-MONITORING-INFRASTRUCTURE-approved_en.docx?d=w75f5615d8b4d47dbb6d43dcec0ff79eb
+
+-WSV: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d04-2(3)-WMO-STANDARD-VOCABULARY-approved_en.docx?d=w710e0d0f81f34e47bcdfcd1fd91349f8
+
+-GAW SIP: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d04-3(2)-GAW-SCIENCE-AND-IMPLEMENTATION-PLAN-2024-2027-approved_en.docx?d=wc3e0b86d47b84ee5993032031f06bfec
+
+-SAP: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d04-3(4)-SAP-RECOMMENDATIONS-AND-RB-APPRAISAL-approved_en.docx?d=w3cf9f4a581224588923988692126f5be
+
+-RB: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d04-3(3)-REVISED-TOR-OF-THE-RESEARCH-BOARD-approved_en.docx?d=w53e749cf0f4b41268c102c557ca4e910
 
 Open discussion about GAW stations applications:
 
