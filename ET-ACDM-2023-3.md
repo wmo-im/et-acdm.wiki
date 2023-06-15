@@ -37,7 +37,7 @@ Telecon
 
 Agenda has been modified by Jörg, minutes from 2023 previous meetings adopted. **In particular the not requirement to log in for data access affecting WDCGG**.
 
-### 2.	GAW updates from Secretariat and outcomes from the WMO Congress (Cg-19)  
+### 2 & 3.	GAW updates from Secretariat and outcomes from the WMO Congress (Cg-19)  
 
 -EW4ALL: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d03-2(1)-EW4All-approved_en.docx?d=w930200e5725a45cab05dbec6e5d6a13c
 
@@ -78,7 +78,7 @@ AV: for the G3W we will need hundreds of new stations and we need a simpler proc
 
 For SM & LD: to draft the flow diagram for how to register a station in the WIGOS or GAW framework with reference to the technical regulations, for data centers and providers to refer to that and help people understand these procedures.
 
-Discussion about Copdess:
+### 7.  Discussion about Copdess:
 
 MF: about copdess: you can’t deal with fairness as one topic. Fairness is a bunch of services that data centres need to apply.
 Focus next meeting, link in minutes so it can be assigned as an action item for people later. (Action Item for all data people)
@@ -86,26 +86,31 @@ https://fip-wizard.ds-wizard.org/dashboard
 https://www.f-uji.net/
 
 
-### 3.	Work Plan for 2023 in support of current GAW IP 
+### 4.	Work Plan for 2023 in support of current GAW IP 
 •	[Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs (Please send your inputs by the 8th of May in order to facilitate the discussion during the meeting)
 •	Jörg urged the group to report on the Group’s achievements.
 •	Comments should be high level. The Team could discuss about the inputs afterwards. It would be also useful to be more specific. We'll look at that in the next meeting.
 •	[Topics/actions that team would like to address/discuss](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Discussion-items-for-2023) to be prioritised. Jörg ask a volunteer to take the lead on that. 1. wis 2.0 (Tom) ; 2. gawsis (Judd); 3. U/C reporting (additionally ambient variability) (Gao)
 •	In the next meetings we can include the topics
 
-### 4.	[Specific requirements on GAWSIS in future](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-requirements-on-GAWSIS-in-the-context-of-OSCAR-nextGen) deadline: mid-April 2023 
+### 5.	[Specific requirements on GAWSIS in future](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-requirements-on-GAWSIS-in-the-context-of-OSCAR-nextGen) deadline: mid-April 2023 
 Deadline end of next week, then handled to ET-WT
 Alex to propose a new level 9, 10 hierarchy.
 
-### 5.	other topics:
-updates on the implementation of topic hierarchy for WIS2
+### 6.	Implementation of [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy)
+
 •	https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy
 Level 9 and 10 to be developed by the group. Are these levels similar to others? Level 9 is common, 10 is more specific. 
-Alex: disagree with level 10, some obs could be ghg and reactive.
+Alex: disagree with level 10, some observations could be ghg and reactive gases.
 The different levels are historical. 
 
 
 
-### 6.	next meeting
+### 8.	Next meetings
 
-4 meetings this year, 2 topics per year. set up tentative agendas for all these meetings. members of the ET assigned to lead these topics then. we can all work together, and during the meetings review documents and websites.
+    - 13 July, 12-13:30 UTC (work plan 2023; priority 1 discussion/action item 2023)
+    - 31 August, 12-13:30 UTC (tbd)
+    - 12 October, 12-13:30 UTC (renewal of membership, work plan 2024)
+    - 16 November, 12-13:30 UTC (tbd)
+
+4 meetings this year, 2 topics per meeting. set up tentative agendas for all these meetings. members of the ET assigned to lead these topics then. we can all work together, and during the meetings review documents and websites.
