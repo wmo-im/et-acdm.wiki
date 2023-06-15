@@ -37,7 +37,23 @@ Telecon
 
 Agenda has been modified by Jörg, minutes from 2023 previous meetings adopted. **In particular the not requirement to log in for data access affecting WDCGG**.
 
-open discussion about GAW stations applications:
+2.	GAW updates from Secretariat and outcomes from the WMO Congress (Cg-19) (10-15')
+Technical Regulations of WIS2.0. Comment from JK: want web links to documents referred.
+
+         -EW4ALL: https://meetings.wmo.int/Cg-19/_layouts/15/WopiFrame.aspx?sourcedoc={930200E5-725A-45CA-B05D-BEC6E5D6A13C}&file=Cg-19-d03-2(1)-EW4All-approved_en.docx&action=default
+
+         -G3W: https://meetings.wmo.int/Cg-19/_layouts/15/WopiFrame.aspx?sourcedoc={75F5615D-8B4D-47DB-B6D4-3DCEC0FF79EB}&file=Cg-19-d03-2(2)-GHG-MONITORING-INFRASTRUCTURE-approved_en.docx&action=default
+
+         -WSV: https://meetings.wmo.int/Cg-19/_layouts/15/WopiFrame.aspx?sourcedoc={710E0D0F-81F3-4E47-BCDF-CD1FD91349F8}&file=[Cg-19-d04-2(3)-WMO-STANDARD-VOCABULARY-approved_en.docx](https://meetings.wmo.int/Cg-19/_layouts/15/WopiFrame.aspx?sourcedoc={710E0D0F-81F3-4E47-BCDF-CD1FD91349F8}&file=Cg-19-d04-2(3)-WMO-STANDARD-VOCABULARY-approved_en.docx&action=default)&action=default
+
+         -GAW SIP: https://meetings.wmo.int/Cg-19/_layouts/15/WopiFrame.aspx?sourcedoc={C3E0B86D-47B8-4EE5-9930-32031F06BFEC}&file=Cg-19-d04-3(2)-GAW-SCIENCE-AND-IMPLEMENTATION-PLAN-2024-2027-approved_en.docx&action=default
+
+         -SAP: https://meetings.wmo.int/Cg-19/_layouts/15/WopiFrame.aspx?sourcedoc={3CF9F4A5-8122-4588-9239-88692126F5BE}&file=Cg-19-d04-3(4)-SAP-RECOMMENDATIONS-AND-RB-APPRAISAL-approved_en.docx&action=default
+
+         -RB: https://meetings.wmo.int/Cg-19/_layouts/15/WopiFrame.aspx?sourcedoc={53E749CF-0F4B-4126-8C10-2C557CA4E910}&file=Cg-19-d04-3(3)-REVISED-TOR-OF-THE-RESEARCH-BOARD-approved_en.docx&action=default
+
+
+Open discussion about GAW stations applications:
 
 JK: The current IP defines the procedures and the responsibility for station applications the SSC and SAGs.
 
@@ -61,13 +77,12 @@ For SM & LD: to draft the flow diagram for how to register a station in the WIGO
 
 Discussion about Copdess:
 
-MF: about copdess: you can’t deal with fairness as one topic. Fairness is a bunch of services that data  centres need to apply.
-Agree to take down as item 7, pick up topic again at next meeting. Focus next meeting, Markus to propose to team progress proposal. Put link in minutes so it can be assigned as an action item for people later. (Action Item for all data people)
+MF: about copdess: you can’t deal with fairness as one topic. Fairness is a bunch of services that data centres need to apply.
+Focus next meeting, link in minutes so it can be assigned as an action item for people later. (Action Item for all data people)
 https://fip-wizard.ds-wizard.org/dashboard
 https://www.f-uji.net/
 
-2.	GAW updates from Secretariat and outcomes from the WMO Congress (Cg-19) (10-15')
-Technical Regulations of WIS2.0. Comment from JK: want web links to documents referred.
+
 3.	Work Plan for 2023 in support of current GAW IP (20')
 •	[Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs (Please send your inputs by the 8th of May in order to facilitate the discussion during the meeting)
 •	Jörg urged the group to report on the Group’s achievements.
@@ -88,6 +103,7 @@ The different levels are historical.
 follow up with the discussion at the GAW Splinter meeting at EGU23
 SM: interesting for the NRT discussion. The requirements need to come from the application areas. Need better interaction with that side. Idea to invite people from “applications” to let us know about requirements in each area.
 Discussion about new head of GAW. Process and future plans unclear as of now.
+
 6.	next meeting
 
 4 meetings this year, 2 topics per year. set up tentative agendas for all these meetings. members of the ET assigned to lead these topics then. we can all work together, and during the meetings review documents and websites.
