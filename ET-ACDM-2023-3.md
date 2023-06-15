@@ -44,6 +44,8 @@ Technical Regulations of WIS2.0. Comment from JK: want web links to documents re
 
          -G3W: https://meetings.wmo.int/Cg-19/_layouts/15/WopiFrame.aspx?sourcedoc={75F5615D-8B4D-47DB-B6D4-3DCEC0FF79EB}&file=Cg-19-d03-2(2)-GHG-MONITORING-INFRASTRUCTURE-approved_en.docx&action=default
 
+https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d03-2(2)-GHG-MONITORING-INFRASTRUCTURE-approved_en.docx?d=w75f5615d8b4d47dbb6d43dcec0ff79eb
+
          -WSV: https://meetings.wmo.int/Cg-19/_layouts/15/WopiFrame.aspx?sourcedoc={710E0D0F-81F3-4E47-BCDF-CD1FD91349F8}&file=[Cg-19-d04-2(3)-WMO-STANDARD-VOCABULARY-approved_en.docx](https://meetings.wmo.int/Cg-19/_layouts/15/WopiFrame.aspx?sourcedoc={710E0D0F-81F3-4E47-BCDF-CD1FD91349F8}&file=Cg-19-d04-2(3)-WMO-STANDARD-VOCABULARY-approved_en.docx&action=default)&action=default
 
          -GAW SIP: https://meetings.wmo.int/Cg-19/_layouts/15/WopiFrame.aspx?sourcedoc={C3E0B86D-47B8-4EE5-9930-32031F06BFEC}&file=Cg-19-d04-3(2)-GAW-SCIENCE-AND-IMPLEMENTATION-PLAN-2024-2027-approved_en.docx&action=default
