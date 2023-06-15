@@ -37,7 +37,7 @@ Telecon
 
 Agenda has been modified by Jörg, minutes from 2023 previous meetings adopted. **In particular the not requirement to log in for data access affecting WDCGG**.
 
-### 2.	GAW updates from Secretariat and outcomes from the WMO Congress (Cg-19)  ### GAW updates from Secretariat and outcomes from the WMO Congress (Cg-19) 
+### 2.	GAW updates from Secretariat and outcomes from the WMO Congress (Cg-19)  
 
 -EW4ALL: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d03-2(1)-EW4All-approved_en.docx?d=w930200e5725a45cab05dbec6e5d6a13c
 
@@ -52,6 +52,9 @@ Agenda has been modified by Jörg, minutes from 2023 previous meetings adopted. 
 -RB: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d04-3(3)-REVISED-TOR-OF-THE-RESEARCH-BOARD-approved_en.docx?d=w53e749cf0f4b41268c102c557ca4e910
 
 -WIS 2.0: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d04-2(5)-TECHNICAL-REGULATIONS-WMO-INFORMATION-SYSTEM-2-0-approved_en.docx?d=w781fd503a4184582b5fad86d96b50f4d
+
+Briefing about EGU23 discussion: interesting NRT discussion. The requirements need to come from the application areas. Need better interaction with that side. Idea to invite people from “applications” to let us know about requirements for each area.
+New Head of GAW to be recruited this year, P4 position focused in ozone removed. Still the new Head could have good knowledge of the ozone area.
 
 Open discussion about GAW station application:
 
@@ -101,9 +104,7 @@ Level 9 and 10 to be developed by the group. Are these levels similar to others?
 Alex: disagree with level 10, some obs could be ghg and reactive.
 The different levels are historical. 
 
-follow up with the discussion at the GAW Splinter meeting at EGU23
-SM: interesting for the NRT discussion. The requirements need to come from the application areas. Need better interaction with that side. Idea to invite people from “applications” to let us know about requirements in each area.
-Discussion about new head of GAW. Process and future plans unclear as of now.
+
 
 ### 6.	next meeting
 
