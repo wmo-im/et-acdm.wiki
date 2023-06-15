@@ -33,11 +33,11 @@ Telecon
 
 ## Notes
 
-1.	# Approval of agenda and [minutes of previous meeting](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-2) meeting 
+1.	 ### Approval of agenda and [minutes of previous meeting](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-2) meeting 
 
 Agenda has been modified by Jörg, minutes from 2023 previous meetings adopted. **In particular the not requirement to log in for data access affecting WDCGG**.
 
-2.	# GAW updates from Secretariat and outcomes from the WMO Congress (Cg-19) 
+2.	 ### GAW updates from Secretariat and outcomes from the WMO Congress (Cg-19)  ### GAW updates from Secretariat and outcomes from the WMO Congress (Cg-19) 
 
 -EW4ALL: https://meetings.wmo.int/Cg-19/English/2.%20PROVISIONAL%20REPORT%20(Approved%20documents)/Cg-19-d03-2(1)-EW4All-approved_en.docx?d=w930200e5725a45cab05dbec6e5d6a13c
 
@@ -83,17 +83,17 @@ https://fip-wizard.ds-wizard.org/dashboard
 https://www.f-uji.net/
 
 
-# 3.	Work Plan for 2023 in support of current GAW IP 
+### 3.	Work Plan for 2023 in support of current GAW IP 
 •	[Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs (Please send your inputs by the 8th of May in order to facilitate the discussion during the meeting)
 •	Jörg urged the group to report on the Group’s achievements.
 •	Comments should be high level. The Team could discuss about the inputs afterwards. It would be also useful to be more specific. We'll look at that in the next meeting.
 •	[Topics/actions that team would like to address/discuss](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Discussion-items-for-2023) to be prioritised. Jörg ask a volunteer to take the lead on that. 1. wis 2.0 (Tom) ; 2. gawsis (Judd); 3. U/C reporting (additionally ambient variability) (Gao)
 •	In the next meetings we can include the topics
-4.	# [Specific requirements on GAWSIS in future](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-requirements-on-GAWSIS-in-the-context-of-OSCAR-nextGen) deadline: mid-April 2023 
+4.	### [Specific requirements on GAWSIS in future](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-requirements-on-GAWSIS-in-the-context-of-OSCAR-nextGen) deadline: mid-April 2023 
 Deadline end of next week, then handled to ET-WT
 Alex to propose a new level 9, 10 hierarchy.
 
-# 5.	other topics:
+### 5.	other topics:
 updates on the implementation of topic hierarchy for WIS2
 •	https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy
 Level 9 and 10 to be developed by the group. Are these levels similar to others? Level 9 is common, 10 is more specific. 
@@ -104,6 +104,6 @@ follow up with the discussion at the GAW Splinter meeting at EGU23
 SM: interesting for the NRT discussion. The requirements need to come from the application areas. Need better interaction with that side. Idea to invite people from “applications” to let us know about requirements in each area.
 Discussion about new head of GAW. Process and future plans unclear as of now.
 
-# 6.	next meeting
+### 6.	next meeting
 
 4 meetings this year, 2 topics per year. set up tentative agendas for all these meetings. members of the ET assigned to lead these topics then. we can all work together, and during the meetings review documents and websites.
