@@ -82,7 +82,9 @@ For SM & LD: to draft the flow diagram for how to register a station in the WIGO
 
 MF: about copdess: you can’t deal with fairness as one topic. Fairness is a bunch of services that data centres need to apply.
 Focus next meeting, link in minutes so it can be assigned as an action item for people later. (Action Item for all data people)
+
 https://fip-wizard.ds-wizard.org/dashboard
+
 https://www.f-uji.net/
 
 
@@ -90,7 +92,7 @@ https://www.f-uji.net/
 •	[Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs (Please send your inputs by the 8th of May in order to facilitate the discussion during the meeting)
 •	Jörg urged the group to report on the Group’s achievements.
 •	Comments should be high level. The Team could discuss about the inputs afterwards. It would be also useful to be more specific. We'll look at that in the next meeting.
-•	[Topics/actions that team would like to address/discuss](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Discussion-items-for-2023) to be prioritised. Jörg ask a volunteer to take the lead on that. 1. wis 2.0 (Tom) ; 2. gawsis (Judd); 3. U/C reporting (additionally ambient variability) (Gao)
+•	[Topics/actions that team would like to address/discuss](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Discussion-items-for-2023) to be prioritised. Jörg ask a volunteer to take the lead on that. 1. WIS 2.0 (Tom) ; 2. GAWSIS (Judd); 3. U/C reporting (additionally ambient variability) (Gao)
 •	In the next meetings we can include the topics
 
 ### 5.	[Specific requirements on GAWSIS in future](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-requirements-on-GAWSIS-in-the-context-of-OSCAR-nextGen) deadline: mid-April 2023 
