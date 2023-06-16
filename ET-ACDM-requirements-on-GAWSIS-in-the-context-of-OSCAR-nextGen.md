@@ -16,18 +16,17 @@ NB: Please identify yourself or your institution as the source of a requirement 
 - Change architecture for updating records in OSCAR from "push by data centre" to "harvest by OSCAR". OSCAR surface metadata records have been notoriously difficult to update and maintain for the WDC nodes due to the functions provided by the API. If the data WDC node provides exact identification of all datasets, it should be easier for OSCAR surface to scan for changes in WDC data holdings relative to its own records, and update these. (source: WDCA)
 - Support event driven workflow to enable "push" based publishing to OSCAR by data centres, in alignment with WIS2 architecture (Pub/Sub) (MSC/Tom Kralidis)
   - Provide a Pub/Sub server in alignment with WIS2 architectute to enable subscriptions by users (MQTT) (MSC/Tom Kralidis)
-- Support endpoints for accessing a FacilitySet (MSC/Tom Kralidis)
+- Support endpoints for accessing a FacilitySet. Use case: A WCMP2 record of Canadian surface weather observations based on 800 stations should be able to point to a single URL in OSCAR/Surface that encompasses all these stations. (MSC/Tom Kralidis)
 - Support OpenAPI as the API description language (MSC/Tom Kralidis)
 - Support OGC API standards for the API interface (OGC API - Features/OGC API - Records (MSC/Tom Kralidis)
 - The application should support data discovery AND access of surface-based (and ideally, co-located space-based)  observations. Data access should be supported by producing lists of data URLs in the GUI as well as via API. (source: SSC-EPAC)
 - I support these recommendations, and also do not see a conflict between building a pull capability (harvest) in OSCAR, the current push option, nor the request for push support specific to WIS2. To me these are different API options that should be considered, vs only one currently difficult API. (NASA/Judd Welton)
 
 # Encoding
-- Provide a stable GeoJSON representation of WMDR1 (MSC/Tom Kralidis):
+- Provide a stable GeoJSON representation of WMDR1 as a more stable and streamlined representation. This would facilitate easier updating and maintenance of station information. (MSC/Tom Kralidis, NASA/Judd Welton):
   - metadata updates
   - API search
   - API get station report
-- I support the above recommendation of a more stable and streamlined representation. This would facilitate easier updating and maintenance of station information. (NASA/Judd Welton)
 
 # GUI
 - Suggestion for changes to the GUI for GAWSIS/OSCAR. These are favorable for the atmospheric composition community (NASA/Judd Welton)
