@@ -92,5 +92,4 @@ Data center|Action/task #|Description
 --|--|--
 WDCA / WDCRG | DOIs on all archived datasets being rolled out | DOIs with associated landing pages are being defined for all archived datasets in several granularities: 1) per submsission; 2) per version of whole dataset; 3) all versions of dataset by one specific instrument at station.
 SHADOZ Network | DOIs for each station V06 dataset being rolled out | DOIs have been created for each SHADOZ station (14 in total) for the latest V06 recommended whole (time period) dataset with associated landing pages. Final checks are in progress before final rollout to data users.
-WDCGG|test|test
 blah|blah|blah
