@@ -14,7 +14,7 @@ Telecon
 2.	GAW updates from Secretariat (SM, 5')
 3.	Work Plan for 2023 in support of current GAW IP (40')
 
--             [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs 
+-       Achievements and Specific action items(https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs 
 -	Prioritization of [Topics/actions that team would like to address/discuss](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Discussion-items-for-2023)
  -	Tour de table with the specific individual plans for the year.
 
