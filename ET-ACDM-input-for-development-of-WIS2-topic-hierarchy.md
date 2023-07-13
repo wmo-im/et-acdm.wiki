@@ -31,4 +31,12 @@ Judd W Note:
 - Alot of work has already been done with WIGOS metadata descriptions and codification for atmos composition. At least for aerosols, we just recently went through a large scale effort of updating the code lists etc.. So I hope that such work migrates in some way to WIS2 Level 10 (or 11) hierarchies. Perhaps some other topic areas need updating before consideration for WIS2? But at least for aerosols I think we are in a good situation (to focus on good vs perfect as Jorg said).
 - As with the WIGOS vocabulary team, the WIS2 structure orphans important atmos comp variables such as cloud properties and boundary layer. Are those to be captured with other hierarchies? or should we include them here? Alot of the work was also done recently in WIGOS, so migration/porting to WIS2 should be considered. Just not sure where.
 
+Markus F note:
+- Agree that the current proposal for level 9 entries for [atmospheric composition](https://github.com/wmo-im/wis2-topic-hierarchy/blob/main/topic-hierarchy/atmospheric-composition.csv) doesn't make much sense. It mixes platform type and data source. Mixing types of information in one field should be avoided.
+- It is good practice to provide definitions for vocabulary concepts, also for _observations_, _analysis-prediction_, _advisories-warnings_. Does _analysis-prediction_ include model output? Does it include retrieval output? If so, we would use _data source_ as sorting criterium, which would make sense. Do _advisories-warnings_ produce data? I always thought these were text messages.
+- The current proposal for level 10, _greenhouse gases_, _aerosols_, _reactive gases_, _total atmospheric deposition_, _ozone & UV radiation_, reflects the structure of GAW, not the inner logic of observations in atmospheric composition, which is unfortunate. Why is ozone separate from reactive gases? Why is the gas phase separated into 2 parts, but not atmospheric composition? I would rather go for _matrix_ as sorting criterion:
+_aerosol particle phase_, _cloud phase_, _gas phase_ .
+
+
+
 
