@@ -1,5 +1,5 @@
 # 2023
-* [ET-ACDM 2023-4: 13 July 2023] (https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-4)
+* [ET-ACDM 2023-4: 13 July 2023](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2023-4)
 * [ET-ACDM 2023-3: 8 Jun 2023](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2023-3)
 * [ET-ACDM 2023-2: 13 Mar 2023](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2023-2)
 * [ET-ACDM 2023-1: 14 Feb 2023](https://github.com/wmo-cop/et-wdc/wiki/ET-ACDM-2023-1)
