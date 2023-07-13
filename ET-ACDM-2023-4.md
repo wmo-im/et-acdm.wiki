@@ -26,3 +26,8 @@ Telecon
     - 31 August, 12-13:30 UTC (tbd)
     - 12 October, 12-13:30 UTC (renewal of membership, work plan 2024)
     - 16 November, 12-13:30 UTC (tbd)
+
+## Minutes
+
+1. Presentation and discussion on F.A.I.R.ness
+    - https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness
