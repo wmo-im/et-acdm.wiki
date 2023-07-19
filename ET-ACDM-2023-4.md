@@ -29,5 +29,8 @@ Telecon
 
 ## Minutes
 
+1. Agenda approved by the audience.
+
+
 1. Presentation and discussion on F.A.I.R.ness
     - https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness
