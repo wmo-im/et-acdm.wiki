@@ -29,6 +29,14 @@ Telecon
 
 ## Minutes
 
+Attendance: Jörg Klausen (JK), Jeannette Wild (JW), Ellsworth Judd Welton (EJW), Markus Fiebig (MF), Teruo Kawasaki (TK), Debra Kollonige (DK), Gao Chen (GC), Sergi Moreno (SM).
+
+### 1.	Approval of agenda and [minutes of previous meeting](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-3) meeting 
+
+Agenda has been approved, TK commented WDCGG agree to have unrestricted access to data, however data providers asked them for requirements (need of log in) to access to their data. They were planning to survey the data providers about these requirements. 
+MF: Many times data providers don’t subscribe company policies, and they think the data belong to them and this is the reason to ask for the login requirements.
+
+### 2 & 3.	GAW updates from Secretariat and outcomes from the WMO Congress (Cg-19)
 1. Agenda approved by the audience.
 
 
