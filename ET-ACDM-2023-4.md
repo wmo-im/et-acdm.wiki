@@ -34,10 +34,14 @@ Attendance: Jörg Klausen (JK), Jeannette Wild (JW), Ellsworth Judd Welton (EJW)
 ### 1.	Approval of agenda and [minutes of previous meeting](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-3) meeting 
 
 Agenda has been approved, TK commented WDCGG agree to have unrestricted access to data, however data providers asked them for requirements (need of log in) to access to their data. They were planning to survey the data providers about these requirements. 
+
 MF: Many times data providers don’t subscribe company policies, and they think the data belong to them and this is the reason to ask for the login requirements.
 
-### 2 & 3.	GAW updates from Secretariat and outcomes from the WMO Congress (Cg-19)
-1. Agenda approved by the audience.
+### 2.	GAW updates from Secretariat 
+
+WDC-RSAT sent feedback about their activities to the Chair/Secretariat. They have shown a fair amount of available data. A nominated person attending the meeting would be needed. They could play an important role to compare co-located data retrieved from satellites and surface observations.
+
+### 3. 
 
 
 1. Presentation and discussion on F.A.I.R.ness
