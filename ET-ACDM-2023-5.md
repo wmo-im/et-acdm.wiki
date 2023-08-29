@@ -14,8 +14,7 @@ Telecon
 1.	GAW updates from Secretariat (SM, 5')
 1.	[Specific requirements on GAWSIS in future](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-requirements-on-GAWSIS-in-the-context-of-OSCAR-nextGen)  (jkl, 5')
 1.	Follow-up on https://copdess.org/enabling-fair-data-project/
-        
-        https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness (JKl, 10')
+    -   https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness (JKl, 10')
 1.	Work Plan for 2023 in support of current GAW IP (40')
 
     - [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
