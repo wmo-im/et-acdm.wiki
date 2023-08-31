@@ -13,7 +13,8 @@ Data center|Action/task #|Description
 --|--|--
 ET-ACDM|Finalize GAW-specific requirements for OSCAR/Surface NextGen|Specific GAW requirements for the next generation OSCAR/Surface will be handed over to ET-WT and the project team at MeteoSwiss.
 WDCGG|Integrating metadata into GAWSIS | Observational information on GHGs has been collected by WDCGG and the tool to register them in GAWSIS is almost complete. 
-blah|blah|blah
+ET-ACDM|GAW data search tool|explore a practical approach and the feasibility of developing a data search tool which search data across data centres
+blah|blah|blah 
 
 **A-DM-2.** Improve open access to data and comprehensive metadata including calibration histories of ground-based, aircraft and satellite
 observations for the primary GAW variables.
@@ -37,6 +38,7 @@ Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
 ...|Map metadata hierarchies/elements to WMDR1, identify issues|This is a pre-requisite for adoption of WMDR by ... and an opportunity to influence the evolution towards WMDR2
+ET-ACDM|Uniform Metadata Requirements|Develop a consistent basic (measurement agnostic) metadata requirements to increase data discoverability  
 blah|blah|blah
 
 **A-DM-4.** Develop and promote support of data archiving and analysis centres that address the needs of applications and service delivery.
