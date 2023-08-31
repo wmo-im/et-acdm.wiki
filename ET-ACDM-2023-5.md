@@ -13,7 +13,6 @@ Telecon
 1.	Approval of agenda and minutes of [ET ACDM 2023 4 · wmo-im/et-acdm Wiki (github.com)](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-4) meetings (5')
 1.	GAW updates from Secretariat (SM, 5')
 1.	Finish discussion of [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy) (10')
-1.	[Specific requirements on GAWSIS in future](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-requirements-on-GAWSIS-in-the-context-of-OSCAR-nextGen)  (jkl, 5')
 1.	Work Plan for 2023 in support of current GAW IP (40')
 
     - [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
