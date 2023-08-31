@@ -38,26 +38,36 @@ Markus F note:
 - The current proposal for level 10, _greenhouse gases_, _aerosols_, _reactive gases_, _total atmospheric deposition_, _ozone & UV radiation_, reflects the structure of GAW, not the inner logic of observations in atmospheric composition, which is unfortunate. Why is ozone separate from reactive gases? Why is the gas phase separated into 2 parts, but not atmospheric composition? I would rather go for _matrix_ as sorting criterion:
 _aerosol particle phase_, _cloud phase_, _gas phase_ .
 
-### Proposal 2023-08-31
+### Proposal 2023-08-31 ET-ACDM-6
+"Our" level 8 is "Atmospheric composition"
 level 9 and beyond
 - observations
-   - greenhouse gases
-   - aerosol particle phase
-   - reactive gases
-   - total atmospheric deposition
-   - ozone & UV radiation
+   - gases 
+      - greenhouse gases
+      - ozone
+      - reactive gases (excluding stratospheric ozone)
+   - aerosol particles and clouds
+   - surface flux densities
+      - precipitation chemistry
+      - dry deposition
+      - emissions
+   - radiation and latent heat
+      - UV radiation
+   - atmospheric processes and kinetics
 - analysis-prediction
-   - air quality
-      - sand and dust
+   - sand and dust
+   - air pollution
+   - fires
    - ozone & UV radiation
    - greenhouse gases
    - total atmospheric deposition
 - advisories-warnings
-   - air quality
-      - sand and dust
+   - air pollution
+   - sand and dust
+   - fires
    - ozone & UV radiation
    - nuclear outfall (?)
-
+   - volcanic activity
 
 
 
