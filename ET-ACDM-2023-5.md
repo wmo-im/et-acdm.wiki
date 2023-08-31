@@ -26,4 +26,4 @@ Telecon
     Discussion postponed to next meeting.
 
 1.	Next meetings and other business (10')
-    - 2023-10-06 14-15:30 UTC (tentatively agreed), preferred slot: 2023-10-02 14-15:30 UTC
+    - 2023-10-12 14-15:30 UTC (tentatively agreed), preferred slot: 2023-10-02 14-15:30 UTC
