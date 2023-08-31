@@ -21,10 +21,11 @@ Tom K Note: we should update AC [level 9](https://github.com/wmo-im/wis2-topic-h
 Issues:
 * [https://github.com/wmo-im/et-acdm/issues/20](https://github.com/wmo-im/et-acdm/issues/20)
 
+### Discussion and Suggestions
 Alex V Note: I would like to propose the following Level 10 children for level 9:observations:
- - atmospheric constituents (breaking down in gases and aerosol particles, either troposphere or stratosphere, including stable isotope ratios, O2/N2, COS etc)
- - vertical exchange of surface fluxes (including atmospheric deposition, but can be also O3, NO2, CO2, CH4 etc fluxes, from land or water surfaces)
- - energy fluxes to/from the surface (including UV, Short/Longwave incoming and outgoing etc, Sensible heat and latent heat, soil heat flux, SIF)
+- atmospheric constituents (breaking down in gases and aerosol particles, either troposphere or stratosphere, including stable isotope ratios, O2/N2, COS etc)
+- vertical exchange of surface fluxes (including atmospheric deposition, but can be also O3, NO2, CO2, CH4 etc fluxes, from land or water surfaces)
+- energy fluxes to/from the surface (including UV, Short/Longwave incoming and outgoing etc, Sensible heat and latent heat, soil heat flux, SIF)
 
 Judd W Note:
 - Alex, are you suggesting that there be a Level 11 for atmos constituents? With a listing like what is currently shown above for Level 10? I guess that could work, but I'm not sure how onerous WIS would be with a deep number of levels. I prefer the original proposal of Level 10 above, or at least a level configuration that allows logical search for users and connection back to the SAG structure.
@@ -36,6 +37,26 @@ Markus F note:
 - It is good practice to provide definitions for vocabulary concepts, also for _observations_, _analysis-prediction_, _advisories-warnings_. Does _analysis-prediction_ include model output? Does it include retrieval output? If so, we would use _data source_ as sorting criterium, which would make sense. Do _advisories-warnings_ produce data? I always thought these were text messages.
 - The current proposal for level 10, _greenhouse gases_, _aerosols_, _reactive gases_, _total atmospheric deposition_, _ozone & UV radiation_, reflects the structure of GAW, not the inner logic of observations in atmospheric composition, which is unfortunate. Why is ozone separate from reactive gases? Why is the gas phase separated into 2 parts, but not atmospheric composition? I would rather go for _matrix_ as sorting criterion:
 _aerosol particle phase_, _cloud phase_, _gas phase_ .
+
+### Proposal 2023-08-31
+level 9 and beyond
+- observations
+   - greenhouse gases
+   - aerosol particle phase
+   - reactive gases
+   - total atmospheric deposition
+   - ozone & UV radiation
+- analysis-prediction
+   - air quality
+      - sand and dust
+   - ozone & UV radiation
+   - greenhouse gases
+   - total atmospheric deposition
+- advisories-warnings
+   - air quality
+      - sand and dust
+   - ozone & UV radiation
+   - nuclear outfall (?)
 
 
 
