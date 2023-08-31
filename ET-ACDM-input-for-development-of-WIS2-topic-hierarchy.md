@@ -66,7 +66,7 @@ level 9 and beyond
    - sand and dust
    - fires
    - ozone & UV radiation
-   - nuclear outfall (?)
+   - nuclear fallout
    - volcanic activity
 
 
