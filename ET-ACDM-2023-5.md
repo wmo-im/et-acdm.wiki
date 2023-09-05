@@ -71,7 +71,7 @@ WA: in Total Atmospheric Deposition we don’t really observe! So observation/ae
 
 Group edited the page: [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy)
 
-https://github.com/wmo-im/et-acdm/issues/20#issuecomment-1701160085
+Proposal to be adopted by ET-ACDM-6:  https://github.com/wmo-im/et-acdm/issues/20#issuecomment-1701160085
 
 2 options:
 * -ghg
