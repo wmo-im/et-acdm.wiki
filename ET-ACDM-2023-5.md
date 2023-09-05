@@ -72,20 +72,20 @@ WA: in Total Atmospheric Deposition we don’t really observe! So observation/ae
 Group edited the page: [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy)
 
 2 options:
--ghg
--aerosol
--react
--precip
--o3 and uv
+* -ghg
+* -aerosol
+* -react
+* -precip
+* -o3 and uv
 
 Or:
 
--atm constituents or, alternatively:
--gases
--aerosol particles and clouds
--vertical exchange of surface flux densities
--energy flux densities to/from surface
--atm processes and kinetics
+* -atm constituents or, alternatively:
+* -gases
+* -aerosol particles and clouds
+* -vertical exchange of surface flux densities
+* -energy flux densities to/from surface
+* -atm processes and kinetics
 
 GC: OH Reactivity 1/s would have a problem in both sides. And how about photolytic coefficients?
 O3 + hv =>O(1D) + O2
