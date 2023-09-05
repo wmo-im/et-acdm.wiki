@@ -37,4 +37,8 @@ Telecon
 
 1. Agenda (modified: MF not attending so JK suggested to postpone point 5 and start with point 3 because TK needed to leave early), and minutes from [ET ACDM 2023 4 · wmo-im/et-acdm Wiki (github.com)](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-4) approved.
 
+1. Updates from Secretariat:
+-Kaisa faced problems to edit in GitHub. @Laisa: could you please test if you can edit in GitHub?
+-
+
 
