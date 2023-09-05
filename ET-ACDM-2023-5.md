@@ -30,3 +30,10 @@ Telecon
 
 1.	Next meetings and other business (10')
     - 2023-10-12 14-15:30 UTC (tentatively agreed), preferred slot: 2023-10-02 14-15:30 UTC
+
+***
+
+Notes
+
+1. Agenda and minutes from [ET ACDM 2023 4 · wmo-im/et-acdm Wiki (github.com)](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-4) approved.
+
