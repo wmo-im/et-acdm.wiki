@@ -104,17 +104,30 @@ AV: General question: who are the users?
 
 TK: users are consumers of WIS 2.0 all the NWP centers. Earth system grid foundation, ocean community. Mass market. Data will be available in wis 2.0 catalogue. Mass market: google, Microsoft, etc
 
-TK: level 8 atm composition and level 9 gases, aerosols and clouds
+TK: level 8 atmospheric composition and level 9 gases, aerosols and clouds
 
 WA: Too much hierarchy with observations that are not available.
 
-Action: refine this for the ET-ACDM-6
+**Actions: refine this for the ET-ACDM-6**
 
-JK: in between meetings draft to be reviewed and comments to be filed and end the discussion before the next meeting.
+* **JK: in between meetings draft to be reviewed and comments to be filed and end the discussion before the next meeting.**
 
-JK: wiki page created, please send inputs to the FAIR page.
+# Reminders
 
-next meeting date on the 12th October subject to be changed, new Doodle poll to be sent for new dates.
+4.	Work Plan for 2023 in support of current GAW IP (40')
+
+    - [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
+
+5.      Follow-up on F.A.I.R.ness of GAW-related data infrastructure
+
+    **Action: JK: wiki page created, please send inputs to the FAIR page.**
+
+    - https://copdess.org/enabling-fair-data-project/
+    - https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness (jkl, 10')
+
+    
+
+6       Next meeting date on the 12th October subject to be changed, new Doodle poll to be sent for new dates.
 
 
 
