@@ -37,11 +37,16 @@ Telecon
 
 Attendance: Jörg Klausen (JK), Kaisa Lakkala (KL), Gao Chen (GC), Wenche Aas (WA) (representing NILU), Tom Kralidis (TK), Teruo Kawasaki (TEK), Alex Vermeulen (AV), Jeanette Wild (JW) and Sergi Moreno (SM) (Secretariat)
 
-1. Agenda (modified: MF not attending so JK suggested to postpone point 5 and start with point 3 because TK needed to leave early), and minutes from [ET ACDM 2023 4 · wmo-im/et-acdm Wiki (github.com)](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-4) approved.
+# 1. Agenda 
 
-1. Updates from Secretariat:
+ Agenda modified: MF not attending so JK suggested to postpone point 5 and start with point 3 because TK needed to leave early.
+ Minutes from [ET ACDM 2023 4 · wmo-im/et-acdm Wiki (github.com)](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-4) approved.
 
--SM will attend NDACC meeting in September, enquiry about GAW-NDACC relationship. 
+# 1. Updates from Secretariat:
+
+ SM will attend NDACC meeting in September, **enquiry about GAW-NDACC relationship**:
+
+ Discussion: 
 
  JK: relationship not ideal since 2016 (GAWSIS), however there is a strong ambition to be reestablished.
 
@@ -55,7 +60,7 @@ Attendance: Jörg Klausen (JK), Kaisa Lakkala (KL), Gao Chen (GC), Wenche Aas (W
  JK: perhaps add something on topic 4. Specifying the ambitions for the 
  next period. Actionable items. We need to work on this. Interoperability. Metadata repository where data can be found and managed.
 
-1. Topic hierarchy for WIS 2.0
+# 1. Topic hierarchy for WIS 2.0
 
 JK: TK needs a consolidated feedback from this team. Task team in NWP proposing on their own topic hierarchy, also for hydrology. WIS 2.0 in pilot phase until end of the year.
 Need to lock down an iteration, we need to make the first move. 
@@ -75,7 +80,8 @@ Group edited the page: [topic hierarchy for WIS2](https://github.com/wmo-im/et-a
 
 Proposal to be adopted by ET-ACDM-6:  https://github.com/wmo-im/et-acdm/issues/20#issuecomment-1701160085
 
-2 options:
+## 2 options:
+
 * -ghg
 * -aerosol
 * -react
