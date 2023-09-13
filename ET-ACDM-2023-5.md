@@ -114,11 +114,11 @@ WA: Too much hierarchy with observations that are not available.
 
 # Reminders
 
-4.	Work Plan for 2023 in support of current GAW IP 
+# 4.	Work Plan for 2023 in support of current GAW IP 
 
     - [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
 
-5.     Follow-up on F.A.I.R.ness of GAW-related data infrastructure
+# 5.     Follow-up on F.A.I.R.ness of GAW-related data infrastructure
 
     **Action: JK: wiki page created, please send inputs to the FAIR page.**
 
@@ -127,7 +127,7 @@ WA: Too much hierarchy with observations that are not available.
 
     
 
-6.     Next meeting date on the 12th October subject to be changed, new Doodle poll to be sent for new dates.
+# 6.     Next meeting date on the 12th October subject to be changed, new Doodle poll to be sent for new dates.
 
 
 
