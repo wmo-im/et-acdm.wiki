@@ -116,20 +116,21 @@ WA: Too much hierarchy with observations that are not available.
 
 # 4.	Work Plan for 2023 in support of current GAW IP 
 
-    [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
+Achievements and Specific action items: (https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
 
 # 5. Follow-up on F.A.I.R.ness of GAW-related data infrastructure
 
+**Action: wiki page created, please send inputs to the FAIR page.**
+
 https://copdess.org/enabling-fair-data-project/
 
-    **Action: JK: wiki page created, please send inputs to the FAIR page.**
+https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness
 
-    https://copdess.org/enabling-fair-data-project/
-    https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness
+      
 
-    
+# 6. Next meeting:
 
-# 6. Next meeting date on the 12th October subject to be changed, new Doodle poll to be sent for new dates.
+ The 12th October subject to be changed, new Doodle poll to be sent for new dates.
 
 
 
