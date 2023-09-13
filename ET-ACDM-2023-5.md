@@ -120,6 +120,8 @@ WA: Too much hierarchy with observations that are not available.
 
 # 5. Follow-up on F.A.I.R.ness of GAW-related data infrastructure
 
+https://copdess.org/enabling-fair-data-project/
+
     **Action: JK: wiki page created, please send inputs to the FAIR page.**
 
     https://copdess.org/enabling-fair-data-project/
