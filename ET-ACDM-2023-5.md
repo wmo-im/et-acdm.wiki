@@ -41,16 +41,18 @@ Attendance: Jörg Klausen (JK), Kaisa Lakkala (KL), Gao Chen (GC), Wenche Aas (W
 
 1. Updates from Secretariat:
 
--KL faced problems to edit in GitHub. @Kaisa: could you please test if you can edit in GitHub?
-
 -SM will attend NDACC meeting in September, enquiry about GAW-NDACC relationship. 
 
  JK: relationship not ideal since 2016 (GAWSIS), however there is a strong ambition to be reestablished.
 
- Issues: Architecture, formats required for each data centre, vertical resolution is not always the same. Different formats 'translation' require a lot 
- of time.
+ Issues: How to implement principles of single source of data (Architecture).
+ 
+ TK: There have been several investigations for data integration: formats required for each data centre, vertical resolution is not always 
+ the same. Different formats 'translation' require a lot of time.
 
- Solution: JW: A metadata base (GAWSIS?) pointing to different sources of data. JK: perhaps add something on topic 4. Specifying the ambitions for the 
+ JW: A metadata base (GAWSIS?) pointing to different sources of data. 
+
+ JK: perhaps add something on topic 4. Specifying the ambitions for the 
  next period. Actionable items. We need to work on this. Interoperability. Metadata repository where data can be found and managed.
 
 1. Topic hierarchy for WIS 2.0
