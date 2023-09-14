@@ -37,12 +37,12 @@ Telecon
 
 Attendance: Jörg Klausen (JK), Kaisa Lakkala (KL), Gao Chen (GC), Wenche Aas (WA) (representing NILU), Tom Kralidis (TK), Teruo Kawasaki (TEK), Alex Vermeulen (AV), Jeanette Wild (JW) and Sergi Moreno (SM) (Secretariat)
 
-# 1. Agenda 
+## 1. Agenda 
 
  Agenda modified: MF not attending so JK suggested to postpone point 5 and start with point 3 because TK needed to leave early.
  Minutes from [ET ACDM 2023 4 · wmo-im/et-acdm Wiki (github.com)](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-4) approved.
 
-# 2. Updates from Secretariat:
+## 2. Updates from Secretariat:
 
  SM will attend NDACC meeting in September, **enquiry about GAW-NDACC relationship**:
 
@@ -60,7 +60,7 @@ Attendance: Jörg Klausen (JK), Kaisa Lakkala (KL), Gao Chen (GC), Wenche Aas (W
  JK: perhaps add something on topic 4. Specifying the ambitions for the 
  next period. Actionable items. We need to work on this. Interoperability. Metadata repository where data can be found and managed.
 
-# 3. Topic hierarchy for WIS 2.0
+## 3. Topic hierarchy for WIS 2.0
 
 JK: TK needs a consolidated feedback from this team. Task team in NWP proposing on their own topic hierarchy, also for hydrology. WIS 2.0 in pilot phase until end of the year.
 Need to lock down an iteration, we need to make the first move. 
@@ -112,13 +112,13 @@ WA: Too much hierarchy with observations that are not available.
 
 * **JK: in between meetings draft to be reviewed and comments to be filed and end the discussion before the next meeting.**
 
-# Reminders
+## Reminders
 
-# 4.	Work Plan for 2023 in support of current GAW IP 
+## 4.	Work Plan for 2023 in support of current GAW IP 
 
 Achievements and Specific action items: (https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
 
-# 5. Follow-up on F.A.I.R.ness of GAW-related data infrastructure
+## 5. Follow-up on F.A.I.R.ness of GAW-related data infrastructure
 
 **Action: wiki page created, please send inputs to the FAIR page.**
 
@@ -128,7 +128,7 @@ https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness
 
       
 
-# 6. Next meeting:
+## 6. Next meeting:
 
  The 12th October subject to be changed, new Doodle poll to be sent for new dates.
 
