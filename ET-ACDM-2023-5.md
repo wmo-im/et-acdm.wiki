@@ -46,7 +46,7 @@ Attendance: Jörg Klausen (JK), Kaisa Lakkala (KL), Gao Chen (GC), Wenche Aas (W
 
  SM will attend NDACC meeting in September, **enquiry about GAW-NDACC relationship**:
 
- Discussion: 
+ Miscellaneous discussion: 
 
  JK: relationship not ideal since 2016 (GAWSIS), however there is a strong ambition to be reestablished.
 
@@ -59,6 +59,8 @@ Attendance: Jörg Klausen (JK), Kaisa Lakkala (KL), Gao Chen (GC), Wenche Aas (W
 
  JK: perhaps add something on topic 4. Specifying the ambitions for the 
  next period. Actionable items. We need to work on this. Interoperability. Metadata repository where data can be found and managed.
+
+**Action: SM will discuss the issue of re-establishing the metadata exchange between NDACC and GAWSIS. This has stopped to work with the re-launch of GAWSIS in 2016, which has led to completely outdated metadata in GAWSIS.**
 
 ## 3. Topic hierarchy for WIS 2.0
 
