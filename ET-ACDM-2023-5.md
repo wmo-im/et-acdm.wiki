@@ -44,11 +44,11 @@ Attendance: Jörg Klausen (JK), Kaisa Lakkala (KL), Gao Chen (GC), Wenche Aas (W
 
 ## 2. Updates from Secretariat:
 
- SM will attend NDACC meeting in September, **enquiry about GAW-NDACC relationship**:
+ SM will attend NDACC meeting in September, **enquiry about GAW-NDACC formal relationship**:
 
  Miscellaneous discussion: 
 
- JK: relationship not ideal since 2016 (GAWSIS), however there is a strong ambition to be reestablished.
+ JK: metadata linkage NDACC-GAWSIS broken since 2016, however there is a strong ambition to be reestablished.
 
  Issues: How to implement principles of single source of data (Architecture).
  
@@ -64,14 +64,14 @@ Attendance: Jörg Klausen (JK), Kaisa Lakkala (KL), Gao Chen (GC), Wenche Aas (W
 
 ## 3. Topic hierarchy for WIS 2.0
 
-JK: TK needs a consolidated feedback from this team. Task team in NWP proposing on their own topic hierarchy, also for hydrology. WIS 2.0 in pilot phase until end of the year.
+JK: TK needs a consolidated feedback from this team. Task team in NWP proposing their own topic hierarchy, also for hydrology. WIS 2.0 in pilot phase until end of the year.
 Need to lock down an iteration, we need to make the first move. 
 
 JK: who is deciding about the hierarchy?
 
-TK: ET-Metadata and TT- on WIS metadata managed by TK. ET would make a proposal, the TT would review it and look at the other properties from other communities, consistency.
+TK: ET-Metadata and TT-WISMD managed by TK. ET-ACDM would make a proposal, the TT would review it and look at the other properties from other communities, consistency.
 
-JK: have you seen other proposal?
+JK: have you seen other proposals?
 
 TK: NWP: https://github.com/wmo-im/tt-nwpmd
 For the most part they are different.
@@ -80,24 +80,22 @@ WA: in Total Atmospheric Deposition we don’t really observe! So observation/ae
 
 Group edited the page: [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy)
 
-Proposal to be adopted by ET-ACDM-6:  https://github.com/wmo-im/et-acdm/issues/20#issuecomment-1701160085
+### Two options proposed for the WIS 2.0 topic hierarchy:
 
-## Two options proposed for the WIS 2.0 topic hierarchy:
-
-* -greenhouse gases
-* -aerosol
-* -reactive gases
-* -precipitation chemistry
-* -ozone and UV radiation
+* greenhouse gases
+* aerosol
+* reactive gases
+* precipitation chemistry
+* ozone and UV radiation
 
 Or:
 
-* -atmospheric constituents or, alternatively:
-   * -gases
-   * -aerosol particles and clouds
-* -vertical exchange of surface flux densities
-* -energy flux densities to/from surface
-* -atmospheric processes and kinetics
+* atmospheric constituents or, alternatively:
+   * gases
+   * aerosol particles and clouds
+* vertical exchange of surface flux densities
+* energy flux densities to/from surface
+* atmospheric processes and kinetics
 
 GC: OH Reactivity 1/s would have a problem in both sides. And how about photolytic coefficients?
 O3 + hv =>O(1D) + O2
@@ -110,11 +108,21 @@ TK: level 8 atmospheric composition and level 9 gases, aerosols and clouds
 
 WA: Too much hierarchy with observations that are not available.
 
-**Actions: refine this for the ET-ACDM-6**
+**Actions: Review and comment [draft Proposal](https://github.com/wmo-im/et-acdm/issues/20#issuecomment-1701160085)**
 
-* **JK: in between meetings draft to be reviewed and comments to be filed and end the discussion before the next meeting.**
 
-## Reminders
+## 6. Next meeting:
+
+2 October 12-13:30 UTC, or 10 October 12-13:30 UTC, or 1 Nov 11-12:30 UTC, or 2 Nov 12:30 UTC
+
+Action SM: new Doodle poll to be sent for new dates.
+
+
+
+
+
+
+# Backlog
 
 ## 4.	Work Plan for 2023 in support of current GAW IP 
 
@@ -127,13 +135,4 @@ Achievements and Specific action items: (https://github.com/wmo-im/et-acdm/wiki/
 https://copdess.org/enabling-fair-data-project/
 
 https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness
-
-      
-
-## 6. Next meeting:
-
- The 12th October subject to be changed, new Doodle poll to be sent for new dates.
-
-
-
 
