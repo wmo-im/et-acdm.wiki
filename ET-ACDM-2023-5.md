@@ -113,9 +113,7 @@ WA: Too much hierarchy with observations that are not available.
 
 ## 6. Next meeting:
 
-2 October 12-13:30 UTC, or 10 October 12-13:30 UTC, or 1 Nov 11-12:30 UTC, or 2 Nov 12:30 UTC
-
-Action SM: new Doodle poll to be sent for new dates.
+**10 October 12-13:30 UTC**
 
 
 
