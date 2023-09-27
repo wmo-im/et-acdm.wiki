@@ -20,6 +20,7 @@ blah|blah|blah
 observations for the primary GAW variables.
 Achievements so far:
    - SHADOZ Network: Latest version of ozone profile data is already open access (no passwords needed).  Comprehensive metadata provided within each data file.
+   - EUBREWNET: Automatic submission of total ozone level 2.0 data to WOUDC. Each file includes comprehensive metadata.
    - ...
 
 Actions foreseen for 2023:
@@ -75,7 +76,7 @@ WDCA / WDCRG | Extension of existing RT data service | This service is presently
 
 **A-DM-7.** Develop data submission and data use procedures with the inclusion of uncertainties with the GAW data products, making it possible to select and use data in accordance to the criteria set out by the RRR process.
 Achievements so far:
-   - ...
+   - EUBREWNET: Total ozone data in EUBREWNET files already includes standard deviation and analysis of uncertainties.
    - ...
 
 Actions foreseen for 2023:
@@ -88,6 +89,7 @@ blah|blah|blah
 recognition of the data contributors in scientific analyses and reports and it will also allow for better monitoring of the actual data use.
 Achievements so far:
    - SHADOZ Network: Created DOIs for whole V06 ozonesonde/radiosonde profile dataset as well as V01 uncertainties for each profile. 
+   - EUBREWNET: EUBREWNET is a beta tester for DOI and landing pages in EVDC -> Granularity and one DOI for Station and Product (O3, UV, AOD).
    - ...
 
 Actions foreseen for 2023:
