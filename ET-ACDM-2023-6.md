@@ -22,6 +22,7 @@
     - https://copdess.org/enabling-fair-data-project/
     - https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness (jkl, 10')
 
-1.      Other businesses and next meeting (16 Nov at 12 UTC)
+
+1.    Other businesses and next meeting (16 Nov at 12 UTC)
 
  
