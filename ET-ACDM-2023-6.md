@@ -1,12 +1,14 @@
 ## Draft Agenda
-1.	Approval of agenda and minutes of [ET-ACDM 2023-5](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-5) meetings. 
+1.	Approval of agenda and minutes of [ET-ACDM 2023-5](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-5) meetings. (jkl, 5')
 
 1.	GAW updates from Secretariat (SM, 5')
 
-1.  Modus operandi of ET-ACDM (10')
+1.  Modus operandi of ET-ACDM (jkl, 5')
     - establish agenda of meeting, meeting format
     - minutes
     - How can we make the most of the meeting time?  
+
+1.   WIS2-WIGOS-OSCAR/Surface - Current developments affecting ACDM (jkl, 15')
 
 1.	Finish discussion of [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy) (20')
         
