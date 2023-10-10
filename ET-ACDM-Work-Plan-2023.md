@@ -12,7 +12,7 @@ Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
 ET-ACDM|Finalize GAW-specific requirements for OSCAR/Surface NextGen|Specific GAW requirements for the next generation OSCAR/Surface will be handed over to ET-WT and the project team at MeteoSwiss.
-WDCGG|Integrating metadata into GAWSIS | Observational information on GHGs has been collected by WDCGG and the tool to register them in GAWSIS is almost complete. 
+WDCGG|Integrating metadata into GAWSIS | Observational information on GHGs has been collected by WDCGG and the tool to register them in GAWSIS is almost complete. The tool will be operational after coordination with GAWSIS technical staff on some pending issues.
 ET-ACDM|GAW data search tool|explore a practical approach and the feasibility of developing a data search tool which search data across data centres
 blah|blah|blah 
 
