@@ -84,6 +84,7 @@ Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
 WDCA / WDCRG | Uncertainties supported | Uncertainties are supported per dataset. Systematic and statistical uncertainties supported. Data providers are encouraged to report uncertainties by including them in data reporting templates.
+WDCGG | Adding uncertainty information to observed data | Data uncertainty information will be added to each observed data. Short-term and long-term uncertainty information will be added to the data column and an item for scale transfer uncertainty will be added in the header information. We will wait for the next GAW Measurement Guide to be published before moving to implementation. 
 blah|blah|blah
 
 **A-DM-8.** Continue to make best efforts towards programwide adoption of digital object identifiers (doi) for GAW datasets to facilitate proper
@@ -98,4 +99,5 @@ Data center|Action/task #|Description
 --|--|--
 WDCA / WDCRG | DOIs on all archived datasets being rolled out | DOIs with associated landing pages are being defined for all archived datasets in several granularities: 1) per submsission; 2) per version of whole dataset; 3) all versions of dataset by one specific instrument at station.
 SHADOZ Network | DOIs for each station V06 dataset being rolled out | DOIs have been created for each SHADOZ station (14 in total) for the latest V06 recommended whole (time period) dataset with associated landing pages. Final checks are in progress before final rollout to data users.
+WDCGG | Dissemination of DOIs | The assignment of DOIs to the dataset has been completed. WDCGG will continue to promote its dissemination and use. 
 blah|blah|blah
