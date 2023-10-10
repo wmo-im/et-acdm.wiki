@@ -1,3 +1,14 @@
+## Participants
+- Jörg Klausen
+- Sergi Moreno
+- ...
+
+excused:
+- Kjetil Torseth
+- Markus Fiebig
+- Alex Vermeulen
+
+
 ## Draft Agenda
 1.	Approval of agenda and minutes of [ET-ACDM 2023-5](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-5) meetings. (jkl, 5')
 
