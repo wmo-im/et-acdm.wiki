@@ -39,6 +39,8 @@ excused:
     - https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness 
 
 
-1.    Other businesses and next meeting (16 Nov at 12 UTC) (5')
+1.    Other businesses and next meeting 
+    - 16 Nov 1200-1330 UTC
+    - 19 Dec 1200-1300 UTC
 
  
