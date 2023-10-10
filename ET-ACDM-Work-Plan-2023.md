@@ -27,6 +27,7 @@ Actions foreseen for 2023:
 Data center|Action/task #|Description
 --|--|--
 SHADOZ Network | Make Latest data and uncertainties available on WOUDC | Deliver V06 data and V01 uncertainties to WOUDC for all for 14 stations.  
+WDCGG | Coordination of views on open access to observational data | On the current WDCGG website, users have unrestricted access to metadata and quick-look graphs, but user registration (log in) is required only when users download “data files”. We receive data from contributors on condition that we provide them with download information. To make data downloads open access, we need to hear the contributors' intentions; we will conduct a survey in September. 
 blah|blah|blah
 
 **A-DM-3.** Harmonize GAW data management activities with the WIGOS framework, in particular with regards to metadata documentation.
