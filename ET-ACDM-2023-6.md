@@ -33,9 +33,9 @@ excused:
 
 Slides from WIS 2.0 progress presented:
 
-         -WIS 2.0 will use WIGOS metadata representation, OSCAR will be the metadata repository. Topics would need to be define for subscription: 
-          application, variable, etc...
-         -Still not tested for atmospheric composition, focus on NRT data. 
+-WIS 2.0 will use WIGOS metadata representation, OSCAR will be the metadata repository. Topics would need to be define for subscription: application, variable, etc...
+
+-Still not tested for atmospheric composition, focus on NRT data. 
 
 1.	Finish discussion of [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy) (20')
         
