@@ -18,6 +18,7 @@ excused:
 1.	Agenda and minutes of [ET-ACDM 2023-5](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-5) meeting approved.
 
 1.	GAW updates from Secretariat: 
+
         Secretariat supporting Judd in adding GALION stations to GAWSIS (WIGOS station identifier required) and liaising with US NWS to facilitate NASA's Automated Surface Observing Systems network data to follow GAW requirements. 
 
 1.  Modus operandi of ET-ACDM (jkl, 5')
