@@ -19,7 +19,7 @@ excused:
 
 1.	GAW updates from Secretariat: 
 
-        Secretariat supporting Judd in adding GALION stations to GAWSIS (WIGOS station identifier required) and liaising with US NWS to facilitate NASA's Automated Surface Observing Systems network data to follow GAW requirements. 
+Secretariat supporting Judd in adding GALION stations to GAWSIS (WIGOS station identifier required) and liaising with US NWS to facilitate NASA's Automated Surface Observing Systems network data to follow GAW requirements. 
 
 1.  Modus operandi of ET-ACDM (jkl, 5')
     - establish agenda of meeting, meeting format
