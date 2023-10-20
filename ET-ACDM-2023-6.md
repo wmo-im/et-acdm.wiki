@@ -33,7 +33,7 @@ excused:
 
 Slides from WIS 2.0 progress presented:
 
--WIS 2.0 will use WIGOS metadata representation, OSCAR will be the metadata repository. Topics would need to be define for subscription: application, variable, etc...
+-WIS 2.0 will use WIGOS metadata representation, OSCAR will be the metadata repository. Topics would define a scope (application, variable, etc...) needed for subscription/publishing. 
 
 -Still not tested for atmospheric composition, focus on NRT data. 
 
