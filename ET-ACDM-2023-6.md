@@ -20,7 +20,9 @@ excused:
 1.	GAW updates from Secretariat: 
 
 -Secretariat supporting Judd in adding GALION stations to GAWSIS (WIGOS station identifier required) and liaising with US NWS to facilitate NASA's Automated Surface Observing Systems (celiometers) network data to follow GAW requirements.
+
 -New ET-ACDM members pending approval by SSC EPAC: Debra, Jeannette and Kaisa.
+
 -Head of GAW position advertised: https://erecruit.wmo.int/public/hrd-cl-vac-view.asp?jobinfo_uid_c=39041&vaclng=en
   
 
@@ -76,7 +78,7 @@ https://vimeo.com/510346334
     - 16 Nov 1200-1330 UTC
     - 19 Dec 1200-1300 UTC
 
-## Notes
+
 
 
  
