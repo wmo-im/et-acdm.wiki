@@ -17,6 +17,7 @@ excused:
 
 1.	Agenda and minutes of [ET-ACDM 2023-5](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-5) meeting approved.
 
+
 2.	GAW updates from Secretariat: 
 
 -Secretariat supporting Judd in adding GALION stations to GAWSIS (WIGOS station identifier required) and liaising with US NWS to facilitate NASA's Automated Surface Observing Systems (celiometers) network data to follow GAW requirements.
@@ -24,12 +25,14 @@ excused:
 -New ET-ACDM members pending approval by SSC EPAC: Debra, Jeannette and Kaisa.
 
 -Head of GAW position advertised: https://erecruit.wmo.int/public/hrd-cl-vac-view.asp?jobinfo_uid_c=39041&vaclng=en
+
   
 
 3.     Modus operandi of ET-ACDM 
     - establish agenda of meeting, meeting format
     - minutes
     - How can we make the most of the meeting time?  
+
 
 4.     WIS2-WIGOS-OSCAR/Surface - Current developments affecting ACDM 
 
@@ -42,6 +45,7 @@ Slides from WIS 2.0 progress presented:
 -Still not tested for atmospheric composition, focus on NRT data. 
 
 -Discussion about what is WIS 2.0 going to provide to the subscribers: metadata: https://wmo-im.github.io/wcmp2/ via MQTT; large data sets need to be made them available on your own server: via machine actionable links.
+
 
 
 
@@ -65,6 +69,7 @@ https://vimeo.com/510346334
     - [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
 
     -	Tour de table with the specific individual plans for the year.
+
 
 ### postponed
     
