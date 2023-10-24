@@ -29,9 +29,10 @@ excused:
   
 
 ## 3. Modus operandi of ET-ACDM 
-  - establish agenda of meeting, meeting format
-  - minutes
-  - How can we make the most of the meeting time? 
+ 
+- establish agenda of meeting, meeting format
+- minutes
+- How can we make the most of the meeting time? 
  
 
 
