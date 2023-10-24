@@ -33,7 +33,10 @@ excused:
 - establish agenda of meeting, meeting format
 - minutes
 - How can we make the most of the meeting time? 
- 
+
+**Action: Agenda for the meetings should be ready one week in advance, all the members of the group are encouraged to participate**
+
+Possibility of creating Task Teams for specific topics, like WIS 2.0 hierarchy 
 
 
 ## 4. WIS2-WIGOS-OSCAR/Surface - Current developments affecting ACDM 
@@ -58,9 +61,9 @@ Slides from WIS 2.0 progress presented:
 
 -Sara from the Secretariat GAW/modelling invited to engage in the discussion of the topic hierarchy, that would give voice to data users. **Action: Sergi to share topic hierarchy proposal with Sara**
 
--Operational centres should review the topic hierarchy because the WDC usually don't do reanalysis and prediction/warnings. Invitation for them to engage too: Action: ICAP community to be consulted.
+-Operational centres should review the topic hierarchy because the WDC usually don't do reanalysis and prediction/warnings. Invitation for them to engage too: **Action: ICAP community to be consulted**.
 
--WIS 2.0 topic hierarchy not decided yet, further discussions needed. Within the ET-ACDM it still not clear the mechanism of WIS 2.0, hence the topic hierarchy is also difficult to understand. **Action: Power Point with a clear example of how WIS 2.0 works from the user perspective: someone searching for something and subscribing to** 
+-WIS 2.0 topic hierarchy not decided yet, further discussions needed. Within the ET-ACDM it still not clear the way WIS 2.0 works, hence the topic hierarchy is also difficult to understand. **Action: Tom to prepare a Power Point with a clear example of how WIS 2.0 works from the user perspective: someone searching for something and subscribing to** 
 
 https://vimeo.com/510346334 
 
@@ -71,6 +74,8 @@ https://vimeo.com/510346334
 - [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
 
 -Tour de table with the specific individual plans for the year.
+
+-Updates from SHADOZ, however other urgent topics have taken a lot of time. 
 
 
 
