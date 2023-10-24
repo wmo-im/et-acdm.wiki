@@ -28,14 +28,14 @@ excused:
 
   
 
-3.       Modus operandi of ET-ACDM 
+3. Modus operandi of ET-ACDM 
     - establish agenda of meeting, meeting format
     - minutes
     - How can we make the most of the meeting time? 
  
 
 
-4.       WIS2-WIGOS-OSCAR/Surface - Current developments affecting ACDM 
+4. WIS2-WIGOS-OSCAR/Surface - Current developments affecting ACDM 
 
 Slides from WIS 2.0 progress presented:
 
