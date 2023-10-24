@@ -18,7 +18,7 @@ excused:
 ## 1.	Agenda and minutes of [ET-ACDM 2023-5](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-5) meeting approved.
 
 
-##2.	GAW updates from Secretariat: 
+## 2.	GAW updates from Secretariat: 
 
 -Secretariat supporting Judd in adding GALION stations to GAWSIS (WIGOS station identifier required) and liaising with US NWS to facilitate NASA's Automated Surface Observing Systems (celiometers) network data to follow GAW requirements.
 
@@ -28,14 +28,14 @@ excused:
 
   
 
-##3. Modus operandi of ET-ACDM 
+## 3. Modus operandi of ET-ACDM 
     - establish agenda of meeting, meeting format
     - minutes
     - How can we make the most of the meeting time? 
  
 
 
-##4. WIS2-WIGOS-OSCAR/Surface - Current developments affecting ACDM 
+## 4. WIS2-WIGOS-OSCAR/Surface - Current developments affecting ACDM 
 
 Slides from WIS 2.0 progress presented:
 
@@ -51,7 +51,7 @@ Slides from WIS 2.0 progress presented:
 
 
 
-##5.	 Finish discussion of [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy) 
+## 5.	 Finish discussion of [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy) 
         
 - Review the **Action: Review and comment [draft Proposal](https://github.com/wmo-im/et-acdm/issues/20#issuecomment-1701160085)**
 
@@ -65,7 +65,7 @@ https://vimeo.com/510346334
 
 
 
-##6.	  Work Plan for 2023 in support of current GAW IP (20')
+## 6.	  Work Plan for 2023 in support of current GAW IP (20')
 
     - [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
 
@@ -75,12 +75,12 @@ https://vimeo.com/510346334
 
 ### postponed
     
-##7.	  Follow-up on F.A.I.R.ness of GAW-related data infrastructure (MF, 30')
+## 7.	  Follow-up on F.A.I.R.ness of GAW-related data infrastructure (MF, 30')
     - Self-assessment of ET-ACDM members and observers
     - https://copdess.org/enabling-fair-data-project/
     - https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness 
 
-##8.       Other businesses and next meeting 
+## 8.       Other businesses and next meeting 
     - 16 Nov 1200-1330 UTC
     - 19 Dec 1200-1300 UTC
 
