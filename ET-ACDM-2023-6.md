@@ -24,7 +24,7 @@ excused:
 -Head of GAW position advertised: https://erecruit.wmo.int/public/hrd-cl-vac-view.asp?jobinfo_uid_c=39041&vaclng=en
   
 
-1.  Modus operandi of ET-ACDM (jkl, 5')
+1.  Modus operandi of ET-ACDM 
     - establish agenda of meeting, meeting format
     - minutes
     - How can we make the most of the meeting time?  
@@ -35,12 +35,29 @@ Slides from WIS 2.0 progress presented:
 
 -WIS 2.0 will use WIGOS metadata representation, OSCAR will be the metadata repository. Topics would define a scope (application, variable, etc...) needed for subscription/publishing. 
 
+-Data users can look for information in OSCAR and/or subscribe to a topic.
+
 -Still not tested for atmospheric composition, focus on NRT data. 
 
-1.	Finish discussion of [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy) (20')
+-Discussion about what is WIS 2.0 going to provide to the subscribers: metadata: https://wmo-im.github.io/wcmp2/ via MQTT; large data sets need to be made them available on your own server: via machine actionable links.
+
+
+
+
+1.	Finish discussion of [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy) 
         
       - Review the **Action: Review and comment [draft Proposal](https://github.com/wmo-im/et-acdm/issues/20#issuecomment-1701160085)**
- 
+
+-Sara from the Secretariat GAW/modelling invited to engage in the discussion of the topic hierarchy, that would give voice to data users. **Action: Sergi to share topic hierarchy proposal with Sara**
+
+-Operational centres should review the topic hierarchy because the WDC usually don't do reanalysis and prediction/warnings. Invitation for them to engage too: Action: ICAP community to be consulted.
+
+-WIS 2.0 topic hierarchy not decided yet, further discussions needed. Within the ET-ACDM it still not clear the mechanism of WIS 2.0, hence the topic hierarchy is also difficult to understand. **Action: Power Point with a clear example of how WIS 2.0 works from the user perspective: someone searching for something and subscribing to** 
+
+https://vimeo.com/510346334 
+
+
+
 1.	Work Plan for 2023 in support of current GAW IP (20')
 
     - [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
