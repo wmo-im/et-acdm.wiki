@@ -69,7 +69,7 @@ https://vimeo.com/510346334
 
 
 
-## 6.	  Work Plan for 2023 in support of current GAW IP (20')
+## 6.	  Work Plan for 2023 in support of current GAW IP 
 
 - [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
 
@@ -81,7 +81,7 @@ https://vimeo.com/510346334
 
 ### postponed
     
-## 7.	  Follow-up on F.A.I.R.ness of GAW-related data infrastructure (MF, 30')
+## 7.	  Follow-up on F.A.I.R.ness of GAW-related data infrastructure 
 - Self-assessment of ET-ACDM members and observers
 - https://copdess.org/enabling-fair-data-project/
 - https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness 
