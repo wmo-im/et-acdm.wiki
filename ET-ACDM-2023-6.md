@@ -26,12 +26,12 @@ excused:
 -Head of GAW position advertised: https://erecruit.wmo.int/public/hrd-cl-vac-view.asp?jobinfo_uid_c=39041&vaclng=en
   
 
-3.  Modus operandi of ET-ACDM 
+3.     Modus operandi of ET-ACDM 
     - establish agenda of meeting, meeting format
     - minutes
     - How can we make the most of the meeting time?  
 
-4.   WIS2-WIGOS-OSCAR/Surface - Current developments affecting ACDM 
+4.     WIS2-WIGOS-OSCAR/Surface - Current developments affecting ACDM 
 
 Slides from WIS 2.0 progress presented:
 
@@ -60,7 +60,7 @@ https://vimeo.com/510346334
 
 
 
-6.	Work Plan for 2023 in support of current GAW IP (20')
+6.	 Work Plan for 2023 in support of current GAW IP (20')
 
     - [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
 
@@ -68,7 +68,7 @@ https://vimeo.com/510346334
 
 ### postponed
     
-7.	Follow-up on F.A.I.R.ness of GAW-related data infrastructure (MF, 30')
+7.	 Follow-up on F.A.I.R.ness of GAW-related data infrastructure (MF, 30')
     - Self-assessment of ET-ACDM members and observers
     - https://copdess.org/enabling-fair-data-project/
     - https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness 
