@@ -16,8 +16,8 @@ Telecon
 1.      Metadata update in GAWSIS/OSCAR. After recent issues by GALION to update the metadata in GAWSIS, it would be good to ask the team for similar
         issues and also if there are practical examples of how to do it. Option to create a specific Task Team.(10') 
 
-1.	Updates on [topic hierarchy for WIS2] Link shared with the applications/modeling community(https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy) (20')
-1.	Work Plan for 2023 in support of current GAW IP (40')
+1.	Updates on [topic hierarchy for WIS2] Link shared with the applications/modeling community(https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy) (30')
+1.	Work Plan for 2023 in support of current GAW IP (15')
 
     - [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
 
@@ -25,10 +25,10 @@ Telecon
 
     Discussion postponed to next meeting.
 
-1.	Follow-up on F.A.I.R.ness of GAW-related data infrastructure (MF, 20')
+1.	Follow-up on F.A.I.R.ness of GAW-related data infrastructure (MF, 15')
     - Self-assessment of ET-ACDM members and observers
     - https://copdess.org/enabling-fair-data-project/
-    - https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness (jkl, 10')
+    - https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness 
 
     Discussion postponed to next meeting.
 
