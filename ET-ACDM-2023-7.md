@@ -30,4 +30,4 @@ Telecon
     Discussion postponed to next meeting.
 
 1.	Next meetings and other business (10')
-    - 2023-10-12 14-15:30 UTC
+    - 2023-12-19 12-13:30 UTC
