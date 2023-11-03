@@ -14,7 +14,7 @@ Telecon
 1.	GAW updates from Secretariat (SM, 5')
 
 1.      Metadata update in GAWSIS/OSCAR. After recent issues by GALION to update the metadata in GAWSIS, it would be good to ask the team for similar
- issues and also if there are practical examples of how to do it. Option to create a specific Task Team.(10') 
+        issues and also if there are practical examples of how to do it. Option to create a specific Task Team.(10') 
 1.	Finish discussion of [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy) (80')
 1.	Work Plan for 2023 in support of current GAW IP (40')
 
