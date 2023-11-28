@@ -12,6 +12,7 @@ excused:
 - Kjetil Torseth
 - Markus Fiebig
 - Alex Vermeulen
+- Tom Kralidis
 
 
 
@@ -20,11 +21,11 @@ excused:
 
 ## 2.	GAW updates from Secretariat: 
 
--Secretariat supporting Judd in adding GALION stations to GAWSIS (WIGOS station identifier required) and liaising with US NWS to facilitate NASA's Automated Surface Observing Systems (celiometers) network data to follow GAW requirements.
+- Secretariat supporting Judd in adding GALION stations to GAWSIS (WIGOS station identifier required) and liaising with US NWS to facilitate NASA's Automated Surface Observing Systems (celiometers) network data to follow GAW requirements.
 
--New ET-ACDM members pending approval by SSC EPAC: Debra, Jeannette and Kaisa.
+- New ET-ACDM members pending approval by SSC EPAC: Debra, Jeannette and Kaisa.
 
--Head of GAW position advertised: https://erecruit.wmo.int/public/hrd-cl-vac-view.asp?jobinfo_uid_c=39041&vaclng=en
+- Head of GAW position advertised: https://erecruit.wmo.int/public/hrd-cl-vac-view.asp?jobinfo_uid_c=39041&vaclng=en
 
   
 
@@ -34,7 +35,7 @@ excused:
 - minutes
 - How can we make the most of the meeting time? 
 
-**Action: Agenda for the meetings should be ready one week in advance, all the members of the group are encouraged to participate**
+**Action: Agenda for the meetings should be ready one week in advance, all the members of the group are encouraged to contribute to development of agenda**
 
 Possibility of creating Task Teams for specific topics, like WIS 2.0 hierarchy 
 
@@ -43,13 +44,13 @@ Possibility of creating Task Teams for specific topics, like WIS 2.0 hierarchy
 
 Slides from WIS 2.0 progress presented:
 
--WIS 2.0 will use WIGOS metadata representation, OSCAR will be the metadata repository. Topics would define a scope (application, variable, etc...) needed for subscription/publishing. 
+- WIS 2.0 will use WIGOS metadata representation, OSCAR will be the metadata repository. Topics would define a scope (application, variable, etc...) needed for subscription/publishing. 
 
--Data users can look for information in OSCAR and/or subscribe to a topic.
+- Data users can look for information in OSCAR and/or subscribe to a topic.
 
--Still not tested for atmospheric composition, focus on NRT data. 
+- Still not tested for atmospheric composition, focus on NRT data. 
 
--Discussion about what is WIS 2.0 going to provide to the subscribers: metadata: https://wmo-im.github.io/wcmp2/ via MQTT; large data sets need to be made them available on your own server: via machine actionable links.
+- Discussion about what is WIS 2.0 going to provide to the subscribers: metadata: https://wmo-im.github.io/wcmp2/ via MQTT; large data sets need to be made them available on your own server: via machine actionable links.
 
 
 
@@ -59,27 +60,27 @@ Slides from WIS 2.0 progress presented:
         
 - Review the **Action: Review and comment [draft Proposal](https://github.com/wmo-im/et-acdm/issues/20#issuecomment-1701160085)**
 
--Sara from the Secretariat GAW/modelling invited to engage in the discussion of the topic hierarchy, that would give voice to data users. **Action: Sergi to share topic hierarchy proposal with Sara**
+- Sara Basart from the Secretariat GAW/modeling invited to engage in the discussion of the topic hierarchy, that would give voice to data users. **Action: Sergi to share topic hierarchy proposal with Sara**
 
--Operational centres should review the topic hierarchy because the WDC usually don't do reanalysis and prediction/warnings. Invitation for them to engage too: **Action: ICAP community to be consulted**.
+- Operational centres should review the topic hierarchy because the WDC usually don't do reanalysis and prediction/warnings. Invitation for them to engage too: **Action: ICAP community to be consulted**.
 
--WIS 2.0 topic hierarchy not decided yet, further discussions needed. Within the ET-ACDM it still not clear the way WIS 2.0 works, hence the topic hierarchy is also difficult to understand. **Action: Tom to prepare a Power Point with a clear example of how WIS 2.0 works from the user perspective: someone searching for something and subscribing to** 
+- WIS 2.0 topic hierarchy not decided yet, further discussions needed. Within the ET-ACDM it still not clear the way WIS 2.0 works, hence the topic hierarchy is also difficult to understand. **Action: Tom to prepare a Power Point with a clear example of how WIS 2.0 works from the user perspective: someone searching for something and subscribing to** 
 
 https://vimeo.com/510346334 
 
+
+### postponed
 
 
 ## 6.	  Work Plan for 2023 in support of current GAW IP 
 
 - [Achievements and Specific action items](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-Work-Plan-2023): Assign responsible rapporteurs
 
--Tour de table with the specific individual plans for the year.
+- Tour de table with the specific individual plans for the year.
 
--Updates from SHADOZ, however other urgent topics have taken a lot of time. 
+- Updates from SHADOZ, however other urgent topics have taken a lot of time. 
 
 
-
-### postponed
     
 ## 7.	  Follow-up on F.A.I.R.ness of GAW-related data infrastructure 
 - Self-assessment of ET-ACDM members and observers
@@ -87,7 +88,7 @@ https://vimeo.com/510346334
 - https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness 
 
 ## 8.       Other businesses and next meeting 
-- 16 Nov 1200-1330 UTC
+- 16 Nov 1200-1330 UTC (canceled)
 - 19 Dec 1200-1300 UTC
 
 
