@@ -19,9 +19,9 @@ Telecon
     - https://copdess.org/enabling-fair-data-project/
     - https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness 
 1. Work Plan for 2024 in support of current GAW IP (10' each: WDCA, WDCRG, WDCGG, WOUDC, GALION, NDACC, SHADOZ, ...(please announce beforehand))
-       - 1 slide on achievements 2023
-       - 1 slide on specific plans 2024
-       - 1 slide on expectations for ET-ACDM
+    - 1 slide on achievements 2023
+    - 1 slide on specific plans 2024
+    - 1 slide on expectations for ET-ACDM
 1. Next meetings and other business (10')
     - Wednesday 2024-01-17 12-13:30 UTC
 
