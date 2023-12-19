@@ -27,6 +27,6 @@ Telecon
 
     ### Topics to be covered in January
     1. Metadata update in GAWSIS/OSCAR (30') 
-   - After recent issues by GALION to update the metadata in GAWSIS, take stock on progress and also if there are practical examples of how to do it. 
+   - Take stock on progress of various data centers and also if there are practical examples of how to do it. 
    - Option to create a specific Task Team. 
 
