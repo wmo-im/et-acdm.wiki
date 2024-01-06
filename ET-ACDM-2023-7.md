@@ -36,7 +36,7 @@ Telecon
 
 Agenda approved.
 
-1. GAW updates from Secretariat (SM, 5')
+2. GAW updates from Secretariat 
 
 Interviews for new Head of GAW held.
 
@@ -46,7 +46,7 @@ Intercomparison on O3 Brewer analysers in South America planned for Q1 2024.
 
 Discussions with Secretariat staff linked to SC-IMT and MeteoSwiss about the problems to update metadata in GAWSIS by GAW Contributing Networks.
 
-1. Updates on [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy) (5')
+3. Updates on [topic hierarchy for WIS2](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-input-for-development-of-WIS2-topic-hierarchy) 
    - Link shared with the applications/modelling community
     - Discussion held with forecasters in aerosols and Sand and Dust Storms Group about what would be the implications adopting WIS 2.0, at the moment exist a large number of variables (+100) and different application areas which seems to be suggested by forecasters and modellers.
      - Suggestions:
@@ -54,7 +54,7 @@ Discussions with Secretariat staff linked to SC-IMT and MeteoSwiss about the pro
      - WIGOS and WIS2.0 should use the same vocabulary. 
      -WIS 2.0 would be set it up initially and then test it in operational procedures, there will be time to update it based on user experience
 
-1. Follow-up on F.A.I.R.ness of GAW-related data infrastructure (MF, 30')
+4. Follow-up on F.A.I.R.ness of GAW-related data infrastructure 
     - Self-assessment of ET-ACDM members and observers
     - https://copdess.org/enabling-fair-data-project/
     - https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness 
