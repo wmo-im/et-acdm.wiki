@@ -106,13 +106,13 @@ Conclusions:
 •	Check different technologies used by each institution and try to converge on a limited number of technologies and implement them
 •	Assessment of the fips received could be done taking the fips links
 
-****Action: Create a community label: WMO GAW Data Centres and Contributing Networks 
+**Action: Create a community label: WMO GAW Data Centres and Contributing Networks** 
 
 https://www.go-fair.org/implementation-networks/how-to-join/
 
-****Action: those who haven’t filled the questionnaire to do it
+**Action: those who haven’t filled the questionnaire to do it**
 
-****Action: Prepare a slide with 2023 achievements and plans for 2024
+**Action: Prepare a slide with 2023 achievements and plans for 2024**
 
 EUBREWNET issue: Need guidance about the raw data storage.
 
