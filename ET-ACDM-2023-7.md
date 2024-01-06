@@ -102,9 +102,12 @@ General feeling among US/NASA members:
 Conclusions:
 
 •	Questionnaire showed what is needed to become FAIR.
-•	Evaluation required to find out what FAIRness pays off to the institution
-•	Check different technologies used by each institution and try to converge on a limited number of technologies and implement them
-•	Assessment of the fips received could be done taking the fips links
+
+•	Evaluation required to find out what FAIRness pays off to the institution.
+
+•	Check different technologies used by each institution and try to converge on a limited number of technologies and implement them.
+
+•	Assessment of the fips received could be done taking the fips links.
 
 **Action: Create a community label: WMO GAW Data Centres and Contributing Networks** 
 
