@@ -63,23 +63,34 @@ Several members for the group participated in the survey:
 ICOS: 
 
 •	open data policy allows access to ontology and metadata using SPARQL
+
 •	 persistent identifiers for all the data included raw one, 
+
 •	everything set up for machine to machine, 
+
 •	1 or 2 times per year final quality control data releases (data level 2). 
+
 
 MeteoSwiss: 
 
 •	metadata portal only, not data.
+
 •	Ideas on how interoperable is with OSCAR/Surface app? 
+
 •	Persistent identifiers for main product: station report
+
 •	License linked to the use of the portal
+
 •	Difficult to follow many of the standards listed, how can these be standards if they are so many? Suggestions:
+
 o	common approaches could be found out when merging research infrastructures, then the number of standards can be reduced
+
 o	Purpose of the questionnaire: awareness, converge to common standard in order not to have multiple approaches
+
 
 EUBREWNET:
 
-•	Only section about identifiers of meta and metadata completed, further progress in January 24
+•	Only section about identifiersand metadata completed, further progress in January 24
 
 SHADOZ: 
 
@@ -88,7 +99,9 @@ SHADOZ:
 MPLNET: 
 
 •	Difficulties filling the questionnaire due to NASA structure where data centres manage data and to the lack of awareness of the FAIR principles.
-•	Suggestion to offload data management from MPLNET management because of the workload linked to data management.
+
+•	Suggestion to offload data management from MPLNET management because of the large amount of workload linked to data management
+.
 
 NDACC:
 
@@ -97,6 +110,7 @@ NDACC:
 General feeling among US/NASA members: 
 
 •	Data management requires resources which are not available at the moment. NASA management struggling to understand those requirements and failing to resource the data management FAIRness adaptation. 
+
 •	NASA data centres designed for field campaign or satellite data not for serving a network like SHADOZ, MPLNET or NDACC.
 
 Conclusions:
