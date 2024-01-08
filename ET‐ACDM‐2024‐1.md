@@ -17,6 +17,10 @@ Telecon
    - 1 slide on specific plans 2024
    - 1 slide on expectations for ET-ACDM
 
+[MPLNET/GALION](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EeBrQjImqbJGo7yEgXqibtQB86AOyCntLmxMNS2t7smJfQ?e=PRWKHn)
+
+[SHADOZ](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EUgumzVW65lFtebdv75XB4oBLRmQrFxiTfGHnE2EI4vO7w?e=xw8IcT)
+
 1. Next meetings and other business (10')
     - X-day 2024-02-yy 12-13:30 UTC
 
