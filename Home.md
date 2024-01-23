@@ -2,6 +2,7 @@ Welcome to the WMO Expert Team on Atmospheric Composition Data Management (forme
 
 - [WIGOS metadata guidelines for data providers](wigos-metadata-guidelines-for-data-providers)
 - [Acronyms](Acronyms)
-- [Workplans](https://github.com/wmo-cop/et-wdc/wiki/Workplans)
+
 - [Achievements](https://github.com/wmo-im/et-acdm/wiki/Achievements)
-- [Actions GAW IP 2024-2027]()
+- [Workplans](https://github.com/wmo-cop/et-wdc/wiki/Workplans)
+- [Actions for GAW IP 2024-2027]()
