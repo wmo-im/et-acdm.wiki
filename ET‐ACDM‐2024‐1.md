@@ -1,6 +1,6 @@
 ## Date and Time
 
-xx January 2024 12:00-13:30 UTC (13:00-14:30 Geneva time)
+23 January 2024 12:00-13:30 UTC (13:00-14:30 Geneva time)
 
 ***
 
