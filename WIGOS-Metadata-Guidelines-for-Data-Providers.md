@@ -16,7 +16,7 @@ This document first provides a general introduction to metadata including the fo
 ## Metadata basics: XML, XSD, UML, templates
 
 ## The WIGOS metadata standard
-Published as [WMO No. 11922](https://library.wmo.int/doc_num.php?explnum_id=10109)
+Published as [WMO No. 1192](https://library.wmo.int/doc_num.php?explnum_id=10109)
 Information on the normative WIGOS Metadata Representation (WMDR) is found at [schemas.wmo.int/wmdr](schemas.wmo.int/wmdr) and documents referenced there.
 
 ## Information flow between GAWSIS-OSCAR/Surface and the various data centres supporting GAW
