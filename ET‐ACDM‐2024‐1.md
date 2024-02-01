@@ -19,7 +19,7 @@ Telecon
 * [New Head of GAW appointed](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/Ea_J7415RShKsiqPLeD7q-4BbbAClDIn6A2_1yf8gerrLA?e=p84SWh)
 * G3W appointed new Director: Gianpaolo Balsamo. G3W implementation plan will be shared for comments, then will be sent to INFCOM-3 by mid April.
  
-1. Work Plan for 2024 in support of current GAW IP 
+3. Work Plan for 2024 in support of current GAW IP 
    - 1 slide on achievements 2023
    - 1 slide on specific plans 2024
    - 1 slide on expectations for ET-ACDM
@@ -27,7 +27,9 @@ Telecon
 [MPLNET/GALION](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EeBrQjImqbJGo7yEgXqibtQB86AOyCntLmxMNS2t7smJfQ?e=PRWKHn)
 
 Actions items can remain the same as in the past if they are still relevant.
+
 Third slide from Judd's presentation can be kept as a blueprint for the rest of the Team.
+
 WMDR2.0 codes are very useful to describe LIDAR data.
 
 [SHADOZ](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EUgumzVW65lFtebdv75XB4oBLRmQrFxiTfGHnE2EI4vO7w?e=xw8IcT)
