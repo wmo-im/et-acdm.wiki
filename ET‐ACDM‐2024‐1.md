@@ -34,6 +34,10 @@ WMDR2.0 codes are very useful to describe LIDAR data.
 
 [SHADOZ](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EUgumzVW65lFtebdv75XB4oBLRmQrFxiTfGHnE2EI4vO7w?e=xw8IcT)
 
+Suggestion to have a Teams meeting to set up new stations in GAWSIS/OSCAR.
+
+Concerns about Fip wizard: MEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE
+
 1. Next meetings and other business (10')
     - X-day 2024-02-yy 12-13:30 UTC
 
