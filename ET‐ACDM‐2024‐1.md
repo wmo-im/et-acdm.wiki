@@ -4,6 +4,8 @@
 
 ***
 
+Attendance: Gao Chen, Judd Welton, Debra Kollonige, Jörg Klausen, Kaisa Lakkala, Teruo Kawasaki, Jeannette Wild, Ryan Stauffer, Alex Vermeulen,
+
 ## Venue
 Telecon
 
