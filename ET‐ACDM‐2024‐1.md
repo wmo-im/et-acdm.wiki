@@ -36,7 +36,7 @@ WMDR2.0 codes are very useful to describe LIDAR data.
 
 Suggestion to have a Teams meeting to set up new stations in GAWSIS/OSCAR.
 
-Concerns about Fip wizard: MEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE
+Concerns about Fip wizard: Go Fair initiative not responding. 
 
 1. Next meetings and other business (10')
     - X-day 2024-02-yy 12-13:30 UTC
