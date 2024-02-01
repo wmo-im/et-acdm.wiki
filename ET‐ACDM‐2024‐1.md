@@ -4,7 +4,7 @@
 
 ***
 
-Attendance: Gao Chen, Judd Welton, Debra Kollonige, Jörg Klausen, Kaisa Lakkala, Teruo Kawasaki, Jeannette Wild, Ryan Stauffer, Alex Vermeulen,
+Attendance: Gao Chen, Judd Welton, Debra Kollonige, Jörg Klausen, Kaisa Lakkala, Teruo Kawasaki, Jeannette Wild, Ryan Stauffer, Alex Vermeulen, Sato Keiichi, Sergi Moreno
 
 ## Venue
 Telecon
@@ -12,8 +12,11 @@ Telecon
 ***
 
 ## Draft Agenda
-1. Approval of agenda and minutes of [ET-ACDM 2023-6](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-6) meetings (5')
+1. Approval of agenda and minutes of [ET-ACDM 2023-6](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2023-6) meetings 
 1. GAW updates from Secretariat (SM, 5')
+
+* [New WMO Executive Management appointed](https://wmo.int/news/media-centre/wmo-appoints-new-executive-management-members)
+* [New Head of GAW appointed](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/Ea_J7415RShKsiqPLeD7q-4BbbAClDIn6A2_1yf8gerrLA?e=p84SWh)
 1. Work Plan for 2024 in support of current GAW IP (10' each: WDCA, WDCRG, WDCGG, WOUDC, GALION, NDACC, SHADOZ, ...(please announce beforehand))
    - 1 slide on achievements 2023
    - 1 slide on specific plans 2024
