@@ -42,7 +42,11 @@ Concerns about Fip wizard: Go Fair initiative not responding.
 
 Suggestion to have a dedicated discussion about the raw data protocol, Kaisa volunteered as moderator.
 
-Concerns about the relationship of EUBREWNET with GAW, unclear if it is a contributing network.
+Concerns about the relationship of EUBREWNET with GAW: it is not a contributing network but a data processing network, suggestion to become a QA/SAC for total ozone column. E-profile experience similar issues to those of EUBREWNET. 
+
+In EUBREWNET DOIs assigned to a specific dataset not to a station.
+
+
 
 
 1. Next meetings and other business (10')
