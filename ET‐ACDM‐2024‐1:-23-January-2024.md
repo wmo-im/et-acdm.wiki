@@ -70,6 +70,8 @@ Concern raised about DOI, they have a cost: is there a WMO DOI support?
 
 [WDCGG](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EQbRt3bUx6VEk5IvW6k4YLMBLJ3qw094zmx5sy7pc2o8aA?e=qfrJSC)
 
+[WDCA_WDCRG](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/ERx9n4QznGVFuPoqW51yKxgBrSvECgcaCyyFvb8xmJqCMA?e=Lwl9fP)
+
 
  AOB:
 
