@@ -69,11 +69,19 @@ Concern raised about DOI, they have a cost: is there a WMO DOI support?
 [WDCGG](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EQbRt3bUx6VEk5IvW6k4YLMBLJ3qw094zmx5sy7pc2o8aA?e=qfrJSC)
 
 
-  
+ AOB:
+
+Suggestion to study different templates like GEOMS. How to incorporate WIGOS codes into those templates.
 
 
 
-1. Next meetings and other business (10')
-    - X-day 2024-02-yy 12-13:30 UTC
+1. Next meetings 
+    -  2024-03-20 12-13:30 UTC
 
-    ### Topics to be covered
+    ### Topics to be covered:
+
+* Level zero data
+
+* Status of EUBREWNET and E-Profile
+
+* GEOMS and standardisation of metadata
