@@ -40,6 +40,9 @@ Concerns about Fip wizard: Go Fair initiative not responding.
 
 [EUBREWNET](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/ESHYaK5NSPFLmJFTI4AKaG8BhRBm9fwuIOXoj9io0B-9yA?e=IydFOq)
 
+Suggestion to have a dedicated discussion about the raw data protocol, Kaisa volunteered as moderator.
+
+Concerns about the relationship of EUBREWNET with GAW, unclear if it is a contributing network.
 
 
 1. Next meetings and other business (10')
