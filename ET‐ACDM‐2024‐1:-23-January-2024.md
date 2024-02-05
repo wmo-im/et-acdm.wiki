@@ -38,6 +38,10 @@ Suggestion to have a Teams meeting to set up new stations in GAWSIS/OSCAR.
 
 Concerns about Fip wizard: Go Fair initiative not responding. 
 
+[EUBREWNET] (https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/ESHYaK5NSPFLmJFTI4AKaG8BhRBm9fwuIOXoj9io0B-9yA?e=IydFOq)
+
+
+
 1. Next meetings and other business (10')
     - X-day 2024-02-yy 12-13:30 UTC
 
