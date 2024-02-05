@@ -42,10 +42,34 @@ Concerns about Fip wizard: Go Fair initiative not responding.
 
 Suggestion to have a dedicated discussion about the raw data protocol, Kaisa volunteered as moderator.
 
-Concerns about the relationship of EUBREWNET with GAW: it is not a contributing network but a data processing network, suggestion to become a QA/SAC for total ozone column. E-profile experience similar issues to those of EUBREWNET. 
+Concerns about the relationship of EUBREWNET with GAW: it is not a contributing network but a data processing network. E-profile experience similar issues to those of EUBREWNET. 
+
+Suggestion to start a discussion within the Secretariat about the function of data processing networks in the GAW Programme: 
+
+1) QA/SAC for total ozone column. 
+
+2) Data processing centre/network. 
 
 In EUBREWNET DOIs assigned to a specific dataset not to a station.
 
+[NDACC](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EfT_RneKAplEkiXluIsQQDUBMaVepUVf9IrpxzK0cSWXFw?e=WkoH86)
+
+Similarly to EUBREWNET, NDACC creates DOI for datasets. New data wouldn't require a new DOI, only if the data is reprocessed.
+
+Issues on how to operate with OSCAR/GAWSIS raised, suggestion to look for support in: https://oscar.wmo.int/surface/#/links
+
+Concerns about the support provided by the link not applicable to use the API. 
+
+**Action: to look for support in the link provided and raise any concern. Jörg and MetoSwiss would be able to address the concerns**
+
+[EANET] waiting for the slides...
+
+Concern raised about DOI, they have a cost: is there a WMO DOI support?
+
+[WDCGG](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EQbRt3bUx6VEk5IvW6k4YLMBLJ3qw094zmx5sy7pc2o8aA?e=qfrJSC)
+
+
+  
 
 
 
