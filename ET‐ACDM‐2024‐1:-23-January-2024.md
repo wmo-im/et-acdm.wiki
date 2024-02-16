@@ -80,7 +80,7 @@ Suggestion to study different templates like GEOMS. How to incorporate WIGOS cod
 
 
 1. Next meetings 
-    -  2024-03-20 12-13:30 UTC
+    -  2024-03-12 12-13:30 UTC
 
     ### Topics to be covered:
 
