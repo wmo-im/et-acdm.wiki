@@ -6,3 +6,5 @@ Welcome to the WMO Expert Team on Atmospheric Composition Data Management (forme
 - [Achievements](https://github.com/wmo-im/et-acdm/wiki/Achievements)
 - [Workplans](https://github.com/wmo-cop/et-wdc/wiki/Workplans)
 - [Actions for GAW IP 2024-2027]()
+
+- [CC-BY-4.0 licence for data hosted by GAW WDCs](https://github.com/wmo-im/et-acdm/wiki/CC-BY-4.0-as-licence-for-GAW-data-hosted-by-GAW-WDCs)
