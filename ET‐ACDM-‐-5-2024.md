@@ -21,11 +21,11 @@ telecon
 
 ### 2. GAW updates from Secretariat (Sergi, 5')
 
-### 3. WIS 2.0 topic hierarchy (15')
+### 3. WIS 2.0 topic hierarchy (20')
 
 https://github.com/wmo-im/et-acdm/issues/20
 
-### 4. Open issues in github (all, 20')
+### 4. Open issues in github (all, 25')
 * https://github.com/wmo-im/et-acdm/issues/23
 * https://github.com/wmo-im/et-acdm/issues/20
 * https://github.com/wmo-im/et-acdm/issues/16
