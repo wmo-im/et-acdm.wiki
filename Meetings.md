@@ -1,4 +1,5 @@
 # 2024
+* [ET-ACDM 2024-5: 13 August 2024] (https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-%E2%80%90-5-2024)
 * [ET-ACDM 2024-4: 18 June 2024](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2024)
 * [ET-ACDM 2024-3: 2 May 2024](https://github.com/wmo-im/et-acdm/wiki/ET-ACDM-2024%E2%80%903:-2%E2%80%90May%E2%80%902024) 
 * [ET-ACDM 2024-2: 12 March 2024](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM%E2%80%902024%E2%80%902:-12-March-2024)
