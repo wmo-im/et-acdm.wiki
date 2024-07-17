@@ -26,7 +26,7 @@ telecon
 
 ### 1. Approval of last minutes (5')
 
-
+https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2024
 
 ### 2. GAW updates from Secretariat (Sergi, 5')
 
