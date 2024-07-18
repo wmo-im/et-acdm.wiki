@@ -30,8 +30,12 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 
 ### 2. GAW updates from Secretariat (Sergi, 5')
 
+### 3. WIS 2.0 topic hierarchy (Anna Milan, 10')
 
-### 3. Open issues in github (all, 40')
+ET-ACDM has reached a consensus about the topic hierarchy, now data sets to be shared in WIS 2.0 needs to be defined.
+
+
+### 3. Open issues in github (all, 30')
 * https://github.com/wmo-im/et-acdm/issues/23
 * https://github.com/wmo-im/et-acdm/issues/20
 * https://github.com/wmo-im/et-acdm/issues/16
