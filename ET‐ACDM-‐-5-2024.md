@@ -53,6 +53,6 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 
 ### 5. WIS 2.0 topic hierarchy (Anna Milan, 20')
 
-ET-ACDM has reached a consensus about the topic hierarchy, now data sets to be shared in WIS 2.0 needs to be defined.
+ET-ACDM has reached a consensus about the topic hierarchy, now data sets to be shared in WIS 2.0 need to be defined.
 
 ### 6. AOB, next meeting (10')
