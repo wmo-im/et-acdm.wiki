@@ -63,4 +63,4 @@ https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fevdc.esa.int%2
 Password: O3sonde!
 
 
-### 6. AOB, next meeting (Possible 12 September) (10')
+### 6. AOB, topics for the next meeting (Suggested date: 12 September) (10')
