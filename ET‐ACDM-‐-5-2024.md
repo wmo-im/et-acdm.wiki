@@ -31,7 +31,7 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 ### 2. GAW updates from Secretariat (Sergi, 5')
 
 
-### 3. Open issues in github (all, 30')
+### 3. Open issues in github (all, 60')
 * https://github.com/wmo-im/et-acdm/issues/23
 * https://github.com/wmo-im/et-acdm/issues/20
 * https://github.com/wmo-im/et-acdm/issues/16
@@ -47,12 +47,9 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 * https://github.com/wmo-im/et-acdm/issues/3
 * https://github.com/wmo-im/et-acdm/issues/2
 
-### 4. GEOMS interoperability (all, 20')
+### 4. Follow up on GEOMS interoperability (all, 10')
 
 [Presentation from Ann Mari Fjaeraa](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EQOx9NAd6GtHjvr9_tXaU_0Bs6rIe7zsKhrQJpbJoXZJ5Q?e=b8i8nf).
 
-### 5. WIS 2.0 topic hierarchy (Anna Milan, 20')
 
-ET-ACDM has reached a consensus about the topic hierarchy, now data sets to be shared in WIS 2.0 need to be defined.
-
-### 6. AOB, next meeting (10')
+### 6. AOB, next meeting (Possible 12 September) (10')
