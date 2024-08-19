@@ -13,11 +13,13 @@ Markus Fiebig, Jörg Klausen, Kjetil Torseth, Debra Kollonige, Judd Welton, Tom 
 
 ## Provisional agenda
 
-### 1. Approval of last minutes (5')
+### 1. Approval of last minutes 
 
 https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2024
 
-### 2. GAW updates from Secretariat (Sergi, 5')
+### 2. GAW updates from Secretariat 
+
+
 
 
 ### 3. Open issues in github (all, 60')
