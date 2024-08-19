@@ -19,7 +19,26 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 
 ### 2. GAW updates from Secretariat 
 
+* Secretariat is comparing information in GAWSIS with uploaded data in WDC to get the real picture of the GAW stations status, currently focused on ozone and aerosols.
 
+* Updates in WIGOS metadata representation implemented in OSCAR/GAWSIS: MeteoSwiss provided a list of entries that need to be amended in OSCAR/GAWSIS, these changes need to be communicated to the stations and then they should decide to apply the changes themselves or ask MeteoSwiss to do it. 
+
+* Trainings on measurement of GHG (RA-II & V) and Air Pollution Prediction (RA-I) planned at the beginning of October.
+
+* GGMT meeting report from 2024 will include a section about data management, including reporting uncertainty to WDCGG and data products like ObsPack.
+
+
+### 3. Oksana briefing about Global Greenhouse Gas Watch (G3W)
+
+* G3W will be managed by an Advisory Group co-chaired by Research Board and INFCOM. There were three dedicated Task Teams, one of them on data management and data architecture. That group will be chaired by Laurence Rouil and will be sitting under INFCOM Standing Committee on Information Management and Technology.
+
+* The final deliverable of that team would be the architecture for international data exchange for operational appplication.
+  
+
+ 
+
+
+ 
 
 
 ### 3. Open issues in github (all, 60')
