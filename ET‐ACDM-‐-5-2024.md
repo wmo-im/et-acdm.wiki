@@ -34,10 +34,29 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 
 * The final deliverable of that team would be the architecture for international data exchange for operational appplication.
   
+## ToR under construction for the G3W TT on data: 
 
- 
+* Identify current practices in data echange, data management and data policies within the modelling community,
+
+* Collect information on different measurement platform within the observational tasks of the IP, that are required to support G3W implementation, document used data collection and exchange protocols and related data policies, 
+
+Establish needs and requirements for international data exchange and long-term archiving within all elements of G3W (observations, prior information and modelling components), 
 
 
+
+Collect information on different sources of prior information required for the implementation of G3W, document available data collections and exchange protocols and related data policies, 
+
+Catalogue and evaluate the set of metadata that is being used withing the evaluated measurement platforms and establish their compatibility with WMO mete data standards, 
+
+Support development of the standardized approaches and protocols regarding data collections at the measurement platform working with relevant networks and partners, feed this information to SC-IMT to assist with the development of standardization of the first-mile data collection from observing platforms,  
+
+Establish topical hierarchy for observational and modelling data within GHG domain and provide this input to updated WIS 2.0 domain description, 
+
+Develop guidance on the standardized metadata for GHG data exchange; 
+
+Develop data architecture for the G3W, 
+
+Report on the activities of the group to SC-IMT and AG-G3W 
  
 
 
