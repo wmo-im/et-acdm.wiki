@@ -49,6 +49,16 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 * Develop architecture for global data sharing (this includes data producers, data format,...) for the G3W, 
 
 * Report on the activities of the group to SC-IMT and AG-G3W 
+
+## Q&A
+
+* What would be the role of ET-ACDM?
+
+  ET-ACDM could support with the specificities related to atmospheric composition domain: QA/QC, procedures to operate in WIS 2.0, interface of the data exchange with the instrument. It is important to not duplicate efforts in GAW/G3W. We need to make sure ET-ACDM is aware of the work in G3W and pursue compatibility until some extend, because data users are not going to be the same for research or operations.
+
+* Suggestion to establish a formal link ET-ACDM-G3W TT on data  
+
+   
  
 
 
