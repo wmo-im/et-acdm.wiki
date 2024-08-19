@@ -30,7 +30,7 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 
 ### 3. Oksana briefing about Global Greenhouse Gas Watch (G3W)
 
-* G3W will be managed by an Advisory Group co-chaired by Research Board and INFCOM. There were three dedicated Task Teams, one of them on data management and data architecture. That group will be chaired by Laurence Rouil and will be sitting under INFCOM Standing Committee on Information Management and Technology.
+* G3W will be managed by an Advisory Group (AG-G3W) co-chaired by Research Board and INFCOM. There were three dedicated Task Teams, one of them on data management and data architecture. That group will be chaired by Laurence Rouil and will be sitting under INFCOM Standing Committee on Information Management and Technology.
 
 * The final deliverable of that team would be the architecture for international data exchange for operational appplication.
   
@@ -38,25 +38,17 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 
 * Identify current practices in data echange, data management and data policies within the modelling community,
 
-* Collect information on different measurement platform within the observational tasks of the IP, that are required to support G3W implementation, document used data collection and exchange protocols and related data policies, 
+* Collect information on the types of prior information required for the implementation of G3W,
 
-Establish needs and requirements for international data exchange and long-term archiving within all elements of G3W (observations, prior information and modelling components), 
+* Identify needs and establish requirements for global data exchange and long-term archiving within all elements of G3W (observations, prior information and modelling components), 
 
+* Collect information on the measurement platforms (i.e. surface-based or space-based observing systems) within the observational tasks of the implementation Plan, that are required to support G3W implementation, document used data collection and exchange protocols and related data policies,
 
+* Contribute to ensure convergence/compatibility/? from existing practices toward a standard WMO compliant  approach,
 
-Collect information on different sources of prior information required for the implementation of G3W, document available data collections and exchange protocols and related data policies, 
+* Develop architecture for global data sharing (this includes data producers, data format,...) for the G3W, 
 
-Catalogue and evaluate the set of metadata that is being used withing the evaluated measurement platforms and establish their compatibility with WMO mete data standards, 
-
-Support development of the standardized approaches and protocols regarding data collections at the measurement platform working with relevant networks and partners, feed this information to SC-IMT to assist with the development of standardization of the first-mile data collection from observing platforms,  
-
-Establish topical hierarchy for observational and modelling data within GHG domain and provide this input to updated WIS 2.0 domain description, 
-
-Develop guidance on the standardized metadata for GHG data exchange; 
-
-Develop data architecture for the G3W, 
-
-Report on the activities of the group to SC-IMT and AG-G3W 
+* Report on the activities of the group to SC-IMT and AG-G3W 
  
 
 
