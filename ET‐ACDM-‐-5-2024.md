@@ -30,13 +30,13 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 
 ### 3. Oksana briefing about Global Greenhouse Gas Watch (G3W)
 
-* G3W will be managed by an Advisory Group (AG-G3W) co-chaired by Research Board and INFCOM. There were three dedicated Task Teams, one of them on data management and data architecture. That group will be chaired by Laurence Rouil and will be sitting under INFCOM Standing Committee on Information Management and Technology.
+* G3W will be managed by an Advisory Group (AG-G3W) co-chaired by Research Board and INFCOM. There were three dedicated Task Teams, one of them on data management and data architecture. That group will be chaired by Laurence Rouil and will be sitting under INFCOM Standing Committee on Information Management and Technology (SC-IMT).
 
-* The final deliverable of that team would be the architecture for international data exchange for operational appplication.
+* The final deliverable of that team would be the architecture for international data exchange for operational application.
   
 ## ToR under construction for the G3W TT on data: 
 
-* Identify current practices in data echange, data management and data policies within the modelling community,
+* Identify current practices in data exchange, data management and data policies within the modelling community,
 
 * Collect information on the types of prior information required for the implementation of G3W,
 
@@ -64,7 +64,10 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 
 * Opportunity for WDCs to monitor the evolution of data exchange/archiving in the GHG domain (G3W). 
 
-* 
+* Concerns raised about ToRs too centered in the modelling side and how the data requirements are going to be linked with existing protocols, for example NDACC-ECMWF. The idea is that the observation data is shared via WIS 2.0 exchange protocol and modelling centres pull it from there, G3W should aim for compatibility for different workflows.
+
+*  
+
 
    
  
