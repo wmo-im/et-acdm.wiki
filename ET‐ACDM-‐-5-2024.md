@@ -34,7 +34,7 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 
 * The final deliverable of that team would be the architecture for international data exchange for operational application.
   
-## ToR under construction for the G3W TT on data: 
+## Draft of ToR for the G3W TT on data: 
 
 * Identify current practices in data exchange, data management and data policies within the modelling community,
 
