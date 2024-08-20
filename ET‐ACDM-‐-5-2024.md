@@ -67,15 +67,20 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 * Concerns raised about ToRs too centered in the modelling side and how the data requirements are going to be linked with existing protocols, for example NDACC-ECMWF. The idea is that the observation data is shared via WIS 2.0 exchange protocol and modelling centres pull it from there, G3W should aim for compatibility for different workflows.
 
 *  WDC should support the G3W architecture taking into account the new user requirements driven by operational needs. However, until now ET-ACDM and WDCs have not received the mandate to support that architecture.
-
-
-   
  
 
+### 3. Open issues in github 
 
-### 3. Open issues in github (all, 60')
 * https://github.com/wmo-im/et-acdm/issues/23
+
+Agreement to keep it open. Possible lead: Kaisa Lakkala
+ 
 * https://github.com/wmo-im/et-acdm/issues/20
+
+Agreement to keep it open. Lead: Tom Kralidis
+The topic hierarchy agreed by the Team needs to be tested by WDC. 
+Suggestion to start a new issue with the last version of the topic hierarchy for clarification.
+  
 * https://github.com/wmo-im/et-acdm/issues/16
 * https://github.com/wmo-im/et-acdm/issues/15
 * https://github.com/wmo-im/et-acdm/issues/14
