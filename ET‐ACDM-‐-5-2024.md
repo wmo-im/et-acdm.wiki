@@ -66,7 +66,7 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 
 * Concerns raised about ToRs too centered in the modelling side and how the data requirements are going to be linked with existing protocols, for example NDACC-ECMWF. The idea is that the observation data is shared via WIS 2.0 exchange protocol and modelling centres pull it from there, G3W should aim for compatibility for different workflows.
 
-*  
+*  WDC should support the G3W architecture taking into account the new user requirements driven by operational needs. However, until now ET-ACDM and WDCs have not received the mandate to support that architecture.
 
 
    
