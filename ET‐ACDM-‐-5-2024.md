@@ -80,8 +80,11 @@ Agreement to keep it open. Possible lead: Kaisa Lakkala
 Agreement to keep it open. Lead: Tom Kralidis
 The topic hierarchy agreed by the Team needs to be tested by WDC. 
 Suggestion to start a new issue with the last version of the topic hierarchy for clarification.
-  
+
 * https://github.com/wmo-im/et-acdm/issues/16
+
+Closed.
+
 * https://github.com/wmo-im/et-acdm/issues/15
 * https://github.com/wmo-im/et-acdm/issues/14
 * https://github.com/wmo-im/et-acdm/issues/13
