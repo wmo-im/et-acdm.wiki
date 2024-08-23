@@ -86,7 +86,13 @@ Suggestion to start a new issue with the last version of the topic hierarchy for
 Closed.
 
 * https://github.com/wmo-im/et-acdm/issues/15
+
+Too generic, closed.
+
 * https://github.com/wmo-im/et-acdm/issues/14
+
+OAI PMH instance is up and running. Closed.
+
 * https://github.com/wmo-im/et-acdm/issues/13
 * https://github.com/wmo-im/et-acdm/issues/12
 * https://github.com/wmo-im/et-acdm/issues/9
