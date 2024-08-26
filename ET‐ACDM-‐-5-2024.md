@@ -109,6 +109,8 @@ Suggestion to advise GAW Programme on how uncertainties can be documented in the
 Issues 6, 7 & 8 closed. Discussion about GEOMS can led to another open issue in the future.
 
 * https://github.com/wmo-im/et-acdm/issues/4
+
+Close by now, it could be opened as a different issue.
 * https://github.com/wmo-im/et-acdm/issues/3
 * https://github.com/wmo-im/et-acdm/issues/2
 
