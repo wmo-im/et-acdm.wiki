@@ -111,10 +111,13 @@ Issues 6, 7 & 8 closed. Discussion about GEOMS can led to another open issue in 
 * https://github.com/wmo-im/et-acdm/issues/4
 
 Close by now, it could be opened as a different issue.
+
 * https://github.com/wmo-im/et-acdm/issues/3
 * https://github.com/wmo-im/et-acdm/issues/2
 
-### 4. Follow up on GEOMS interoperability (all, 10')
+Closed 2 & 3.
+
+### 4. Follow up on GEOMS interoperability 
 
 [Presentation from Ann Mari Fjaeraa](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EQOx9NAd6GtHjvr9_tXaU_0Bs6rIe7zsKhrQJpbJoXZJ5Q?e=b8i8nf).
 
@@ -130,4 +133,4 @@ https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fevdc.esa.int%2
 Password: O3sonde!
 
 
-### 6. AOB, topics for the next meeting (Suggested date: 12 September) (10')
+### 6. AOB, topics for the next meeting 12 September 
