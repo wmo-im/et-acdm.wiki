@@ -73,11 +73,11 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 
 * https://github.com/wmo-im/et-acdm/issues/23
 
-Agreement to keep it open. Possible lead: Kaisa Lakkala
+Agreement to keep it open. Lead: **Kaisa Lakkala**
  
 * https://github.com/wmo-im/et-acdm/issues/20
 
-Agreement to keep it open. Lead: Tom Kralidis
+Agreement to keep it open. Lead: **Tom Kralidis**
 The topic hierarchy agreed by the Team needs to be tested by WDC. 
 Suggestion to start a new issue with the last version of the topic hierarchy for clarification.
 
