@@ -97,7 +97,11 @@ OAI PMH instance is up and running. Closed.
 * https://github.com/wmo-im/et-acdm/issues/12
 
 **Action: Jörg and sergi to review the current status of DOIs implementation within the GAW Programme**
+
 * https://github.com/wmo-im/et-acdm/issues/9
+
+Suggestion to advise GAW Programme on how uncertainties can be documented in the WDC, finding if possible, an interoperable approach.
+
 * https://github.com/wmo-im/et-acdm/issues/8
 * https://github.com/wmo-im/et-acdm/issues/7
 * https://github.com/wmo-im/et-acdm/issues/6
