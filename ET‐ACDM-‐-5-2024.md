@@ -79,7 +79,7 @@ Agreement to keep it open. Lead: **Kaisa Lakkala**
 
 Agreement to keep it open. Lead: **Tom Kralidis**
 The topic hierarchy agreed by the Team needs to be tested by WDC. 
-Suggestion to start a new issue with the last version of the topic hierarchy for clarification.
+Suggestion to start a new issue with the last version of the topic hierarchy for clarification. Closed by now.
 
 * https://github.com/wmo-im/et-acdm/issues/16
 
@@ -101,6 +101,7 @@ OAI PMH instance is up and running. Closed.
 * https://github.com/wmo-im/et-acdm/issues/9
 
 Suggestion to advise GAW Programme on how uncertainties can be documented in the WDC, finding if possible, an interoperable approach.
+Gao suggested as a lead.
 
 * https://github.com/wmo-im/et-acdm/issues/8
 * https://github.com/wmo-im/et-acdm/issues/7
