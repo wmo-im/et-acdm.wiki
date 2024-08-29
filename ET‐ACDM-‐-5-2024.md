@@ -30,7 +30,7 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%904:-18-June-2
 
 ### 3. Oksana briefing about Global Greenhouse Gas Watch (G3W)
 
-* G3W will be managed by an Advisory Group (AG-G3W) co-chaired by Research Board and INFCOM. There were three dedicated Task Teams, one of them on data management and data architecture. That group will be chaired by Laurence Rouil and will be sitting under INFCOM Standing Committee on Information Management and Technology (SC-IMT).
+* G3W will be managed by an Advisory Group (AG-G3W) co-chaired by Research Board (Greg Carmichael) and INFCOM (Vincent-Henri). There were three dedicated Task Teams, one of them on data management and data architecture. That group will be chaired by Laurence Rouil and will be sitting under INFCOM Standing Committee on Information Management and Technology (SC-IMT).
 
 * The final deliverable of that team would be the architecture for international data exchange for operational application.
   
