@@ -29,9 +29,7 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-%E2%80%90-5-2024
 ### 2. GAW updates from Secretariat (Sergi, 5')
 
 
-### 3. TDB
-
-### 4. Follow up on GEOMS interoperability (all, 10')
+### 3. Follow up on GEOMS interoperability (all, 10')
 
 [Presentation from Ann Mari Fjaeraa](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EQOx9NAd6GtHjvr9_tXaU_0Bs6rIe7zsKhrQJpbJoXZJ5Q?e=b8i8nf).
 
