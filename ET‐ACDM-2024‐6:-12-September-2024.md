@@ -22,9 +22,9 @@ telecon
 
 ## Provisional agenda
 
-### 1. Approval of last minutes (5')
+### 1. Approval of minutes from previous meeting (5')
 
-https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-%E2%80%90-5-2024
+[Minutes ET-ACDM-2024-5](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-%E2%80%90-5-2024)
 
 ### 2. GAW updates from Secretariat (Sergi, 5')
 
