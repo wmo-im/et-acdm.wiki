@@ -94,9 +94,11 @@ Too generic, closed.
 OAI PMH instance is up and running. Closed.
 
 * https://github.com/wmo-im/et-acdm/issues/13
+Issue closed
+
 * https://github.com/wmo-im/et-acdm/issues/12
 
-**Action: Jörg and Sergi to review issues and follow up with DCs**
+**Sergi** to review issue and follow up with DCs who have not responded yet.
 
 * https://github.com/wmo-im/et-acdm/issues/9
 
