@@ -35,6 +35,7 @@ telecon
 
 TAV – Table Attribute Value file: https://wmoomm-my.sharepoint.com/:x:/g/personal/smoreno_wmo_int/Ec1_QPZ8hLZNriOvVAzzLzIB-nbhcbB-NcRVaTfNzTvBUw?e=ZY0qQ1
 
+[GEOMS-TE-SONDE-002.csv](https://git.nilu.no/geoms/templates/-/blob/master/GEOMS-TE-SONDE-002.csv?ref_type=heads)
 https://wmoomm-my.sharepoint.com/:u:/g/personal/smoreno_wmo_int/EYp6ay1GlltHmgoZsqO7P08B_eEM7XhX4dLpp8fOX0N6dA?e=mEXyra
 
 
