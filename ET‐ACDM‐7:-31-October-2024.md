@@ -24,7 +24,7 @@ telecon
 
 ### 1. Approval of minutes from previous meeting (5')
 
-[Minutes ET-ACDM-2024-5](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM%E2%80%902024%E2%80%905)
+[ET-ACDM 2024-6: 12 September 2024](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM%E2%80%902024%E2%80%906:-12%E2%80%90September%E2%80%902024)
 
 ### 2. GAW updates from Secretariat (Sergi, 5')
 
