@@ -33,7 +33,7 @@ telecon
 
 Assessed status of GAW stations.
 
-What, how and when the information is exchanged WDCs<=>WDQMS (WIGOS Data Quality Monitoring System)
+What, how and when the information is exchanged WDCs<=>WDQMS (WIGOS Data Quality Monitoring System)?
 
  
 ### 4. Follow up with the open issues (all, 10')
