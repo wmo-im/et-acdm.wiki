@@ -37,6 +37,8 @@ What, how and when the information is exchanged WDCs<=>WDQMS (WIGOS Data Quality
 
 ### 4. Finalising WIS 2.0 topic hierarchy (all, 30')
 
+Each domain to identify data sets to be tested in WIS 2.0
+https://github.com/wmo-im/et-acdm/issues/24
  
 ### 4. Follow up with the open issues (all, 10')
 
