@@ -52,61 +52,62 @@ Open question:
 
 **GEOMS is running for a while and could be a model for ozone data, is ET-ACDM going to endorse GEOMS?**
 
-From WOUDC:
+* From WOUDC:
 
-GEOMS is the format while Data Center Interoperability (DCIO) deals with interactions and technical exchanges.
+  GEOMS is the format while Data Center Interoperability (DCIO) deals with interactions and technical exchanges.
  
-So far, the SAG O3 and UV has not endorsed GEOMS, so that should be the first step: 1-SAG support, 2-WDC support for input, 3-WDC support for output.
+  So far, the SAG O3 and UV has not endorsed GEOMS, so that should be the first step: 1-SAG support, 2-WDC support for input, 3-WDC support for output.
 
-It would need a bit of work on managing outputs of existing data in extended CSV format.
+  It would need a bit of work on managing outputs of existing data in extended CSV format.
 
-From NASA Larc:
+* From NASA Larc:
 
-At campaigns with multiple instruments GEOMS format limits one file per instrument. It would be possible to combine some of these files, but not all. This means the user would need to combine files and that could be an issue.
+  At campaigns with multiple instruments GEOMS format limits one file per instrument. It would be possible to combine some of these files, but not all. 
+  This means the user would need to combine files and that could be an issue.
 
-Vocabulary issues exist but still can be mapped.
+  Vocabulary issues exist but still can be mapped.
 
-From WDCA/WDCRG/ACTRIS:
+* From WDCA/WDCRG/ACTRIS:
 
-No issues with multiple instruments in one file because that would not abide provenance requirements.
+  No issues with multiple instruments in one file because that would not abide provenance requirements.
 
-GEOMS works well for the purpose it was created, however GEOMS presents some limitations:
+  GEOMS works well for the purpose it was created, however GEOMS presents some limitations:
 
-1. Urban observations requiring additional metadata elements.
+    1. Urban observations requiring additional metadata elements.
 
-1. Obsolete vocabulary.
+    1. Obsolete vocabulary.
 
-1. GEOMS governed by ESA and GEOMS community.
+    1. GEOMS governed by ESA and GEOMS community.
 
-From GALION:
+* From GALION:
 
-Governance due to small group of people.
+  Governance due to small group of people.
 
-New stations need to be validated in GEOMS.
+  New stations need to be validated in GEOMS.
 
-Vocabulary for instrumentation insufficient and numbering instruments could be an issue.
+  Vocabulary for instrumentation insufficient and numbering instruments could be an issue.
 
-Confusion about mandatory and optional variables. Issue with misunderstanding between variables and attributes.
+  Confusion about mandatory and optional variables. Issue with misunderstanding between variables and attributes.
 
-Control process not clear, this could be a problem when expanding GEOMS to a wider user community.
+  Control process not clear, this could be a problem when expanding GEOMS to a wider user community.
 
-From NDACC:
+* From NDACC:
 
-Concerns about governance, however adding new stations taking less than 24 hours.
+  Concerns about governance, however adding new stations taking less than 24 hours.
 
-Mandatory variables because of uniformity and to force PIs to add error bars.
+  Mandatory variables because of uniformity and to force PIs to add error bars.
 
-NDACC instrument working groups collaborate closely and agree upon the required and optional variables.
+  NDACC instrument working groups collaborate closely and agree upon the required and optional variables.
 
-From SHADOZ: 
+* From SHADOZ: 
 
-GEOMS supported unification of variables, and addition of uncertainty. Data is usually offered in both GEOMS and SHADOZ format.
+  GEOMS supported unification of variables, and addition of uncertainty. Data is usually offered in both GEOMS and SHADOZ format.
 
-Conclusions:
+**Conclusions:**
 
-At the moment there is no quorum in ET-ACDM to endorse GEOMS as an exchange format.
+**At the moment there is no quorum in ET-ACDM to endorse GEOMS as an exchange format.**
 
-GEOMS governance not established, there is a group of people (up to 10) meeting regularly and dealing with current issues, but no formal membership/organigram.
+**GEOMS governance not established, there is a group of people (up to 10) meeting regularly and dealing with current issues, but no formal membership/organigram.**
 
 **Action: Jeannette to contact Ann Mari and enquire for GEOMS ‘Control processes’ and ‘Management Team’.**
 
