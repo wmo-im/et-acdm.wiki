@@ -29,11 +29,13 @@ telecon
 ### 2. GAW updates from Secretariat (Sergi, 5')
 
 
-### 3. Requirements for the new GAWSIS/OSCAR (Timo and all, 30'): 
+### 3. Requirements for the new GAWSIS/OSCAR (Timo and all, 40'): 
 
-Assessed status of GAW stations.
+Assessed status of GAW stations. Part of a possible project GAW-CAMS.
 
 What, how and when the information is exchanged WDCs<=>WDQMS (WIGOS Data Quality Monitoring System)?
+
+### 4. Finalising WIS 2.0 topic hierarchy (all, 20')
 
  
 ### 4. Follow up with the open issues (all, 10')
