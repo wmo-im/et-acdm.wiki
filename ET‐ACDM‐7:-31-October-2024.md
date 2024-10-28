@@ -28,7 +28,7 @@ telecon
 
 ### 2. GAW updates from Secretariat (Sergi, 10')
 
-### 4. Finalising WIS 2.0 topic hierarchy (all, 30')
+### 3. Finalising WIS 2.0 topic hierarchy (all, 30')
 
 Each domain to identify data sets to be tested in WIS 2.0
 https://github.com/wmo-im/et-acdm/issues/24
