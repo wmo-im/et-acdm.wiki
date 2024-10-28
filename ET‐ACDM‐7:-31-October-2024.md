@@ -33,7 +33,7 @@ telecon
 Each domain to identify data sets to be tested in WIS 2.0
 https://github.com/wmo-im/et-acdm/issues/24
  
-### 4. Follow up with the open issues (all, 10')
+### 4. Follow up with other open issues (all, 10')
 
 Following up with the action from last meeting: Identify examples from your domains to test WIS 2.0 topic hierarchy.
 
