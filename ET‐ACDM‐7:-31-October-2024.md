@@ -42,5 +42,5 @@ Following up with the action from last meeting: Identify examples from your doma
 https://github.com/orgs/wmo-im/projects/59
 
 ### 6. AOB, topics for the next meeting (10')
-   - Proposal: 5, 12, or 19 December
+   - 5 December 12-13:00 UTC
 
