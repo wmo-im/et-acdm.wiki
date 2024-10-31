@@ -28,17 +28,19 @@ telecon
 
 ### 2. GAW updates from Secretariat (Sergi, 10')
 
-### 3. Finalising WIS 2.0 topic hierarchy (all, 30')
+### 3. WDCGG Updates (Kawasaki-san, 10')
+
+### 4. Finalising WIS 2.0 topic hierarchy (all, 30')
 
 Each domain to identify data sets to be tested in WIS 2.0
 https://github.com/wmo-im/et-acdm/issues/24
  
-### 4. Follow up with other open issues (all, 10')
+### 5. Follow up with other open issues (all, 10')
 
 Following up with the action from last meeting: Identify examples from your domains to test WIS 2.0 topic hierarchy.
 
 https://github.com/orgs/wmo-im/projects/59
 
-### 5. AOB, topics for the next meeting (10')
+### 6. AOB, topics for the next meeting (10')
    - Proposal: 5, 12, or 19 December
 
