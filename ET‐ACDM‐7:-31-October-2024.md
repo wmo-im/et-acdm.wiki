@@ -20,7 +20,9 @@ Agenda approved.
 [ET-ACDM 2024-6: 12 September 2024](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM%E2%80%902024%E2%80%906:-12%E2%80%90September%E2%80%902024)
 
 **Action: to review the [SG-FIT meeting](https://wmoomm.sharepoint.com/:w:/s/wmocpdb/Ee906Oit4TJNvFgMZKVccoYBSFYtKSuA_vL7bxAsUnt8aQ?e=xtUOyV) highlights**
+
 GAW community could be interested in big data access/processing and required standards for that purpose.
+
 Also, discussions include data proximate compute, to bring user to data instead of user downloading all the data; and analysis ready data, to reduce the accounting that data users have to do.
  
 Minutes adopted.
@@ -29,8 +31,11 @@ Minutes adopted.
 ### 2. GAW updates from Secretariat 
 
 [Training Course on Seamless Prediction of Air Pollution in Africa](https://community.wmo.int/en/meetings/training-course-seamless-prediction-air-pollution-africa)
+
 [Training on greenhouse gases in Bukit Kototabang, Indonesia](https://wmo.int/events/workshop/training-greenhouse-gases-bukit-kototabang-indonesia)
+
  [Minutes EPAC SSC Meeting 01-10-2024.docx](https://wmoomm-my.sharepoint.com/:w:/g/personal/jbourdeu_wmo_int/EbjYUbk-QnlGjQ40aQHREMsBvophevRUPPqJzIpJO6iNKQ?nav=eyJjIjoyODc1MDI1MTl9&xsdata=MDV8MDJ8c21vcmVub0B3bW8uaW50fDBhYjk3NzQ3YzVkODQ2MjQ0ODNlMDhkY2U2ZDIwNjk3fGVhYTZiZTU0NDY4NzQwYzQ5ODI3YzA0NGJkOGU4ZDNjfDB8MHw2Mzg2MzkwMzY5MzUxOTY4NTl8VW5rbm93bnxUV0ZwYkdac2IzZDhleUpXSWpvaU1DNHdMakF3TURBaUxDSlFJam9pVjJsdU16SWlMQ0pCVGlJNklrMWhhV3dpTENKWFZDSTZNbjA9fDB8fHw%3d&sdata=YVZZV2tFVkhNWWpBeDZEdzUrZm5SWVdzRE1MNmVNb3EvQWhoOFlRY3YyOD0%3d)
+
 •	Changes in the Chairperson of different groups.
 •	New group on Capacity Building approved.
 •	GAW SIP 2024-2027 to be published.
