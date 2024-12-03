@@ -90,7 +90,7 @@ On another hand, there are questions about what level zero data should be archiv
 
 Some instruments, like celiometers for E-Profile, pre-process the data so they can’t agree with the level 0 data archiving.
 
-Suggestion to ask SSC EPAC to recommend the storage of level zero data whenever is possible (for example large amount of zero level data could be an issue).
+Suggestion to ask SSC EPAC to recommend the storage of level zero data whenever is possible (for example large amounts of zero level data could be an issue).
 
 Suggestion to ask SSC EPAC/WMO to recommend weather services to prioritise instruments providing level 0 zero data, instead of an instrument ‘product’.
 
