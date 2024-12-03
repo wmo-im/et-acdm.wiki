@@ -37,44 +37,65 @@ Minutes adopted.
  [Minutes EPAC SSC Meeting 01-10-2024.docx](https://wmoomm-my.sharepoint.com/:w:/g/personal/jbourdeu_wmo_int/EbjYUbk-QnlGjQ40aQHREMsBvophevRUPPqJzIpJO6iNKQ?nav=eyJjIjoyODc1MDI1MTl9&xsdata=MDV8MDJ8c21vcmVub0B3bW8uaW50fDBhYjk3NzQ3YzVkODQ2MjQ0ODNlMDhkY2U2ZDIwNjk3fGVhYTZiZTU0NDY4NzQwYzQ5ODI3YzA0NGJkOGU4ZDNjfDB8MHw2Mzg2MzkwMzY5MzUxOTY4NTl8VW5rbm93bnxUV0ZwYkdac2IzZDhleUpXSWpvaU1DNHdMakF3TURBaUxDSlFJam9pVjJsdU16SWlMQ0pCVGlJNklrMWhhV3dpTENKWFZDSTZNbjA9fDB8fHw%3d&sdata=YVZZV2tFVkhNWWpBeDZEdzUrZm5SWVdzRE1MNmVNb3EvQWhoOFlRY3YyOD0%3d)
 
 •	Changes in the Chairperson of different groups.
+
 •	New group on Capacity Building approved.
+
 •	GAW SIP 2024-2027 to be published.
 
 
 ### 3. WDCGG Updates 
 
 Kawasaki-san presented new format to be implemented at WDCGG for the new year.
- Suggestions:
+
+Suggestions:
+
 •	To consider a transition period offering old and new data formats at the same time.
+
 •	To keep old format structure adding additional parts. 
+
 •	Ask SAG GHG for approval.
+
 •	Use a Change Management Plan.
 
 
 ### 4. Finalising WIS 2.0 topic hierarchy (all, 30')
 
 Each domain to identify data sets to be tested in WIS 2.0
+
 https://github.com/wmo-im/et-acdm/issues/24
+
 Q&A:
+
 How deep should we go and how many subtopics should we have?
+
 There must be a balance between a broad topic category, which could require to sort out the information locally, and a too detailed category, which could be a problem when changes are required.
+
 At this stage, it’s preferable to keep the topic hierarchy high and brief, with the possibility of adding new sublevels, than to start with a very detailed hierarchy.
+
 ET-ACDM should collaborate with different SAGs to define the topic hierarchy for each area.
+
 Suggestion for Tom to show a presentation about WIS 2.0: catalogue discovery, evaluation and subscription.
 
  
 ### 5. Follow up with other open issues (all, 10')
 
 [Agree with each GAW SAG on level 0 data #23](https://github.com/wmo-im/et-acdm/issues/23)
+
 Two definitions proposed, one for surface based and the other for satellite based data.
+
 Kaisa to summarise the Team’s comments and prepare a questionnaire for the SAGs.
+
 Jörg urged the Team to think about the definition of the different levels of data, and try to harmonise as much as possible. This would influence the decision of the Members to include those definitions in the WMO Codes Registry. 
 On another hand, there are questions about what level zero data should be archived and where.
+
 Some instruments, like celiometers for E-Profile, pre-process the data so they can’t agree with the level 0 data archiving.
+
 Suggestion to ask SSC EPAC to recommend the storage of level zero data whenever is possible (for example large amount of zero level data could be an issue).
+
 Suggestion to ask SSC EPAC/WMO to recommend weather services to prioritise instruments providing level 0 zero data, instead of an instrument ‘product’.
 
 ### 6. AOB, topics for the next meeting (10')
+
    - 5 December 12-13:00 UTC
 
 
