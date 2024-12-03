@@ -74,7 +74,7 @@ At this stage, it’s preferable to keep the topic hierarchy high and brief, wit
 
 ET-ACDM should collaborate with different SAGs to define the topic hierarchy for each area.
 
-Suggestion for Tom to show a presentation about WIS 2.0: catalogue discovery, evaluation and subscription.
+**Action: Tom to show a presentation about WIS 2.0: catalogue discovery, evaluation and subscription.**
 
  
 ### 5. Follow up with other open issues (all, 10')
@@ -83,7 +83,7 @@ Suggestion for Tom to show a presentation about WIS 2.0: catalogue discovery, ev
 
 Two definitions proposed, one for surface based and the other for satellite based data.
 
-Kaisa to summarise the Team’s comments and prepare a questionnaire for the SAGs.
+**Action: Kaisa to summarise the Team’s comments and prepare a questionnaire for the SAGs.**
 
 Jörg urged the Team to think about the definition of the different levels of data, and try to harmonise as much as possible. This would influence the decision of the Members to include those definitions in the WMO Codes Registry. 
 On another hand, there are questions about what level zero data should be archived and where.
