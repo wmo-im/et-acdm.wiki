@@ -19,7 +19,7 @@ telecon
 ## Participants
 
 
-## Provisional agenda
+## Agenda
 
 ### 1. Approval of minutes from previous meeting (5')
 
@@ -27,9 +27,9 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM%E2%80%907%3A-31-October-2
 
 ### 2. GAW updates from Secretariat (Sergi, 10')
 
-### 3. CAMS25 Updates (TBD, 30')
+### 3. CAMS25 Updates (Paolo Laj, 30')
 
-### 5. Follow up with other open issues (all, 35')
+Briefing about the status of the proposal.
 
 ### 6. AOB, topics for the next meeting (10')
    
