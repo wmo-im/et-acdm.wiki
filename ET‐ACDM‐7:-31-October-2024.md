@@ -85,12 +85,14 @@ Two definitions proposed, one for surface based and the other for satellite base
 
 **Action: Kaisa to summarise the Team’s comments and prepare a questionnaire for the SAGs.**
 
+Roadmap: Circulate the questionnaire through the SAGs. Assess the availability and volume of level 0 data, the requirements for reprocessing and then recommend SSC EPAC to include the storage of level zero data whenever is possible as a requirement.
+
+
 Jörg urged the Team to think about the definition of the different levels of data, and try to harmonise as much as possible. This would influence the decision of the Members to include those definitions in the WMO Codes Registry. 
 On another hand, there are questions about what level zero data should be archived and where.
 
 Some instruments, like celiometers for E-Profile, pre-process the data so they can’t agree with the level 0 data archiving.
 
-Suggestion to ask SSC EPAC to recommend the storage of level zero data whenever is possible (for example large amounts of zero level data could be an issue).
 
 Suggestion to ask SSC EPAC/WMO to recommend weather services to prioritise instruments providing level 0 zero data, instead of an instrument ‘product’.
 
