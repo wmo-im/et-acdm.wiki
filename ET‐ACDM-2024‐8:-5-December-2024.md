@@ -18,7 +18,7 @@ telecon
 
 ## Participants
 
-
+Jörg Klausen, Judd Welton, Markus Fiebig, Gao Chen, Teruo Kawasaki, Teruo Kawasaki, Debra Kollonige, Alex Vermeulen, Paolo Laj, Sergi Moreno  
 
 ## Agenda
 
@@ -28,9 +28,30 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM%E2%80%907%3A-31-October-2
 
 ### 2. GAW updates from Secretariat (Sergi, 10')
 
+Recent joint SAG meeting (SAG TAD, SAG RG, SAG Aerosols + ET Chairs): 
+
+Strategic goals for 2025-2026: 
+* Consolidate the GAW data chain (guidelines, Central facilities, ETs). Suggestion to assess the data quality in the Data Centres.
+* Support GCOS, G3W and Early Warnings for All implementation. 
+* Assessments and scientific publications making sure GAW is acknowledged and those doing observations recognised.
+* Training and capacity development activities enhanced (New ET established).
+* Preparation for GAW Symposium (Possible dates 1-20 March 2026). 
+
+Other issues discussed:
+* Discussion about the interaction between the ETs and SAGs. 
+* Suggestion to clarify the roles of the GCOS and G3W: Simplification of ECVs and new advisory groups for data and modeling in G3W.
+
+Comments by Jörg: Some experts who are relatively new to the GAW Programme are not well-informed about its inner workings, which creates confusion and dilutes its identity. Suggestion to prepare a regular onboarding activity to support the sense of GAW community.
+
 ### 3. CAMS25 Updates (Paolo Laj, 30')
 
-Briefing about the status of the proposal.
+Main objective of the CAMS25 project is to update GAWSIS. The current metadata information is partially updated, and it is difficult to extract information to assess the network status.
+Data submission information will be used to assess the GAW station status.
+Due to the large number of GAW World Data Centres and other DC from Contributing Networks, the idea is to subcontract MeteoSwiss and Barcelona Supercomputing Center (BSC) to achieve the objectives.
+GHOST will harvest information, that information will be contrasted with the actual DCs and will be shown as a station assessed status, similarly to OSCAR Surface assessment process.
+   
+
+
 
 ### 4. AOB, topics for the next meeting (10')
 
