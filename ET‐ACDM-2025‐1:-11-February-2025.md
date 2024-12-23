@@ -1,1 +1,37 @@
 ## Date and Time
+
+Microsoft Teams [Need help?](https://aka.ms/JoinTeamsMeeting?omkt=en-US) 
+[Join the meeting now](https://teams.microsoft.com/l/meetup-join/19%3ameeting_Y2FiYTE0MmYtM2IxYS00ZDdlLTk5M2QtYTMwMmQ4NTMwY2Zj%40thread.v2/0?context=%7b%22Tid%22%3a%22eaa6be54-4687-40c4-9827-c044bd8e8d3c%22%2c%22Oid%22%3a%22fe909e20-0383-4074-97b6-0b6b801d219b%22%7d) 
+Meeting ID: 353 241 956 159 
+Passcode: TS6m2XP2 
+________________________________________
+Dial in by phone 
+[+41 43 217 82 27,,892577317#](tel:+41432178227,,892577317) Switzerland, Zurich 
+[Find a local number](https://dialin.teams.microsoft.com/3fa87c56-6c6b-48e6-bb49-93a8eb7ac130?id=892577317) 
+Phone conference ID: 892 577 317# 
+For organizers: [Meeting options](https://teams.microsoft.com/meetingOptions/?organizerId=fe909e20-0383-4074-97b6-0b6b801d219b&tenantId=eaa6be54-4687-40c4-9827-c044bd8e8d3c&threadId=19_meeting_Y2FiYTE0MmYtM2IxYS00ZDdlLTk5M2QtYTMwMmQ4NTMwY2Zj@thread.v2&messageId=0&language=en-US) | [Reset dial-in PIN](https://dialin.teams.microsoft.com/usp/pstnconferencing)
+
+## Venue
+
+telecon
+
+## Participants
+
+
+## Agenda
+
+### 1. Approval of minutes from previous meeting (5')
+
+https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM%E2%80%907%3A-31-October-2024
+
+### 2. GAW updates from Secretariat (Sergi, 10')
+
+### 3. CAMS25 Updates (Paolo Laj, 30')
+
+Briefing about the status of the proposal.
+
+### 4. AOB, topics for the next meeting (10')
+
+Use of GAWID at DCs: A GAWID is reserved during the application process of a station, and presumably also during data submission of these prospective stations at some DCs. In case, a station is not approved as a regional GAW station, these IDs must be removed. Only GAW stations can have a 3-letter GAWID as a program-specific ID. Please take note and implement this accordingly. It is best if DCs accept such ID only after a station has been approved.
+
+Next meeting: 11 February 2025, 12:00-13:30 UTC (?)
