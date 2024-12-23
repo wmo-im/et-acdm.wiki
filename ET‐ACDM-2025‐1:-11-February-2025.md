@@ -22,16 +22,11 @@ telecon
 
 ### 1. Approval of minutes from previous meeting (5')
 
-https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM%E2%80%907%3A-31-October-2024
+https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%908:-5-December-2024
 
 ### 2. GAW updates from Secretariat (Sergi, 10')
 
-### 3. CAMS25 Updates (Paolo Laj, 30')
-
-Briefing about the status of the proposal.
+### 3. TBD
 
 ### 4. AOB, topics for the next meeting (10')
 
-Use of GAWID at DCs: A GAWID is reserved during the application process of a station, and presumably also during data submission of these prospective stations at some DCs. In case, a station is not approved as a regional GAW station, these IDs must be removed. Only GAW stations can have a 3-letter GAWID as a program-specific ID. Please take note and implement this accordingly. It is best if DCs accept such ID only after a station has been approved.
-
-Next meeting: 11 February 2025, 12:00-13:30 UTC (?)
