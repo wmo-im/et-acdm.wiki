@@ -53,7 +53,9 @@ Due to the large number of GAW World Data Centres and other DC from Contributing
 
 [GHOST](https://dust03.bsc.es/news-events/news/ghost-a-globally-harmonised-dataset-of-surface-atmospheric-composition-measurements) will harvest information, that information will be contrasted with the actual DCs and will be shown as a station assessed status, similarly to OSCAR Surface assessment process.
    
+Part of the projects budget will be allocated to invite all relevant DCs to meet in person to discuss the best way forward.
 
+ 
 
 
 ### 4. AOB, topics for the next meeting (10')
