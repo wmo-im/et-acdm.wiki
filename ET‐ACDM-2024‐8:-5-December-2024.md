@@ -51,7 +51,7 @@ Data submission information will be used to assess the GAW station status.
 
 Due to the large number of GAW World Data Centres and other DC from Contributing Networks, the idea is to subcontract MeteoSwiss and Barcelona Supercomputing Center (BSC) to achieve the objectives.
 
-GHOST will harvest information, that information will be contrasted with the actual DCs and will be shown as a station assessed status, similarly to OSCAR Surface assessment process.
+[GHOST](https://dust03.bsc.es/news-events/news/ghost-a-globally-harmonised-dataset-of-surface-atmospheric-composition-measurements) will harvest information, that information will be contrasted with the actual DCs and will be shown as a station assessed status, similarly to OSCAR Surface assessment process.
    
 
 
