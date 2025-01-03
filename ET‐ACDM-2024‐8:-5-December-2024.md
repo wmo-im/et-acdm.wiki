@@ -44,13 +44,14 @@ Due to the large number of GAW World Data Centres and other DC from Contributing
 
 [GHOST](https://dust03.bsc.es/news-events/news/ghost-a-globally-harmonised-dataset-of-surface-atmospheric-composition-measurements) will harvest information, that information will be contrasted with the actual DCs and will be shown as a station assessed status, similarly to OSCAR Surface assessment process.
    
-Part of the projects budget will be allocated to invite all relevant DCs to meet in person to discuss the best way forward.
-
+Part of the projects budget will be allocated to invite all relevant DCs to meet in person to discuss the best way forward. The first of the in person meeting will be held as soon as possible, although not before June, Secretariat to send a Doodle poll.
  
 
 
 ### 4. AOB, topics for the next meeting (10')
 
-Use of GAWID at DCs: A GAWID is reserved during the application process of a station, and presumably also during data submission of these prospective stations at some DCs. In case, a station is not approved as a regional GAW station, these IDs must be removed. Only GAW stations can have a 3-letter GAWID as a program-specific ID. Please take note and implement this accordingly. It is best if DCs accept such ID only after a station has been approved.
+Use of GAWID at DCs: A GAWID is reserved during the application process of a station, and presumably also during data submission of these prospective stations at some DCs. In case, a station is not approved as a regional GAW station, these IDs must be removed. Only GAW stations can have a 3-letter GAWID as a program-specific ID. Please take note and implement this accordingly. 
 
-Next meeting: 11 February 2025, 12:00-13:30 UTC (?)
+**Action for the Team: It is best if WDCs accept such ID only after a station has been approved. **
+
+Next meeting: 11 February 2025, 12:00-13:30 UTC 
