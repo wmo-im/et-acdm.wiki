@@ -13,11 +13,11 @@ Jörg Klausen, Judd Welton, Markus Fiebig, Gao Chen, Teruo Kawasaki, Teruo Kawas
 
 ## Agenda
 
-### 1. Approval of minutes from previous meeting (5')
+### 1. Approval of minutes from previous meeting
 
 https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM%E2%80%907%3A-31-October-2024
 
-### 2. GAW updates from Secretariat (Sergi, 10')
+### 2. GAW updates from Secretariat 
 
 Recent joint SAG meeting (SAG TAD, SAG RG, SAG Aerosols + ET Chairs): 
 
@@ -34,7 +34,7 @@ Other issues discussed:
 
 Comments by Jörg: Some experts who are relatively new to the GAW Programme are not well-informed about its inner workings, which creates confusion and dilutes its identity. Suggestion to prepare a regular onboarding activity to support the sense of GAW community.
 
-### 3. CAMS25 Updates (Paolo Laj, 30')
+### 3. CAMS25 Updates 
 
 Main objective of the CAMS25 project is to update GAWSIS. The current metadata information is partially updated, and it is difficult to extract information to assess the network status.
 
@@ -48,7 +48,7 @@ Part of the projects budget will be allocated to invite all relevant DCs to meet
  
 
 
-### 4. AOB, topics for the next meeting (10')
+### 4. AOB, topics for the next meeting 
 
 Use of GAWID at DCs: A GAWID is reserved during the application process of a station, and presumably also during data submission of these prospective stations at some DCs. In case, a station is not approved as a regional GAW station, these IDs must be removed. Only GAW stations can have a 3-letter GAWID as a program-specific ID. Please take note and implement this accordingly. 
 
