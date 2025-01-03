@@ -43,6 +43,8 @@ Data submission information will be used to assess the GAW station status.
 Due to the large number of GAW World Data Centres and other DC from Contributing Networks, the idea is to subcontract MeteoSwiss and Barcelona Supercomputing Center (BSC) to achieve the objectives.
 
 [GHOST](https://dust03.bsc.es/news-events/news/ghost-a-globally-harmonised-dataset-of-surface-atmospheric-composition-measurements) will harvest information, that information will be contrasted with the actual DCs and will be shown as a station assessed status, similarly to OSCAR Surface assessment process.
+
+Another expected outcome of the project is the NRT data test. A dedicated work package (WP) will be established for this purpose, involving some data centers (DCs) that are either providing or planning to provide NRT data.
    
 Part of the project's budget will be allocated to invite all relevant DCs to meet in person to discuss the best way forward. The first in person meeting will be held as soon as possible, although not before June, Secretariat to send a Doodle poll.
  
