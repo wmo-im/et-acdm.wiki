@@ -26,7 +26,9 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2024%E2%80%908:-5-Decembe
 
 ### 2. GAW updates from Secretariat (Sergi, 10')
 
-### 3. TBD
+### 3. Update about the implementation of changes in ozone cross-section (Tom, 10')
 
-### 4. AOB, topics for the next meeting (10')
+### 4. TBC
+
+### 5. AOB, topics for the next meeting (10')
 
