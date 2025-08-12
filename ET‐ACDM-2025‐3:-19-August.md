@@ -41,4 +41,4 @@ For organizers: [Meeting options](https://teams.microsoft.com/meetingOptions/?or
  
 
 
-### 6. AOB, next meeting
+### 6. AOB, next meeting (10')
