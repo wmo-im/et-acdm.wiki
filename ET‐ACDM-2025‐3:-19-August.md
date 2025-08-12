@@ -33,10 +33,13 @@ For organizers: [Meeting options](https://teams.microsoft.com/meetingOptions/?or
 ### 3. Level [o] data (Kaisa, 20')   
 
 
+https://github.com/wmo-im/et-acdm/issues/23
 
  
 ### 4. Discussion about KPIs (All, 30')
 
+
+https://github.com/wmo-im/et-acdm/issues/26
 
  
 
