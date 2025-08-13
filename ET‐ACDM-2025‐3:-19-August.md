@@ -40,7 +40,7 @@ https://github.com/wmo-im/et-acdm/issues/23
 ### 4. WOUDC 2.0, user services and technology behind the portal (Tom, 20')
 
 
-### 5. Presentation on the plan webtool to monitor GAW network (Ona, 20')
+### 5. Presentation on the planned webtool for monitoring GAW network (Ona, 20')
 
  
 ### 6. Discussion about KPIs (All, 10')
