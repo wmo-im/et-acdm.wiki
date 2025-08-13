@@ -38,7 +38,7 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2025%E2%80%902:-28-May-20
 https://github.com/wmo-im/et-acdm/issues/23
 
  
-### 4. Discussion about KPIs (All, 30')
+### 4. Discussion about KPIs (All, 10')
 
 
 https://github.com/wmo-im/et-acdm/issues/26
