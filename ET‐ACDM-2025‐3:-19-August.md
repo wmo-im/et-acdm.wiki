@@ -37,15 +37,20 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2025%E2%80%902:-28-May-20
 
 https://github.com/wmo-im/et-acdm/issues/23
 
+### 4. WOUDC 2.0, user services and technology behind the portal (Tom, 20')
+
+
+### 5. Presentation on the plan webtool to monitor GAW network (Ona, 20')
+
  
-### 4. Discussion about KPIs (All, 10')
+### 6. Discussion about KPIs (All, 10')
 
 
 https://github.com/wmo-im/et-acdm/issues/26
 
-### 5. WOUDC 2.0, user services and technology behind the portal (Tom, 20')
+
 
  
 
 
-### 6. AOB, next meeting (10')
+### 6. AOB, next meeting 30 September at 11:00 UTC has been suggested (10')
