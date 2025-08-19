@@ -39,6 +39,14 @@ https://github.com/wmo-im/et-acdm/issues/23
 
 ### 4. WOUDC 2.0, user services and technology behind the portal (Tom, 20')
 
+Presentation: https://github.com/wmo-im/et-acdm/blob/master/docs/wiki/woudc-updates-sag-ozone-uv-2025.pdf
+
+Links:
+- [Architecture](https://github.com/woudc/woudc/blob/master/architecture/v2/c4.container.png)
+- [website](https://woudc.org)
+- [API](https://api.woudc.org)
+- [GitHub](https://github.com/woudc)
+
 
 ### 5. Presentation on the planned webtool for monitoring GAW network (Ona, 20')
 
