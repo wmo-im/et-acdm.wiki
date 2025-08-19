@@ -58,10 +58,7 @@ Links:
   - Dobson cross section corrections in progress;
   - All code and tools made open-source on GitHub (including Python library and Jupyter notebooks).  
 
-* Discussion on federation with other centres (e.g., NDACC, SHADOZ, EBAS).  
-  - Peer discovery mechanisms implemented, but dependent on remote availability (risk if peer centres go offline).  
-  - Suggestion to explore **caching** between centres to ensure continuity.  
-  - **Action:** Open GitHub issue to study caching/contingency mechanisms and cost implications.  
+  
 * WIS 2.0 registration process for WDC is ongoing; may require re-submission of official letters from Permanent Representatives (seen as redundant by some).  
 
 
