@@ -13,15 +13,27 @@ Jörg Klausen, Kaisa Lakkala, Kentaro Ishijima, Keiichi Sato, Debra Kollonige, A
 
 ## Agenda
 
-### 1. Approval of minutes from previous meeting (Jörg, 5')
+### 1. Approval of minutes from previous meeting 
 
+Minutes approved:
 
 https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2025%E2%80%902:-28-May-2025
 
+* Jörg highlighted need for the group to monitor data centres that may be under pressure (financial, structural, or technical).  
 
-### 2. GAW updates from Secretariat (Sergi, 5')
+* Oscar/Surface will not be supported by MeteoSwiss by 2027; discussions ongoing with EUMETNET for possible collaboration. Login authentication will remain until Q3/2026.     
+
+### 2. GAW updates from Secretariat 
 
 
+* SAG Ozone and SAG GHG joint meeting (July):  
+  - **Ozone:** Draft strategy for future of the global ozone observing system requested by 31 October (focus on Brewer/Dobson replacement, complementarity of networks, alternatives to costly intercomparisons).  
+  - **GHG:** Nearly finalised *Greenhouse Gas Measurement Guidelines* (to be key for training/monitoring).  
+  - Next *GHG Measurement Techniques* meeting planned in South Africa (2026).  
+  - Vienna Convention Trust Fund: new mandate emerging to support monitoring of ozone-depleting substances-ODS (halocarbons, HCFCs, etc.); possible early-stage projects under discussion.  
+* NOAA Global Monitoring Laboratory: flask sampling programme face severe funding uncertainty. Risk to long-term records (Mauna Loa, South Pole, etc.).  
+* WMO Secretariat restructuring: ~10% staff reduction expected. GAW not directly affected (funded via extrabudgetary sources).  
+* O3 intercomparison instruments from Spain: most returned; delays remain with Egypt, Kenya, Uganda. Lesson learned on customs/transit challenges.  
 
 
 ### 3. Level [o] data (Kaisa, 20')   
