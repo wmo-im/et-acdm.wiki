@@ -81,17 +81,18 @@ https://github.com/wmo-im/et-acdm/issues/27
 * Clarification on WIS 2.0: the topic hierarchy currently discussed in https://github.com/wmo-im/wis2-topic-hierarchy/issues/233 will be used both for searching in the WIS 2.0 discovery catalog and for subscriptions to NRT notifications.
 
 
-### 5. Presentation on the planned webtool for monitoring GAW network (Ona, 20')
+### 5. Presentation on the planned webtool for monitoring GAW network 
+
+Postponed 30/09/2025
 
  
-### 6. Discussion about KPIs (All, 10')
+### 6. Discussion about KPIs 
 
 
 https://github.com/wmo-im/et-acdm/issues/26
 
-
+Postponed 30/09/2025
 
  
 
-
-### 6. AOB, next meeting 30 September at 11:00 UTC has been suggested (10')
+### 6. AOB, next meeting 30 September at 11:00 UTC
