@@ -13,6 +13,8 @@ telecon
 
 ### 1. Welcome and approval of minutes from previous meeting (Jörg, 5')
 
+https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2025%E2%80%903:-19-August
+
 
 ### 2. GAW updates from Secretariat (Sergi, 5')
 
