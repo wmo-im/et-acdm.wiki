@@ -67,6 +67,14 @@ Links:
 
 **Action: To open an issue to explore WDCs cashing data from other WDC**
 
+https://github.com/wmo-im/et-acdm/issues/27
+
+* WOUDC backs up data every week and has a recovery plan.
+
+* Clarification on WIS 2.0: the topic hierarchy currently discussed 
+
+
+
 
 ### 5. Presentation on the planned webtool for monitoring GAW network (Ona, 20')
 
