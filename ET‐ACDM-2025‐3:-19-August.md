@@ -41,7 +41,7 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2025%E2%80%902:-28-May-20
 
 https://github.com/wmo-im/et-acdm/issues/23
 
-* Kaisa's slides reviewed (see above).  
+* [Kaisa's slides](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EUB0nfWA5SVLjy_oSOssQgMBToLI3pJFU8wosOiSz_ur9Q?e=L2apXE)   
 * General consensus:  
   - Focus on enabling reproducibility and reprocessing.  
   - Centralized archiving at data centres where possible.  
