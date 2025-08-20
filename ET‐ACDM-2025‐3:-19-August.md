@@ -41,7 +41,7 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2025%E2%80%902:-28-May-20
 
 https://github.com/wmo-im/et-acdm/issues/23
 
-### 4. WOUDC 2.0, user services and technology behind the portal (Tom, 20')
+### 4. WOUDC 2.0, user services and technology behind the portal 
 
 Presentation: https://github.com/wmo-im/et-acdm/blob/master/docs/wiki/woudc-updates-sag-ozone-uv-2025.pdf
 
@@ -60,6 +60,12 @@ Links:
 
   
 * WIS 2.0 registration process for WDC is ongoing; may require re-submission of official letters from Permanent Representatives (seen as redundant by some).  
+
+* The mechanism with respect to Eubrewnet, NDACC or SHADOZ data files has not changed. Data remains in each network's data centre as a single data point, but can be searched through WOUDC.
+
+* Suggestion to have cash data from other data centres because of the instability in the whole system.
+
+**Action: To open an issue to explore WDCs cashing data from other WDC**
 
 
 ### 5. Presentation on the planned webtool for monitoring GAW network (Ona, 20')
