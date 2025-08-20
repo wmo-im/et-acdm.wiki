@@ -71,9 +71,7 @@ https://github.com/wmo-im/et-acdm/issues/27
 
 * WOUDC backs up data every week and has a recovery plan.
 
-* Clarification on WIS 2.0: the topic hierarchy currently discussed 
-
-
+* Clarification on WIS 2.0: the topic hierarchy currently discussed in https://github.com/wmo-im/wis2-topic-hierarchy/issues/233 will be used both for searching in the WIS 2.0 discovery catalog and for subscriptions to NRT notifications.
 
 
 ### 5. Presentation on the planned webtool for monitoring GAW network (Ona, 20')
