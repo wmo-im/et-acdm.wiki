@@ -41,6 +41,13 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2025%E2%80%902:-28-May-20
 
 https://github.com/wmo-im/et-acdm/issues/23
 
+* Kaisa's slides reviewed (see above).  
+* General consensus:  
+  - Focus on enabling reproducibility and reprocessing.  
+  - Centralized archiving at data centres where possible.  
+  - SAGs to provide guidance on what is required scientifically.  
+  - Need to balance ambition with resources, especially in developing countries.
+
 ### 4. WOUDC 2.0, user services and technology behind the portal 
 
 Presentation: https://github.com/wmo-im/et-acdm/blob/master/docs/wiki/woudc-updates-sag-ozone-uv-2025.pdf
