@@ -27,8 +27,8 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2025%E2%80%903:-19-August
 
 https://github.com/wmo-im/et-acdm/issues/26
 
-### 5.
+### 5. Contingency plans for atmospheric composition data (all, 20)
 
- 
+https://github.com/wmo-im/et-acdm/issues/27 
 
 ### 6. AOB, next meeting (all, 10')
