@@ -21,7 +21,7 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2025%E2%80%902:-28-May-20
 
 * Jörg highlighted need for the group to monitor data centres that may be under pressure (financial, structural, or technical).  
 
-* Oscar/Surface will not be supported by MeteoSwiss by 2027; discussions ongoing with EUMETNET for possible collaboration. Login authentication will remain until Q3/2026.     
+* The current GAWSIS-OSCAR/Surface will not be supported by MeteoSwiss after early 2027; discussions ongoing with EUMETNET for possible collaboration. Login authentication will remain until Q3/2026.     
 
 ### 2. GAW updates from Secretariat 
 
@@ -36,7 +36,7 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2025%E2%80%902:-28-May-20
 * O3 intercomparison instruments from Spain: most returned; delays remain with Egypt, Kenya, Uganda. Lesson learned on customs/transit challenges.  
 
 
-### 3. Level [o] data (Kaisa, 20')   
+### 3. Level 0 data (Kaisa, 20')   
 
 
 https://github.com/wmo-im/et-acdm/issues/23
@@ -70,13 +70,13 @@ Links:
 
 * The mechanism with respect to Eubrewnet, NDACC or SHADOZ data files has not changed. Data remains in each network's data centre as a single data point, but can be searched through WOUDC.
 
+* WOUDC backs up data every week and has a recovery plan.
+
 * Suggestion to have cash data from other data centres because of the instability in the whole system.
 
-**Action: To open an issue to explore WDCs cashing data from other WDC**
+**Action: To open an issue to explore DCs cashing data from other DC**
 
-https://github.com/wmo-im/et-acdm/issues/27
-
-* WOUDC backs up data every week and has a recovery plan.
+cf. https://github.com/wmo-im/et-acdm/issues/27
 
 * Clarification on WIS 2.0: the topic hierarchy currently discussed in https://github.com/wmo-im/wis2-topic-hierarchy/issues/233 will be used both for searching in the WIS 2.0 discovery catalog and for subscriptions to NRT notifications.
 
