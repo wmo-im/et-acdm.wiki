@@ -1,6 +1,6 @@
 ## Date and Time
 
-30 September 2025 11:00 UTC (13:00 CET)
+23 September 2025 11:00 UTC (13:00 CET)
 
 ## Venue
 
