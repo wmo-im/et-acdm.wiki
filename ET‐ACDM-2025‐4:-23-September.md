@@ -43,3 +43,4 @@ https://github.com/wmo-im/et-acdm/issues/27
 ### 6. AOB, next meeting (all, 10')
 1 November 2025, 12:00-13:30
 Topics???
+- Status of metadata file provision for WDQMS
