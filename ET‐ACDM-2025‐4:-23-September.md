@@ -6,9 +6,9 @@
 
 telecon
 
-## Attendance
+## Participants
 
-
+Jörg Klausen, Kaisa Lakkala, Kentaro Ishijima, Debra Kollonige, Markus Fiebig, Judd Welton, Alex Vermeulen, Lingaona Zhu (Secretariat), and Sergi Moreno (Secretariat)
 
 
 
