@@ -6,15 +6,9 @@
 
 telecon
 
-Microsoft Teams [Need help?](https://aka.ms/JoinTeamsMeeting?omkt=en-US) 
-[Join the meeting now](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZDI3YTIwYWQtNTIwOC00MDE2LTg1OGYtYTFjNTRhMThhZDMy%40thread.v2/0?context=%7b%22Tid%22%3a%22eaa6be54-4687-40c4-9827-c044bd8e8d3c%22%2c%22Oid%22%3a%22fe909e20-0383-4074-97b6-0b6b801d219b%22%7d) 
-Meeting ID: 333 162 506 944 2 
-Passcode: 5Zy3Zb9G 
-________________________________________
-Dial in by phone 
-[+41 43 217 82 27,,512338594#](tel:+41432178227,,512338594) Switzerland, Zurich 
-[Find a local number](https://dialin.teams.microsoft.com/3fa87c56-6c6b-48e6-bb49-93a8eb7ac130?id=512338594) 
-Phone conference ID: 512 338 594#
+## Attendance
+
+
 
 
 
