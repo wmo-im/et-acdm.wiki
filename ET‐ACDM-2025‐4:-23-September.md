@@ -23,7 +23,7 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2025%E2%80%903:-19-August
 
 ### 2. GAW updates from Secretariat 
 
-WMO Secretariat restructuring:
+WMO Secretariat restructuring - following a broader UN system modernization:
 
 * Departments reduced from 4 → 2.
 
@@ -40,7 +40,9 @@ WMO Secretariat restructuring:
 **Action: ET-ACDM to review the [SSC-EPAC presentation (abstract)](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EdqqB8CArAVCvVaNRSUJge4BG9C8KjOJ8pQfMhw6U6CBag?e=wAtQru) and propose ideas for reducing the groups and for the future GAW Implementation Plan 2028-2031: what GAW do you want?**
 
 
-### 3. Presentation on the planned webtool for monitoring GAW network (Ona, 20')
+### 3. Presentation on the planned webtool for monitoring GAW network 
+
+[Ona's presentation] (https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EQZf9U2tM8FAn3-P4-6ES2gB81v7FY3xGOuWP5ngvAv0Iw?e=h3cDx1)
 
  
 ### 4. Discussion about KPIs (all, 20')
