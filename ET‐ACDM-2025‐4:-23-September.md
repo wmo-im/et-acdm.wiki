@@ -42,7 +42,8 @@ WMO Secretariat restructuring - following a broader UN system modernization:
 
 ### 3. Presentation on the planned webtool for monitoring GAW network 
 
-[Ona's presentation] (https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EQZf9U2tM8FAn3-P4-6ES2gB81v7FY3xGOuWP5ngvAv0Iw?e=h3cDx1)
+[] ()
+[Ona's presentation](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EQZf9U2tM8FAn3-P4-6ES2gB81v7FY3xGOuWP5ngvAv0Iw?e=h3cDx1)
 
  
 ### 4. Discussion about KPIs (all, 20')
