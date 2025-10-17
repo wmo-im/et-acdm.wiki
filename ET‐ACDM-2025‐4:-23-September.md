@@ -100,35 +100,23 @@ Define common Key Performance Indicators (KPIs) for GAW World Data Centres to mo
 
 Initial Proposed KPIs:
 
-Number of files archived
-
-Number of files downloaded
-
-Number of unique users or visits
-
-Data product visualization rate
-
-Number of user requests solved
+* N° of files archived.
+* N° of downloads.
+* N° of visits to the site.
+* N° of stations regularly contributing.
 
 Discussion Summary
 
-Members agreed the first four KPIs are common and feasible; the fifth (user requests) is variable and not easily comparable.
+Members agreed on preparing the 4 KPIs 4 times a year, a common definition must be agreed:
 
-Kaisa and Debra confirmed similar metrics already exist in Eubrewnet and SHADOZ, except user-request tracking.
+**Action: ET-ACDM to define the KPIs above.**
 
-Kentaro and Alex suggested standardizing definitions (e.g., distinguishing raw vs. processed data).
+**Action: Secretariat to look for the best way to show the KPIs**
 
-Judd advised clarifying whether “files archived” refers to raw, Level 0, or processed products.
+WMO can show the KPIs in wmo.int. 
 
-Consensus: Start with the four simpler KPIs; refine definitions before adding more complex ones.
+**Question for WDCs: Would WMO be able to access to the database for each WDC to pick up the figures or would each WDC provide a csv file with them (or additionally use a API to upload them)?**
 
-Action Items
-
-Secretariat to request data centres to report these four KPIs quarterly.
-
-Ona to draft short descriptions and reporting format for each KPI (time interval, definition).
-
-Secretariat to explore hosting solution for KPI dashboard (possibly GitHub or internal workspace).
 
 ### 5. Contingency plans for atmospheric composition data (postponed)
 
