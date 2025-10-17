@@ -42,12 +42,16 @@ WMO Secretariat restructuring - following a broader UN system modernization:
 
 ### 3. Presentation on the planned webtool for monitoring GAW network 
 
-[Ona's presentation](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EQZf9U2tM8FAn3-P4-6ES2gB81v7FY3xGOuWP5ngvAv0Iw?e=h3cDx1)
-
-
 Presentation on progress in developing a GAW Network Monitoring Tool in collaboration with the WIGOS team.
 
 Purpose: improve monitoring of GAW network performance using the WDQMS web tool as a main interface.
+
+
+
+[Ona's presentation](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EQZf9U2tM8FAn3-P4-6ES2gB81v7FY3xGOuWP5ngvAv0Iw?e=h3cDx1)
+
+
+
 
 Background
 
