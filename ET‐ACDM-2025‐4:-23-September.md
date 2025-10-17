@@ -88,7 +88,7 @@ Discussion Highlights:
 
 * Suggestion to learn from ICOS monitoring tools, which already provide similar real-time network performance dashboards.
 
-**Action: Members to review two shared files (list of GAW variables & CSV structure) by 30 October 2025. Feedback to be sent to Ona for integration before database development begins.**
+**Action: Members to review two shared files ([list of GAW variables](https://wmoomm-my.sharepoint.com/:x:/g/personal/smoreno_wmo_int/EWMc1CztuUlCoiZyG2AmID4BeX7vqoGht6_3XlbWRMzYMg?e=07GUpm) & [csv description](https://wmoomm-my.sharepoint.com/:w:/g/personal/smoreno_wmo_int/Ec4QgTvKJuxBhHHdhYA84IQBdy2wmvH4gAabj2abp7-DKg?e=7K3T2G)) by 30 October 2025. Feedback to be sent to Ona for integration before database development begins.**
 
  
 ### 4. Discussion about KPIs 
