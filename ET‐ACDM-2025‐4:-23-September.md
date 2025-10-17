@@ -33,7 +33,7 @@ WMO Secretariat restructuring - following a broader UN system modernization:
 
 * GAW post moving from regular to extrabudgetary funding.
 
-* GAW Teams under review: currently 19, aim to reduce to ~12 for efficiency; possible mergers/dissolutions.
+* GAW Teams under review: currently 18, aim to reduce to ~12 for efficiency; possible mergers/dissolutions.
 
 * GAW Symposium planned Spring 2026 → transition point for group changes + membership renewal.
 
@@ -44,7 +44,6 @@ WMO Secretariat restructuring - following a broader UN system modernization:
 
 [Ona's presentation](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EQZf9U2tM8FAn3-P4-6ES2gB81v7FY3xGOuWP5ngvAv0Iw?e=h3cDx1)
 
-Overview
 
 Presentation on progress in developing a GAW Network Monitoring Tool in collaboration with the WIGOS team.
 
@@ -56,15 +55,14 @@ WIGOS integrates multiple observing networks, including GAW.
 
 Tools involved:
 
-OSCAR/Surface – metadata repository.
+GAWSIS – station metadata, manually updated.
 
 WDQMS – monitors data availability and quality.
 
-GAWSIS – station metadata, manually updated.
 
 Current gaps: lack of real-time status, inconsistencies between GAWSIS and data centres, and no unified monitoring interface.
 
-Proposed Solution
+Proposed Solution:
 
 Develop a GAW Dashboard hosted by ECMWF, using standardized CSV input from data centres.
 
