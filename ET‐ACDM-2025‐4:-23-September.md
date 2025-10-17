@@ -86,13 +86,9 @@ Discussion Highlights:
 
 * Challenges highlighted in handling profile data (e.g., lidar) in flat CSV structures; Ona noted this will be addressed in future iterations.
 
-Alex suggested learning from ICOS monitoring tools, which already provide similar real-time network performance dashboards.
+* Suggestion to learn from ICOS monitoring tools, which already provide similar real-time network performance dashboards.
 
-Action:
-
-Members to review two shared files (list of GAW variables & CSV structure) by 30 October 2025.
-
-Feedback to be sent to Ona for integration before database development begins.
+**Action: Members to review two shared files (list of GAW variables & CSV structure) by 30 October 2025. Feedback to be sent to Ona for integration before database development begins.**
 
  
 ### 4. Discussion about KPIs 
