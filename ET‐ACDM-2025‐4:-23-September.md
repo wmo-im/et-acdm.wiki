@@ -37,7 +37,7 @@ WMO Secretariat restructuring - following a broader UN system modernization:
 
 * GAW Symposium planned Spring 2026 → transition point for group changes + membership renewal.
 
-**Action: ET-ACDM to review the [SSC-EPAC presentation (abstract)](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EdqqB8CArAVCvVaNRSUJge4BG9C8KjOJ8pQfMhw6U6CBag?e=wAtQru), also see [Paolo's slides with 2 options for reorganisation](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EQFzrom9M25CuYVDqnqOKZoBXnXm7KSiyYUymTRsghMbFw?e=wcZVVv) and bring your comments and ideas to the next ET-ACDM meeting**
+**Action: ET-ACDM to review the [GAW reorganized proposal slides](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EaJBvnPgFppDkyC-bnGrKTgBX8g8BPA5K60Tcvihj4gj1Q?e=VlTFF9), also see [GAW Reorganization Document with Questions](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EU65M7S7prBNlfHzKvP1DMoBnC_eeahWY7svRDMsbAfKFQ?e=rb9FIZ) and bring your comments and ideas to the next ET-ACDM meeting**
 
 
 ### 3. Presentation on the planned webtool for monitoring GAW network 
