@@ -22,5 +22,20 @@ For organizers: [Meeting options](https://teams.microsoft.com/meetingOptions/?or
 
 ## Agenda
 
+### 1. Welcome and approval of minutes from previous meeting (5')
+
+### 2. GAW updates from Secretariat (5')
+
+### 3. Feedback from ET-ACDM to the [list of GAW variables](https://wmoomm-my.sharepoint.com/:x:/g/personal/smoreno_wmo_int/EWMc1CztuUlCoiZyG2AmID4BeX7vqoGht6_3XlbWRMzYMg?e=07GUpm) & [csv description](https://wmoomm-my.sharepoint.com/:w:/g/personal/smoreno_wmo_int/Ec4QgTvKJuxBhHHdhYA84IQBdy2wmvH4gAabj2abp7-DKg?e=7K3T2G) (20')
+
+### 4. Feedback from ET-ACDM to GAW reorganisation proposal [GAW reorganized proposal slides](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EaJBvnPgFppDkyC-bnGrKTgBX8g8BPA5K60Tcvihj4gj1Q?e=VlTFF9), [GAW Reorganization Document with Questions](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EU65M7S7prBNlfHzKvP1DMoBnC_eeahWY7svRDMsbAfKFQ?e=rb9FIZ) (30')
+
+### 5. Discussion about KPIs: Question for WDCs: Would WMO be able to access to the database for each WDC to pick up the figures or would each WDC provide a csv file with them (or additionally use a API to upload them)? (10')
+
+### 6. Contingency plans for atmospheric composition data (15')
+
+https://github.com/wmo-im/et-acdm/issues/27 
+
+### 7. AOB, next meeting (5')
 
 
