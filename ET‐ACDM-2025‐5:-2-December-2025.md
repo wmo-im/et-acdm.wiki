@@ -4,29 +4,60 @@
 
 ## Venue
 
-telecon
+telecon 
 
-Microsoft Teams [Need help?](https://aka.ms/JoinTeamsMeeting?omkt=en-US) 
-[Join the meeting now](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YmVjMDBiZGMtYjFmYS00ZDc3LWExMGItOTVhNmU0MjZkZTAy%40thread.v2/0?context=%7b%22Tid%22%3a%22eaa6be54-4687-40c4-9827-c044bd8e8d3c%22%2c%22Oid%22%3a%22fe909e20-0383-4074-97b6-0b6b801d219b%22%7d) 
-Meeting ID: 343 590 840 167 7 
-Passcode: wH93ZT9p 
-________________________________________
-Dial in by phone 
-[+41 43 217 82 27,,958822262#](tel:+41432178227,,958822262) Switzerland, Zurich 
-[Find a local number](https://dialin.teams.microsoft.com/3fa87c56-6c6b-48e6-bb49-93a8eb7ac130?id=958822262) 
-Phone conference ID: 958 822 262# 
-For organizers: [Meeting options](https://teams.microsoft.com/meetingOptions/?organizerId=fe909e20-0383-4074-97b6-0b6b801d219b&tenantId=eaa6be54-4687-40c4-9827-c044bd8e8d3c&threadId=19_meeting_YmVjMDBiZGMtYjFmYS00ZDc3LWExMGItOTVhNmU0MjZkZTAy@thread.v2&messageId=0&language=en-US) | [Reset dial-in PIN](https://dialin.teams.microsoft.com/usp/pstnconferencing)
+## Attendance
 
-
+Jörg Klausen, Judd Welton, Markus Fiebig, Debra Kollonige, Alex Vermeulen, Kaisa Lakkala, Gao Chen, Kentaro Ishijima, Lingaona Zhu (Secretariat), Sergi Moreno (Secretariat)
 
 
 ## Agenda
 
-### 1. Welcome and approval of minutes from previous meeting (5')
+### 1. Welcome and approval of minutes from previous meeting 
 
-### 2. GAW updates from Secretariat (5')
+Notes from last meeting approved.
 
-### 3. Developing GAW dashboard: feedback from ET-ACDM to the [list of GAW variables](https://wmoomm-my.sharepoint.com/:x:/g/personal/smoreno_wmo_int/EWMc1CztuUlCoiZyG2AmID4BeX7vqoGht6_3XlbWRMzYMg?e=07GUpm) & [csv description](https://wmoomm-my.sharepoint.com/:w:/g/personal/smoreno_wmo_int/Ec4QgTvKJuxBhHHdhYA84IQBdy2wmvH4gAabj2abp7-DKg?e=7K3T2G) (20')
+### 2. GAW updates from Secretariat 
+
+No major updates from Secretariat but the reorganisation of the GAW Programme, see point 4.
+
+### 3. Developing GAW dashboard: feedback from ET-ACDM to the [list of GAW variables](https://wmoomm-my.sharepoint.com/:x:/g/personal/smoreno_wmo_int/EWMc1CztuUlCoiZyG2AmID4BeX7vqoGht6_3XlbWRMzYMg?e=07GUpm) & [csv description](https://wmoomm-my.sharepoint.com/:w:/g/personal/smoreno_wmo_int/Ec4QgTvKJuxBhHHdhYA84IQBdy2wmvH4gAabj2abp7-DKg?e=7K3T2G) 
+
+**Current status and feedback received**
+
+* Comments from Kentaro (WDCGG) received. Other member's suggestions are welcomed.
+
+* Project awaiting for Copernicus signature.
+
+**Comments on the list of variables**
+
+* Objections to mole fraction: discussion between 'mole fraction' more widely used (for example by GCOS) or 'amount fraction' which does not include a unit (mole).
+
+* Suggestion to specify column: content or height and to change unit, ppm is an amount not a column unit. Gas column concentration unit is ppm.m. Total column observations are usually expressed as column-averaged dry-air mole fraction (XCO2, ...)
+
+* Suggestion to link the variables to those in the WMO code registry and follow the discussion in WMO ET-Metadata's github forum.
+
+* Discussion about the inclusion of H2: emerging variable and indirect GHG.
+
+* Scrutiny needed between objects of interests vs observed variables.
+
+* Suggestion to include NOx and NO.
+
+* Discussion about particle light scattering (23 and 24) surface and profile, should it be named differently?
+
+* Question on AOD, why we name it aerosol if the rest are particle light?
+
+* 
+
+
+ 
+
+
+
+
+
+
+  
 
 ### 4. Feedback from ET-ACDM to GAW reorganisation proposal [GAW reorganized proposal slides](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EaJBvnPgFppDkyC-bnGrKTgBX8g8BPA5K60Tcvihj4gj1Q?e=VlTFF9), [GAW Reorganization Document with Questions](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EU65M7S7prBNlfHzKvP1DMoBnC_eeahWY7svRDMsbAfKFQ?e=rb9FIZ) (30')
 
