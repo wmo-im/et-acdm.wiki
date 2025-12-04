@@ -45,9 +45,11 @@ No major updates from Secretariat but the reorganisation of the GAW Programme, s
 
 * Discussion about particle light scattering (23 and 24) surface and profile, should it be named differently?
 
-* Question on AOD, why we name it aerosol if the rest are particle light?
+* Question on AOD, why we name it aerosol if the rest are particle light? Particle light extinction optical depth suggested.
 
-* 
+* Particle light scattering is a process, not an observable variable.
+
+* Discussion about what is preferable: using widely recognized terms (PM, AOD) or more precise descriptions such as particle light extinction. Are we aiming to align with general understanding, or are we educating the general public?
 
 
  
