@@ -51,15 +51,13 @@ No major updates from Secretariat but the reorganisation of the GAW Programme, s
 
 * Discussion about what is preferable: using widely recognized terms (PM, AOD) or more precise descriptions such as particle light extinction. Are we aiming to align with general understanding, or are we educating the general public?
 
+* Suggestion to expand the list - however, it is the first version and must be short to allow testing process and not overload the systems.
 
+* Suggestion to create github sub-issues for each topic: aerosols, VOCs...
+
+**Comments on csv description**
  
-
-
-
-
-
-
-  
+* Comment on the wavelength been put into a separate section without format, suggestion to constraint the possible entries to help data identification/extraction. 
 
 ### 4. Feedback from ET-ACDM to GAW reorganisation proposal [GAW reorganized proposal slides](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EaJBvnPgFppDkyC-bnGrKTgBX8g8BPA5K60Tcvihj4gj1Q?e=VlTFF9), [GAW Reorganization Document with Questions](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EU65M7S7prBNlfHzKvP1DMoBnC_eeahWY7svRDMsbAfKFQ?e=rb9FIZ) (30')
 
