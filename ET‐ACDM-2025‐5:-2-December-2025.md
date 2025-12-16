@@ -59,7 +59,21 @@ No major updates from Secretariat but the reorganisation of the GAW Programme, s
  
 * Comment on the wavelength been put into a separate section without format, suggestion to constraint the possible entries to help data identification/extraction. 
 
-### 4. Feedback from ET-ACDM to GAW reorganisation proposal [GAW reorganized proposal slides](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EaJBvnPgFppDkyC-bnGrKTgBX8g8BPA5K60Tcvihj4gj1Q?e=VlTFF9), [GAW Reorganization Document with Questions](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EU65M7S7prBNlfHzKvP1DMoBnC_eeahWY7svRDMsbAfKFQ?e=rb9FIZ) (30')
+### 4. Feedback from ET-ACDM to GAW reorganisation proposal [GAW reorganized proposal slides](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EaJBvnPgFppDkyC-bnGrKTgBX8g8BPA5K60Tcvihj4gj1Q?e=VlTFF9), [GAW Reorganization Document with Questions](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EU65M7S7prBNlfHzKvP1DMoBnC_eeahWY7svRDMsbAfKFQ?e=rb9FIZ) 
+
+* Suggestion to look at the number of tasks/services GAW wish to achieve or deliver and then balance them with the expected resources.
+
+* Suggestion to relocate measurement quality to SAGs where the expertise to measure a variable must be.
+
+* Comment on the difficulties the SAGs can face while dealing with network design, tiered networks concept, or issues relate to the GAW Central Facilities.
+
+
+
+
+
+
+
+
 
 ### 5. Discussion about KPIs: Question for WDCs: Would WMO be able to access to the database for each WDC to pick up the figures or would each WDC provide a csv file with them (or additionally use a API to upload them)? (10')
 
