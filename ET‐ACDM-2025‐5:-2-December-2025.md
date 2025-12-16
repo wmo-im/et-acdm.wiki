@@ -67,6 +67,13 @@ No major updates from Secretariat but the reorganisation of the GAW Programme, s
 
 * Comment on the difficulties the SAGs can face while dealing with network design, tiered networks concept, or issues relate to the GAW Central Facilities.
 
+* Question on GAW mandate: to provide high quality data or to facilitate the use of that data?
+
+* Questions on the large scope of an ET dealing with calibration and data management. Regional activities should not be an ET by its own.
+
+* Suggestion to have a less rigid structure and make it more fluid and focused on tasks.
+
+
 
 
 
