@@ -73,18 +73,14 @@ No major updates from Secretariat but the reorganisation of the GAW Programme, s
 
 * Suggestion to have a less rigid structure and make it more fluid and focused on tasks.
 
+* Suggestion to have a pool of experts, larger than the current cohort of experts in GAW groups, and then organise WG focus on specific projects. Still keeping a core group (SAGs?).
+
+* Issues with the interaction of SAGs with Expert Teams due to the composition of SAGs or lack of communication (SAG-ET) or lack of predefined relation (SAG-ET).
+ 
+* Suggestion for a better communication between all the groups and in particular from SSC-EPAC with the rest.
 
 
-
-
-
-
-
-
-
-### 5. Discussion about KPIs: Question for WDCs: Would WMO be able to access to the database for each WDC to pick up the figures or would each WDC provide a csv file with them (or additionally use a API to upload them)? (10')
-
-### 6. Contingency plans for atmospheric composition data (15')
+### 6. Contingency plans for atmospheric composition data 
 
 https://github.com/wmo-im/et-acdm/issues/27 
 
