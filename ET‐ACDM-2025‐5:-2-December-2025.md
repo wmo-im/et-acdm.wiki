@@ -81,10 +81,18 @@ No major updates from Secretariat but the reorganisation of the GAW Programme, s
 
 ### 5. Discussion about KPIs porstponed
 
-**Update from Secretariat: **
+Update from Secretariat: 
+
+* Agreement to receive data every 3 months. Microsoft Power BI will be used.
+
+* Option 1: Excel or csv file format. WMO will do the rest.
+
+* Option 2: If you have database in SQL, can WDCs enable access to WMO via connection string or API?
+
+**Action: WDCs to choose Option 1 or 2**
 
 ### 6. Contingency plans for atmospheric composition data 
 
 https://github.com/wmo-im/et-acdm/issues/27 
 
-### 7. AOB, next meeting (5')
+### 7. AOB, next meeting 
