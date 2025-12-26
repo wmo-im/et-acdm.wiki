@@ -96,3 +96,9 @@ Update from Secretariat:
 https://github.com/wmo-im/et-acdm/issues/27 
 
 ### 7. AOB, next meeting 
+
+Jörg asked for volunteers to contribute to an OTC or ISO standard for WIGOS metadata representation. The idea is to simplify the current one while retaining its potential.
+
+**Action: To contact Jörg if you want to participate in preparing the standard**
+
+Next ET-ACDM meeting 22 January 2026
