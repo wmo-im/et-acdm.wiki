@@ -26,3 +26,4 @@ Agenda
 3. Review of the previous meeting actions:
 
 3.1 Developing GAW dashboard: feedback from ET-ACDM to the [list of GAW variables](https://wmoomm-my.sharepoint.com/:x:/g/personal/smoreno_wmo_int/EWMc1CztuUlCoiZyG2AmID4BeX7vqoGht6_3XlbWRMzYMg?e=07GUpm) & [csv description](https://wmoomm-my.sharepoint.com/:w:/g/personal/smoreno_wmo_int/Ec4QgTvKJuxBhHHdhYA84IQBdy2wmvH4gAabj2abp7-DKg?e=7K3T2G)
+
