@@ -1,7 +1,9 @@
 Date and Time
 22 January 2026 12:00 UTC (13:00 CET)
 
-Venue
+
+Venue telecon o Teams:
+
 
 [Join the meeting now](https://teams.microsoft.com/l/meetup-join/19%3ameeting_Mzg3YzYzNDYtOWU5OS00MjM0LTk5N2UtMjUzNTgzZWI1YmE2%40thread.v2/0?context=%7b%22Tid%22%3a%22eaa6be54-4687-40c4-9827-c044bd8e8d3c%22%2c%22Oid%22%3a%22fe909e20-0383-4074-97b6-0b6b801d219b%22%7d) 
 Meeting ID: 398 944 918 363 05 
@@ -21,4 +23,6 @@ Agenda
 
 2. GAW updates from Secretariat (Sergi, 5')
 
-3. Developing GAW dashboard: feedback from ET-ACDM to the [list of GAW variables](https://wmoomm-my.sharepoint.com/:x:/g/personal/smoreno_wmo_int/EWMc1CztuUlCoiZyG2AmID4BeX7vqoGht6_3XlbWRMzYMg?e=07GUpm) & [csv description](https://wmoomm-my.sharepoint.com/:w:/g/personal/smoreno_wmo_int/Ec4QgTvKJuxBhHHdhYA84IQBdy2wmvH4gAabj2abp7-DKg?e=7K3T2G)
+3. Review of the previous meeting actions:
+
+3.1 Developing GAW dashboard: feedback from ET-ACDM to the [list of GAW variables](https://wmoomm-my.sharepoint.com/:x:/g/personal/smoreno_wmo_int/EWMc1CztuUlCoiZyG2AmID4BeX7vqoGht6_3XlbWRMzYMg?e=07GUpm) & [csv description](https://wmoomm-my.sharepoint.com/:w:/g/personal/smoreno_wmo_int/Ec4QgTvKJuxBhHHdhYA84IQBdy2wmvH4gAabj2abp7-DKg?e=7K3T2G)
