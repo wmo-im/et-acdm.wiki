@@ -31,7 +31,7 @@ No major updates from Secretariat but the reorganisation of the GAW Programme, s
 
 **Comments on the list of variables**
 
-* Objections to mole fraction: discussion between 'mole fraction' more widely used (for example by GCOS) or 'amount fraction' which does not include a unit (mole).
+* Objections to mole fraction: discussion between 'mole fraction' more widely used (for example by GCOS) or 'amount fraction' which does not include a unit (mole); cf. https://doi.org/10.1351/goldbook.A00296.
 
 * Suggestion to specify column: content or height and to change unit, ppm is an amount not a column unit. Gas column concentration unit is ppm.m. Total column observations are usually expressed as column-averaged dry-air mole fraction (XCO2, ...)
 
@@ -67,11 +67,11 @@ No major updates from Secretariat but the reorganisation of the GAW Programme, s
 
 * Comment on the difficulties the SAGs can face while dealing with network design, tiered networks concept, or issues relate to the GAW Central Facilities.
 
-* Question on GAW mandate: to provide high quality data or to facilitate the use of that data?
+* Question on GAW mandate: to provide high quality data or to facilitate the use of that data? Or, both?
 
-* Questions on the large scope of an ET dealing with calibration and data management. Regional activities should not be an ET by its own.
+* Questions on the large scope of an ET dealing with calibration and data management. Regional activities should not be an ET on its own.
 
-* Suggestion to have a less rigid structure and make it more fluid and focused on tasks.
+* Suggestion to have a less rigid structure and make it more fluid and focused on tasks, time-bound and well-scoped.
 
 * Suggestion to have a pool of experts, larger than the current cohort of experts in GAW groups, and then organise WG focus on specific projects. Still keeping a core group (SAGs?).
 
@@ -97,7 +97,7 @@ https://github.com/wmo-im/et-acdm/issues/27
 
 ### 7. AOB, next meeting 
 
-Jörg asked for volunteers to contribute to an OTC or ISO standard for WIGOS metadata representation. The idea is to simplify the current one while retaining its potential.
+Jörg asked for volunteers to contribute to the evolution of the WIGOS metadata representation. The idea is to simplify the current one while retaining its potential, and to properly specify it, similar to WIS2, and/or an OGC/ISO standard.
 
 **Action: To contact Jörg if you want to participate in preparing the standard**
 
