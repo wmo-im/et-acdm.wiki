@@ -79,7 +79,7 @@ No major updates from Secretariat but the reorganisation of the GAW Programme, s
  
 * Suggestion for a better communication between all the groups and in particular from SSC-EPAC with the rest.
 
-### 5. Discussion about KPIs porstponed
+### 5. Discussion about KPIs postponed
 
 Update from Secretariat: 
 
