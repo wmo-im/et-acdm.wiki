@@ -16,7 +16,7 @@ Jörg Klausen, Judd Welton, Markus Fiebig, Keiichi Sato, Debra Kollonige, Kaisa 
  
 Agenda and minutes from previous meeting tentatively accepted by the group.
 
-2. GAW updates from Secretariat 
+### 2. GAW updates from Secretariat 
 
 Progress on the GAW programme reorganisation was highlighted, including ongoing consultations with Expert Teams and Standing Advisory Committees.
 
@@ -40,7 +40,13 @@ Report any access or permission issues
 
 **Action: Members to report Workspace access or editing issues to the Secretariat.**
 
-3. Approve WIS2 topic hierarchy: https://github.com/wmo-im/wis2-topic-hierarchy/issues/233
+### 3. Approve WIS2 topic hierarchy: https://github.com/wmo-im/wis2-topic-hierarchy/issues/233
+
+WIS 2.0 hierarchy approved with no objections from the audience.
+
+Question about how WIS 2.0 handles data that has licensed information not underlying WMO Resolution 40.
+
+**Action: Tom will present at the next meeting addressing that issue.**
 
 4. Review of the previous meeting actions:
 
