@@ -1,27 +1,44 @@
-Date and Time
+## Date and Time
+
 22 January 2026 12:00 UTC (13:00 CET)
 
+## Venue
 
-Venue telecon on Teams:
+telecon 
 
+## Attendance
 
-[Join the meeting now](https://teams.microsoft.com/l/meetup-join/19%3ameeting_Mzg3YzYzNDYtOWU5OS00MjM0LTk5N2UtMjUzNTgzZWI1YmE2%40thread.v2/0?context=%7b%22Tid%22%3a%22eaa6be54-4687-40c4-9827-c044bd8e8d3c%22%2c%22Oid%22%3a%22fe909e20-0383-4074-97b6-0b6b801d219b%22%7d) 
-Meeting ID: 398 944 918 363 05 
-Passcode: Zu29N38J 
-________________________________________
-Dial in by phone 
-[+41 43 217 82 27,,358223591#](tel:+41432178227,,358223591) Switzerland, Zurich 
-[Find a local number](https://dialin.teams.microsoft.com/3fa87c56-6c6b-48e6-bb49-93a8eb7ac130?id=358223591) 
-Phone conference ID: 358 223 591# 
-For organizers: [Meeting options](https://teams.microsoft.com/meetingOptions/?organizerId=fe909e20-0383-4074-97b6-0b6b801d219b&tenantId=eaa6be54-4687-40c4-9827-c044bd8e8d3c&threadId=19_meeting_Mzg3YzYzNDYtOWU5OS00MjM0LTk5N2UtMjUzNTgzZWI1YmE2@thread.v2&messageId=0&language=en-US) | [Reset dial-in PIN](https://dialin.teams.microsoft.com/usp/pstnconferencing)
+Jörg Klausen, Judd Welton, Markus Fiebig, Keiichi Sato, Debra Kollonige, Kaisa Lakkala, Gao Chen, Kentaro Ishijima, Tom Kralidis, Michael Shook, Lingaona Zhu (Secretariat), Sergi Moreno (Secretariat)
 
 
-
-Agenda
+## Agenda
 1. Welcome and approval of minutes from previous meeting
- (Jörg, 5')
+ 
+Agenda and minutes from previous meeting tentatively accepted by the group.
 
-2. GAW updates from Secretariat (Sergi, 5')
+2. GAW updates from Secretariat 
+
+Progress on the GAW programme reorganisation was highlighted, including ongoing consultations with Expert Teams and Standing Advisory Committees.
+
+Members were encouraged to review the [GAW reorganized proposal slides](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EaJBvnPgFppDkyC-bnGrKTgBX8g8BPA5K60Tcvihj4gj1Q?e=VlTFF9), [GAW Reorganization Document with Questions](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EU65M7S7prBNlfHzKvP1DMoBnC_eeahWY7svRDMsbAfKFQ?e=rb9FIZ) documents and provide feedback ahead of the GAW Symposium.
+
+**Action: ET-ACDM members to review the GAW reorganisation documents and submit comments to the Secretariat.**
+
+**GAW Workspace introduction**
+
+The Secretariat presented the new GAW Workspace as the primary platform for internal collaboration.
+
+The Workspace will progressively replace legacy systems used for document sharing and internal coordination.
+
+Members were encouraged to:
+
+Use the Workspace for document exchange
+
+Keep information on activities and outputs up to date
+
+Report any access or permission issues
+
+**Action: Members to report Workspace access or editing issues to the Secretariat.**
 
 3. Approve WIS2 topic hierarchy: https://github.com/wmo-im/wis2-topic-hierarchy/issues/233
 
