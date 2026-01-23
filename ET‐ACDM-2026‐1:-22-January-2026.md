@@ -12,7 +12,7 @@ Jörg Klausen, Judd Welton, Markus Fiebig, Keiichi Sato, Debra Kollonige, Kaisa 
 
 
 ## Agenda
-1. Welcome and approval of minutes from previous meeting
+### 1. Welcome and approval of minutes from previous meeting
  
 Agenda and minutes from previous meeting tentatively accepted by the group.
 
