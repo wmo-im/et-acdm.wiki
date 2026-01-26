@@ -48,7 +48,7 @@ Question about how WIS 2.0 handles data that has licensed information not underl
 
 **Action: Tom will present at the next meeting addressing that issue.**
 
-4. Review of the previous meeting actions:
+### 4. Review of the previous meeting actions:
 
  - 4.1 Feedback from ET-ACDM to GAW reorganisation proposal [GAW reorganized proposal slides](https://wmoomm-my.sharepoint.com/:p:/g/personal/smoreno_wmo_int/EaJBvnPgFppDkyC-bnGrKTgBX8g8BPA5K60Tcvihj4gj1Q?e=VlTFF9), [GAW Reorganization Document with Questions](https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/EU65M7S7prBNlfHzKvP1DMoBnC_eeahWY7svRDMsbAfKFQ?e=rb9FIZ)
 
