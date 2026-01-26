@@ -54,21 +54,21 @@ Question about how WIS 2.0 handles data that has licensed information not underl
 
 **Action: request Expert Team members to reflect on their experience of collaboration with WMO, and especially with GAW — what has worked well, what could be improved, and which topics would be valuable to discuss during the Symposium.**
 
-Question about low productivity and lack of reference to the Work Plan, possible causes: lack of specificity, tasks too large to be tackled.  
+> Low productivity and limited reference to the Work Plan were noted, possibly due to insufficient specificity and tasks too broad.
 
-One desired outlet from the group discussion would be a common shared data access portal. WIS 2.0 presents an opportunity to work towards that.
+> One desired outlet from the group discussion would be a common shared data access portal. WIS 2.0 presents an opportunity to work towards that.
 
-Previous discussions concerning the removal of login requirements for accessing data portals, as well as the implementation of FAIR principles, were highlighted as examples of productive discussions and tangible outcomes.
+> Previous discussions concerning the removal of login requirements for accessing data portals, as well as the implementation of FAIR principles, were highlighted as examples of productive discussions and tangible outcomes.
 
-Remarks on onboarding time for new members, as a caution against frequent renewals, and questions on WMO data-sharing recommendations were also raised.
+> Remarks on onboarding time for new members, as a caution against frequent renewals, and questions on WMO data-sharing recommendations were also raised.
 
-WMO recommends the use of WDC for data storage, WIGOS metadata standard and WIS 2.0 for data exchange, however, it is a heterogeneous system and there are also Contributing Networks data centres and other standards available. In this respect Barcelona Supercomputing Centre has developed GHOST as a harmonisation tool for GAW data.
+> WMO recommends the use of WDC for data storage, WIGOS metadata standard and WIS 2.0 for data exchange, however, it is a heterogeneous system and there are also Contributing Networks data centres and other standards available. In this respect Barcelona Supercomputing Centre has developed GHOST as a harmonisation tool for GAW data.
 
-Comments on Data formats: CF compliance alone is insufficient; clear principles are needed on required global and variable attributes, with a focus on instrument-independent structures.
+> Comments on Data formats: CF compliance alone is insufficient; clear principles are needed on required global and variable attributes, with a focus on instrument-independent structures.
 
-Metadata: “Rich metadata” under FAIR principles must be clearly defined and is measurement-dependent (e.g. aerosols vs. trace gases).
+> Metadata: “Rich metadata” under FAIR principles must be clearly defined and is measurement-dependent (e.g. aerosols vs. trace gases).
 
-AI: AI tools could support keyword mapping, metadata consistency checks, and faster data ingest, helping address data-center bottlenecks.
+> AI: AI tools could support keyword mapping, metadata consistency checks, and faster data ingest, helping address data-center bottlenecks.
 
     
 
