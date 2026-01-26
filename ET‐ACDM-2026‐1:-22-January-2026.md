@@ -32,11 +32,11 @@ The Workspace will progressively replace legacy systems used for document sharin
 
 Members were encouraged to:
 
-Use the Workspace for document exchange
+> Use the Workspace for document exchange
 
-Keep information on activities and outputs up to date
+> Keep information on activities and outputs up to date
 
-Report any access or permission issues
+> Report any access or permission issues
 
 **Action: Members to report Workspace access or editing issues to the Secretariat.**
 
