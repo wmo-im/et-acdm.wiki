@@ -70,6 +70,14 @@ Question about how WIS 2.0 handles data that has licensed information not underl
 
 > AI: AI tools could support keyword mapping, metadata consistency checks, and faster data ingest, helping address data-center bottlenecks.
 
+> Suggestion to prepare a questionnaire to be shared during the Symposium. It should include questions on data formats, data accessibility, and the level of knowledge of, or user experience with, the WDC.
+
+> Suggestion to have a look at funding opportunities in [Digital Europe](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/programmes/digital)
+
+- 4.2 Discussion about KPIs: Update from Secretariat: https://github.com/wmo-im/et-acdm/issues/26
+
+Please see last update on [issue #26] (https://github.com/wmo-im/et-acdm/issues)
+
     
 
 
