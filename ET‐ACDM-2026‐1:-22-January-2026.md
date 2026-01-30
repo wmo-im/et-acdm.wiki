@@ -78,18 +78,13 @@ Question about how WIS 2.0 handles data that has licensed information not underl
 
 Please see last update on [issue #26] (https://github.com/wmo-im/et-acdm/issues)
 
-    
-
-
-
-
-
-
- - 4.2 Discussion about KPIs: Update from Secretariat: https://github.com/wmo-im/et-acdm/issues/26
-
  - 4.3 Contingency plans for atmospheric composition data: https://github.com/wmo-im/et-acdm/issues/27
 
+TBD
+
 5. Progress report for Quadrennial GAW Symposium
+
+**Action: to respond to Jörg's call to send a short report from the last 5 years (last Symposium was in 2021)**
 
 6. Next meeting
 
