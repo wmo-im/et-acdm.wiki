@@ -76,7 +76,7 @@ Question about how WIS 2.0 handles data that has licensed information not underl
 
 - 4.2 Discussion about KPIs: Update from Secretariat: https://github.com/wmo-im/et-acdm/issues/26
 
-Please see last update on [issue #26] (https://github.com/wmo-im/et-acdm/issues)
+Please see last update on [issue #26](https://github.com/wmo-im/et-acdm/issues)
 
  - 4.3 Contingency plans for atmospheric composition data: https://github.com/wmo-im/et-acdm/issues/27
 
