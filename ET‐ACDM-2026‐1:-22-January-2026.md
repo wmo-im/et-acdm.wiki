@@ -62,6 +62,8 @@ Question about how WIS 2.0 handles data that has licensed information not underl
 
 > Remarks on onboarding time for new members, as a caution against frequent renewals, and questions on WMO data-sharing recommendations were also raised.
 
+> Suggestion to prepare a WMO/GAW WDC onboarding guideline.
+
 > WMO recommends the use of WDC for data storage, WIGOS metadata standard and WIS 2.0 for data exchange, however, it is a heterogeneous system and there are also Contributing Networks data centres and other standards available. In this respect Barcelona Supercomputing Centre has developed GHOST as a harmonisation tool for GAW data.
 
 > Comments on Data formats: CF compliance alone is insufficient; clear principles are needed on required global and variable attributes, with a focus on instrument-independent structures.
