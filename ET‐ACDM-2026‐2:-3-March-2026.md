@@ -26,9 +26,11 @@ For organizers: [Meeting options](https://teams.microsoft.com/meetingOptions/?or
 
 ### 2. GAW updates from Secretariat (Sergi, 5')
 
-### 3. Question about how WIS 2.0 handles data that has licensed information not underlying WMO Resolution 40 (Tom and all, 40')
+### 3. Question about how WIS 2.0 handles data that has licensed information not underlying WMO Resolution 40 (Tom and all, 30')
 
-### 4. Questionnaire and report for GAW Symposium (all, 30')
+### 4. Discussion about Guidelines for WMO/GAW Data Centres (Debra and all, 30')
 
-### 5. AOB, next meeting (10')
+### 5. Questionnaire and report for GAW Symposium (all, 10')
+
+### 6. AOB, next meeting (10')
 
