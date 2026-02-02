@@ -1,6 +1,6 @@
 ## Date and Time
 
-03 March 2026 12:00 UTC (13:00 CET)
+03 March 2026 12:30 UTC (13:30 CET)
 
 ## Venue
 
