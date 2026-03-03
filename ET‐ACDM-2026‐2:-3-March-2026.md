@@ -1,20 +1,20 @@
 ## Date and Time
 
-03 March 2026 12:30 UTC (13:30 CET)
+03 March 2026 12:30-14:00 UTC (13:30 CET)
 
 ## Venue
 
 telecon 
 
+## Attendance
 
+Jörg Klausen, Judd Welton, Markus Fiebig, Debra Kollonige, Kaisa Lakkala, Gao Chen, Kentaro Ishijima, Tom Kralidis, Michael Shook, Sergi Moreno (Secretariat)
 
-
-## Agenda
-### 1. Welcome and approval of minutes from previous meeting (Jörg, 5')
+### 1. Welcome and approval of minutes from previous meeting
  
-[Notes from ET-ACDM 2026-1](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%901:-22-January-2026)
+[Notes from ET-ACDM 2026-1 approved](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%901:-22-January-2026)
 
-### 2. GAW updates from Secretariat (Sergi, 5')
+### 2. GAW updates from Secretariat 
 
 ### 3. Question about how WIS 2.0 handles data that has licensed information not underlying WMO Resolution 40 (Tom and all, 30')
 
