@@ -17,6 +17,7 @@ Jörg Klausen, Judd Welton, Markus Fiebig, Debra Kollonige, Kaisa Lakkala, Gao C
 ### 2. GAW updates from Secretariat 
 
 ### 3. Question about how WIS 2.0 handles data that has licensed information not underlying WMO Resolution 40 (Tom and all, 30')
+  - [presentation](wis2-data-policy-2026-03-03.pptx)
 
 ### 4. Discussion about Guidelines for WMO/GAW Data Centres (Debra and all, 15')
 
