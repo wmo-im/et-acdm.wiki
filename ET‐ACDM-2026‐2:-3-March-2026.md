@@ -32,5 +32,7 @@ For organizers: [Meeting options](https://teams.microsoft.com/meetingOptions/?or
 
 ### 5. GAW Symposium preparation (questionnaire, highlights, splinter sessions) (all, 25')
 
+[Questionnaire draft for discussion](https://github.com/wmo-im/et-acdm/issues/31)
+
 ### 6. AOB, next meeting (10')
 
