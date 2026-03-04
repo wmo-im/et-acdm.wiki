@@ -14,6 +14,16 @@ Jörg Klausen, Judd Welton, Markus Fiebig, Debra Kollonige, Kaisa Lakkala, Gao C
  
 [Notes from ET-ACDM 2026-1 approved](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%901:-22-January-2026)
 
+Members were reminded to prepare short status reports (slides) for the upcoming April symposium, highlighting:
+
+* Achievements over the last four years
+
+* Major challenges
+
+* Operational aspects of data centres
+
+**Action: Chair to circulate a reporting template.**
+
 ### 2. GAW updates from Secretariat 
 
 ### 3. Question about how WIS 2.0 handles data that has licensed information not underlying WMO Resolution 40 (Tom and all, 30')
