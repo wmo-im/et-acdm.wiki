@@ -62,6 +62,36 @@ Ongoing work on Version 2 of the WIGOS Metadata Representation.
 ### 3. Question about how WIS 2.0 handles data that has licensed information not underlying WMO Resolution 40 
   - [presentation](wis2-data-policy-2026-03-03.pptx)
 
+* Two data policy categories (see https://wmoomm.sharepoint.com/:u:/r/sites/GlobalAtmosphereWatch/SitePages/Data%20Management.aspx?csf=1&web=1&e=yOmkCz):
+
+> Core: Free and unrestricted; automatically cached by WIS 2 for at least 24 hours.
+
+> Recommended: May include access control; requires explicit license in metadata.
+
+* Data policy is mandatory in WCMP2 metadata.
+
+* No metadata → data rejected from WIS 2.
+
+* Archive and delayed-mode data can be published without real-time notifications.
+
+* MQTT broker required for metadata publication.
+
+* National PR approval required to register as a WIS 2 centre.
+
+* Centres may publish independently or via National Meteorological Services.
+
+Discussion Highlights:
+
+Atmospheric composition data generally considered “core,” though campaign data likely “recommended.”
+
+NASA campaign data: open access but login required (licensing CC0).
+
+Interest expressed in improving discoverability via WIS 2.
+
+Need to define timelines for participation in the WIS 2 Global Discovery Catalogue.
+
+Action: Centres to indicate intention and timeline for WIS 2 participation.
+
 ### 4. Discussion about Guidelines for WMO/GAW Data Centres (Debra and all, 15')
 
 ### 5. GAW Symposium preparation (questionnaire, highlights, splinter sessions) (all, 25')
