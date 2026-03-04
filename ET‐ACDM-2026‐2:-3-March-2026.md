@@ -64,7 +64,7 @@ Ongoing work on Version 2 of the WIGOS Metadata Representation.
 
 * Two data policy categories (see [WMO Unified Data Policy in GAW Workspace](https://wmoomm.sharepoint.com/:u:/r/sites/GlobalAtmosphereWatch/SitePages/Data%20Management.aspx?csf=1&web=1&e=yOmkCz)):
 
-> Core: Free and unrestricted; automatically cached by WIS 2 for at least 24 hours.
+> Core: Free and unrestricted; automatically cached by WIS 2 for at least 24 hours. Still you can ask for core data to not be cached and be able to monitor traffic.
 
 > Recommended: May include access control; requires explicit license in metadata.
 
