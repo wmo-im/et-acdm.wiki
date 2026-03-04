@@ -62,7 +62,7 @@ Ongoing work on Version 2 of the WIGOS Metadata Representation.
 ### 3. Question about how WIS 2.0 handles data that has licensed information not underlying WMO Resolution 40 
   - [presentation](wis2-data-policy-2026-03-03.pptx)
 
-* Two data policy categories (see https://wmoomm.sharepoint.com/:u:/r/sites/GlobalAtmosphereWatch/SitePages/Data%20Management.aspx?csf=1&web=1&e=yOmkCz):
+* Two data policy categories (see [WMO Unified Data Policy in GAW Workspace](https://wmoomm.sharepoint.com/:u:/r/sites/GlobalAtmosphereWatch/SitePages/Data%20Management.aspx?csf=1&web=1&e=yOmkCz):
 
 > Core: Free and unrestricted; automatically cached by WIS 2 for at least 24 hours.
 
