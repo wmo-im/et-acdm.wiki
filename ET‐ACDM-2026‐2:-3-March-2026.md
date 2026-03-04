@@ -59,7 +59,7 @@ Ongoing work on Version 2 of the WIGOS Metadata Representation.
 
 **Action: Members to review KPI proposal in [github](https://github.com/wmo-im/et-acdm/issues/26).**
 
-### 3. Question about how WIS 2.0 handles data that has licensed information not underlying WMO Resolution 40 (Tom and all, 30')
+### 3. Question about how WIS 2.0 handles data that has licensed information not underlying WMO Resolution 40 
   - [presentation](wis2-data-policy-2026-03-03.pptx)
 
 ### 4. Discussion about Guidelines for WMO/GAW Data Centres (Debra and all, 15')
