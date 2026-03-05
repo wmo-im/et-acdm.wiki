@@ -105,7 +105,7 @@ Proposed Major Topics:
 5-Data access and findability (e.g., DOI, WIS 2, login policies)
 6-Data quality indicators and flagging
 
-Discussion:
+Discussion/suggestions:
 
 * * Align with WIGOS metadata.
 
@@ -117,8 +117,7 @@ Discussion:
 
 * * Questionnaire to data users may inform recommendations.
 
-Decision:
-Broad agreement to proceed.
+**Action: To look at the [Argos tool to support DMPs](https://www.openaire.eu/argos-guide)**
 
 Actions:
 
@@ -132,5 +131,17 @@ Aim for draft by end of summer 2026.
 
 [Questionnaire draft for discussion](https://github.com/wmo-im/et-acdm/issues/31)
 
-### 6. AOB, next meeting (10')
+* ET-ACDM has a slot during 'Highlights' on Monday 13.
+
+* Also a room has been booked for the 'Splinter' sessi0ns on Wednesday 15.
+
+* Proposal to hold another team meeting before the symposium to:
+
+* Finalize presentation content
+
+* Coordinate splinter session
+
+* Review questionnaire
+
+### 6. Next meeting 24 March at 13:00 UTC
 
