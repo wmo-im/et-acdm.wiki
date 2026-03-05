@@ -96,31 +96,26 @@ Need to define timelines for participation in the WIS 2 Global Discovery Catalog
 
 To Develop guidelines/best practices (similar to a Data Management Plan) for current and future GAW data centres, expected to be finished within one year.
 
-Proposed Major Topics:
+Proposed Major Topics: 
 
-Data formats
-
-Variables and attributes
-
-Metadata (required / essential / desired)
-
-Data uncertainties
-
-Data access and findability (e.g., DOI, WIS 2, login policies)
-
-Data quality indicators and flagging
+1-Data formats
+2-Variables and attributes
+3-Metadata (required / essential / desired)
+4-Data uncertainties
+5-Data access and findability (e.g., DOI, WIS 2, login policies)
+6-Data quality indicators and flagging
 
 Discussion:
 
-Align with WIGOS metadata baseline.
+* * Align with WIGOS metadata baseline.
 
-Consider FAIR principles.
+* * Consider FAIR principles.
 
-Avoid excessive detail; reference existing standards where possible.
+* * Avoid excessive detail; reference existing standards where possible.
 
-Potential to harmonize practices across centres.
+* * Potential to harmonize practices across centres.
 
-Questionnaire to data users may inform recommendations.
+* * Questionnaire to data users may inform recommendations.
 
 Decision:
 Broad agreement to proceed.
