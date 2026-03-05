@@ -127,7 +127,7 @@ Develop concept through Spring/Summer.
 
 Aim for draft by end of summer 2026.
 
-### 5. GAW Symposium preparation (questionnaire, highlights, splinter sessions) (all, 25')
+### 5. GAW Symposium preparation (questionnaire, highlights, splinter sessions)
 
 [Questionnaire draft for discussion](https://github.com/wmo-im/et-acdm/issues/31)
 
