@@ -92,7 +92,46 @@ Need to define timelines for participation in the WIS 2 Global Discovery Catalog
 
 **Action: Centres to indicate intention and timeline for WIS 2 participation.**
 
-### 4. Discussion about Guidelines for WMO/GAW Data Centres (Debra and all, 15')
+### 4. Discussion about Guidelines for WMO/GAW Data Centres 
+
+To Develop guidelines/best practices (similar to a Data Management Plan) for current and future GAW data centres, expected to be finished within one year.
+
+Proposed Major Topics:
+
+Data formats
+
+Variables and attributes
+
+Metadata (required / essential / desired)
+
+Data uncertainties
+
+Data access and findability (e.g., DOI, WIS 2, login policies)
+
+Data quality indicators and flagging
+
+Discussion:
+
+Align with WIGOS metadata baseline.
+
+Consider FAIR principles.
+
+Avoid excessive detail; reference existing standards where possible.
+
+Potential to harmonize practices across centres.
+
+Questionnaire to data users may inform recommendations.
+
+Decision:
+Broad agreement to proceed.
+
+Actions:
+
+Open GitHub issue/project.
+
+Develop concept through Spring/Summer.
+
+Aim for draft by end of summer 2026.
 
 ### 5. GAW Symposium preparation (questionnaire, highlights, splinter sessions) (all, 25')
 
