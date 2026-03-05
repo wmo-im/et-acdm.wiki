@@ -84,7 +84,7 @@ Discussion Highlights:
 
 Atmospheric composition data generally considered “core,” though campaign data likely “recommended.”
 
-NASA campaign data: open access but login required (licensing CC0).
+NASA campaign data: open access but login required.
 
 Interest expressed in improving discoverability via WIS 2.
 
