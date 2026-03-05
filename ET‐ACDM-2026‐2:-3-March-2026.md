@@ -107,7 +107,7 @@ Proposed Major Topics:
 
 Discussion:
 
-* * Align with WIGOS metadata baseline.
+* * Align with WIGOS metadata.
 
 * * Consider FAIR principles.
 
