@@ -90,7 +90,7 @@ Interest expressed in improving discoverability via WIS 2.
 
 Need to define timelines for participation in the WIS 2 Global Discovery Catalogue.
 
-Action: Centres to indicate intention and timeline for WIS 2 participation.
+**Action: Centres to indicate intention and timeline for WIS 2 participation.**
 
 ### 4. Discussion about Guidelines for WMO/GAW Data Centres (Debra and all, 15')
 
