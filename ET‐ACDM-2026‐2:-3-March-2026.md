@@ -59,10 +59,10 @@ Ongoing work on Version 2 of the WIGOS Metadata Representation.
 
 **Action: Members to review KPI proposal in [github](https://github.com/wmo-im/et-acdm/issues/26).**
 
-### 3. Question about how WIS 2.0 handles data that has licensed information not underlying WMO Resolution 40 
-  - [presentation](wis2-data-policy-2026-03-03.pptx)
+### 3. Question about how WIS 2.0 handles data that has licensed information not underlying WMO Resolution 40
+  - [presentation](wis2-data-policy-2026-03-03.pptx) (presentation by Tom Kralidis)
 
-* Two data policy categories (see [WMO Unified Data Policy in GAW Workspace](https://wmoomm.sharepoint.com/:u:/r/sites/GlobalAtmosphereWatch/SitePages/Data%20Management.aspx?csf=1&web=1&e=yOmkCz)):
+* Two data categories (see [WMO Unified Data Policy in GAW Workspace](https://wmoomm.sharepoint.com/:u:/r/sites/GlobalAtmosphereWatch/SitePages/Data%20Management.aspx?csf=1&web=1&e=yOmkCz)):
 
 > Core: Free and unrestricted; automatically cached by WIS 2 for at least 24 hours. Still you can ask for core data to not be cached and be able to monitor traffic.
 
@@ -92,9 +92,9 @@ Need to define timelines for participation in the WIS 2 Global Discovery Catalog
 
 **Action: Centres to indicate intention and timeline for WIS 2 participation.**
 
-### 4. Discussion about Guidelines for WMO/GAW Data Centres 
+### 4. Discussion about Guidelines for WMO/GAW Data Centres (presentation by Debra Kollonige)
 
-To Develop guidelines/best practices (similar to a Data Management Plan) for current and future GAW data centres, expected to be finished within one year.
+Objective: Develop guidelines/best practices (similar to a Data Management Plan) for current and future GAW data centres, expected to be finished within one year.
 
 Proposed Major Topics: 
 
@@ -107,25 +107,25 @@ Proposed Major Topics:
 
 Discussion/suggestions:
 
-* * Align with WIGOS metadata.
+* Align with WIGOS metadata.
 
-* * Consider FAIR principles.
+* Consider FAIR principles.
 
-* * Avoid excessive detail; reference existing standards where possible.
+* Avoid excessive detail; reference existing standards / guidelines where possible.
 
-* * Potential to harmonize practices across centres.
+* Potential to harmonize practices and documentation (!) across centres.
 
-* * Questionnaire to data users may inform recommendations.
+* Questionnaire to data users may inform recommendations.
 
 **Action: To look at the [Argos tool to support DMPs](https://www.openaire.eu/argos-guide)**
 
 Actions:
 
-Open GitHub issue/project.
+   - Open GitHub issue/project with outline and a few bites to get us going (@Debra).
 
-Develop concept through Spring/Summer.
+   - Develop document through Spring/Summer (@all to provide content).
 
-Aim for draft by end of summer 2026.
+   - Aim for draft by end of summer 2026.
 
 ### 5. GAW Symposium preparation (questionnaire, highlights, splinter sessions)
 
@@ -133,15 +133,15 @@ Aim for draft by end of summer 2026.
 
 * ET-ACDM has a slot during 'Highlights' on Monday 13.
 
-* Also a room has been booked for the 'Splinter' sessi0ns on Wednesday 15.
+* Also a room has been booked for the 'Splinter' sessions on Wednesday 15.
 
 * Proposal to hold another team meeting before the symposium to:
 
-* Finalize presentation content
+   - Finalize presentation content
 
-* Coordinate splinter session
+   - Coordinate splinter session
 
-* Review questionnaire
+   - Review questionnaire
 
 ### 6. Next meeting 24 March at 13:00 UTC
 
