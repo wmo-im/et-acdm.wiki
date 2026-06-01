@@ -1,4 +1,5 @@
 # 2026
+* [ET-ACDM 2026-5: 4 June 2026](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%905:-4-June-2026)
 * [ET-ACDM 2026-4: 15 April 2026 (2026-GAW-Symposium)](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%904:-15-April-2026-(2026-GAW-Symposium))
 * [ET-ACDM 2026-3: 17 March 2026](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%903:-17-March-2026)
 * [ET-ACDM 2026-2: 03 March 2026](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%902:-3-March-2026)
