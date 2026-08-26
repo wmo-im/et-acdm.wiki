@@ -23,9 +23,9 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%906:-24-June-2
 
 ### 2. GAW Secretariat updates (Sergi, 5')
 
-### 3. OSCAR/GAWSIS update (Jörg and Sergi, 10') 
+### 3. OSCAR/GAWSIS update (Jörg and Sergi, 20') 
 
-### 3. Review of the previous meeting actions and open issues (all, 40'):
+### 3. Review of the previous meeting actions and open issues (all, 60'):
 
 * https://github.com/wmo-im/et-acdm/issues/32
 
@@ -45,4 +45,4 @@ update about #12:
 * https://github.com/wmo-im/et-acdm/issues/12
 
 
-### 4. GAW IP 2028-2031 update (all, 30')
+
