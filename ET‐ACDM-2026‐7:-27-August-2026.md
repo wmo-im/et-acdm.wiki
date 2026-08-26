@@ -38,11 +38,11 @@ Open for discussion among members.
 
 update about #9?:
 
-https://github.com/wmo-im/et-acdm/issues/9
+* https://github.com/wmo-im/et-acdm/issues/9
 
 update about #12:
 
-https://github.com/wmo-im/et-acdm/issues/12
+* https://github.com/wmo-im/et-acdm/issues/12
 
 
 ### 4. GAW IP 2028-2031 update (all, 30')
