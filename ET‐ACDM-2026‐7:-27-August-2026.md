@@ -27,22 +27,11 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%906:-24-June-2
 
 ### 3. Review of the previous meeting actions and open issues (all, 60'):
 
-* https://github.com/wmo-im/et-acdm/issues/32
+* https://github.com/wmo-im/et-acdm/issues/32 (Open for discussion among members)
 
-Open for discussion among members.
+* https://github.com/wmo-im/et-acdm/issues/23 (Open for discussion among members)
 
+* https://github.com/wmo-im/et-acdm/issues/9 (updates by Gao?)
 
-* https://github.com/wmo-im/et-acdm/issues/23
-
-Open for discussion among members.
-
-update about #9?:
-
-* https://github.com/wmo-im/et-acdm/issues/9
-
-update about #12:
-
-* https://github.com/wmo-im/et-acdm/issues/12
-
-
+* https://github.com/wmo-im/et-acdm/issues/12 (updates by Sergi)
 
