@@ -25,9 +25,9 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%906:-24-June-2
 
 ### 3. OSCAR/GAWSIS update (Jörg and Sergi, 20') 
 
-### 3. Review of the previous meeting actions and open issues (all, 60'):
+### 4. Review of the previous meeting actions and open issues (all, 60'):
 
-* https://github.com/wmo-im/et-acdm/issues/32 (Open for discussion among members)
+* https://github.com/wmo-im/et-acdm/issues/32 (GAW IP, Open for discussion among members)
 
 * https://github.com/wmo-im/et-acdm/issues/23 (Open for discussion among members)
 
