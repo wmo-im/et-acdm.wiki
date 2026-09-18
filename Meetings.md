@@ -1,5 +1,5 @@
 # 2026
-* [ET-ACDM 2026-8: 1 October 2026](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%907:-1-October-2026)
+* [ET-ACDM 2026-8: 1 October 2026](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%908:-1-October-2026)
 * [ET-ACDM 2026-7: 27 August 2026](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%907:-27-August-2026)
 * [ET-ACDM 2026-6: 24 June 2026](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%906:-24-June-2026)
 * [ET-ACDM 2026-5: 4 June 2026](https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%905:-4-June-2026)
