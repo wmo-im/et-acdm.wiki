@@ -36,6 +36,7 @@ Reset dial-in PIN
 
 ### 1. Welcome and approve of the minutes (Jörg, 5')
 
+https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%907:-27-August-2026
 
 ### 2. GAW Secretariat updates (Sergi, 5')
 
