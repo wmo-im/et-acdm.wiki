@@ -7,11 +7,16 @@
 Jörg Klausen, Markus Fiebig, Kentaro Ishijima, Lucia Mona (CNR), Debra Kollonige, Alex Vermeulen and Sergi Moreno Valero (Secretariat)
 
 
-### 1. Welcome and approve of the minutes (Jörg, 5')
+### 1. Welcome and approve of the minutes 
 
 https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%906:-24-June-2026
 
-### 2. GAW Secretariat updates (Sergi, 5')
+Minutes and Agenda approved without objection.
+Issues 23 and 9 won't be discussed today as Kaisa and Gao are absent.
+
+### 2. GAW Secretariat updates 
+
+Due to the last minute release of the minutes, a review of the last meeting took place quickly.
 
 ### 3. OSCAR/GAWSIS update (Jörg and Sergi, 20') 
 
