@@ -18,7 +18,11 @@ Issues 23 and 9 won't be discussed today as Kaisa and Gao are absent.
 
 Due to the last minute release of the minutes, a review of the last meeting took place quickly.
 
-### 3. OSCAR/GAWSIS update (Jörg and Sergi, 20') 
+### 3. OSCAR/GAWSIS update 
+
+GAWSIS will be decommissioned soon and WMO with MeteoSwiss is looking for a replacement. In principle, the new tool was going to incorporate GAW Programme requirements, however, due to time and money constraints, the idea is to go for a minimum viable product (MVP).
+
+WMDR 2
 
 ### 4. Review of the previous meeting actions and open issues (all, 60'):
 
