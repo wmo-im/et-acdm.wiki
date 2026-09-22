@@ -30,8 +30,23 @@ Concerns were raised regarding the clarity of the entire process.
 
 Link to the development document https://github.com/wmo-im/wmdr2-devt
 
+Link to the final documents:
 
-### 4. Review of the previous meeting actions and open issues (all, 60'):
+https://github.com/wmo-im/wmdr2
+
+https://github.com/wmo-im/wmdr2/blob/main/schemas/wmdr2-bundled.json
+
+Complete story:
+
+https://wigos-node-poc.onrender.com/
+
+Task Team Report on new OSCAR: https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/IQBMxdCQcw-lS6i7w5DZPyW9AbgRKP97YQLJEiyIUv58hTI?e=WGjWLI
+
+As a consequence the code list could be reduced in the future. And some codes would require amendments.
+
+Concerns were raised about WMO’s plans regarding GAW.
+
+### 4. Review of the previous meeting actions and open issues:
 
 * https://github.com/wmo-im/et-acdm/issues/32 (GAW IP, Open for discussion among members)
 
