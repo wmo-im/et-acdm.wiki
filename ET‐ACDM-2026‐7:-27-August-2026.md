@@ -22,7 +22,7 @@ Due to the last minute release of the minutes, a review of the last meeting took
 
 GAWSIS will be decommissioned soon and WMO with MeteoSwiss is looking for a replacement. In principle, the new tool was going to incorporate GAW Programme requirements, however, due to time and money constraints, the idea is to go for a minimum viable product (MVP).
 
-WMDR 2
+2 x WIGOS metadata representation schemas have been proposed as a foundation for the MVP and the President of INFCOM has decided for the one less complex, supporting the future expansion through an Agile process. 
 
 ### 4. Review of the previous meeting actions and open issues (all, 60'):
 
