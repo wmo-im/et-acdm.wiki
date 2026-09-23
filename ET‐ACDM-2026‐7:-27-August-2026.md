@@ -18,15 +18,21 @@ Issues 23 and 9 won't be discussed today as Kaisa and Gao are absent.
 
 Due to the last minute release of the minutes, a review of the last meeting took place quickly.
 
+New issues opened as a result of ET-ACDM 2026-6 actions: 
+
+https://github.com/wmo-im/et-acdm/issues/33
+
+https://github.com/wmo-im/et-acdm/issues/34
+
 ### 3. OSCAR/GAWSIS update 
 
-GAWSIS will be decommissioned soon and WMO with MeteoSwiss is looking for a replacement. In principle, the new tool was going to incorporate GAW Programme requirements, however, due to time and money constraints, the idea is to go for a minimum viable product (MVP).
+GAWSIS will be decommissioned by end of Q1 2027.
 
-2 x WIGOS metadata representation schemas have been proposed as a foundation for the MVP and the President of INFCOM has decided for the one less complex, supporting the future expansion through an Agile process. 
+"OSCAR Earth" will be the new tool, transition is prepared by WMO with MeteoSwiss and other partners, Eumetnet and Met Norway. China and Canada also showed interest in supporting the new tool.
 
-MeteoSwiss is happy to contribute to the consortium for the new OSCAR tool, together with Eumetnet and Met Norway. China and Canada also showed interest in supporting the new tool.
+2 schemas have been proposed as a foundation for a new WIGOS metadata representation (WMDR-2), one richer, more modular, and one Minimum Viable Product.
 
-Concerns were raised regarding the clarity of the entire process.
+The President of INFCOM has decided for the one less rich, supporting the future expansion through an Agile process. 
 
 Link to the development document https://github.com/wmo-im/wmdr2-devt
 
@@ -42,9 +48,19 @@ https://wigos-node-poc.onrender.com/
 
 Task Team Report on new OSCAR: https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/IQBMxdCQcw-lS6i7w5DZPyW9AbgRKP97YQLJEiyIUv58hTI?e=WGjWLI
 
-As a consequence the code list could be reduced in the future. And some codes would require amendments.
+Code lists, methods, and variables
 
-Concerns were raised about WMO’s plans regarding GAW.
+WMDR‑1 code lists (e.g. observing methods, observed variables) will be frozen once the new solution is in place.
+Many lists contain:
+Domain‑segmented and partly redundant entries.
+Observed “objects” instead of true observed properties.
+A consolidation process (with WMO editorial boards and HMEI) has started:
+Deduplication across domains.
+Updating and expanding lists where needed.
+Preparing new or refined code lists aligned with WMDR‑2.
+Practical concern:
+Station operators will need clarity on what exactly changes and how to migrate existing entries without excessive extra work.
+
 
 ### 4. Review of the previous meeting actions and open issues:
 
