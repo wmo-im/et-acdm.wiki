@@ -89,13 +89,13 @@ However, the current draft does not clearly and coherently present this logic.
 
 * Noted that ET‑ACDM would likely be placed under an Expert Team on Research Infrastructure, which:
 
-Must cover a wide scope beyond data management.
+* Must cover a wide scope beyond data management.
 
-Would likely rely on sub‑task teams to deliver concrete work.
+* Would likely rely on sub‑task teams to deliver concrete work.
 
-A more top‑down, structured approach (clear table of contents, clear mapping of responsibilities) is needed.
+* A more top‑down, structured approach (clear table of contents, clear mapping of responsibilities) is needed.
 
-Deborah:
+
 
 Observed that the infrastructure section is very short and does not adequately reflect:
 The 5–6 priority infrastructure/data‑management topics already identified by ET‑ACDM (e.g. from the symposium breakout).
@@ -127,41 +127,6 @@ After checking calendars, the following was agreed:
 Next ET‑ACDM meeting:
 1 October 2026, 11:00–12:30 UTC (13:00–14:30 CEST)
 
-Same time as current meeting.
-
-Jörg will:
-
-Report on outcomes of the SSC meeting of 16 September.
-Circulate any important SSC updates by email in advance if further input is needed between now and 1 October.
-6. AOB – INAMHI (Ecuador) and NASA ozone‑sonde operations (post‑meeting discussion)
-After the official close of the meeting, Sergi and Deborah briefly discussed:
-
-INAMHI (Ecuador) and continued ozone‑sonde operations at:
-Quito
-San Cristóbal (Galápagos)
-Key points:
-
-María Catherla:
-Chair of a relevant expert team and expected to become new GO chair.
-Has lost her university position but remains scientifically involved.
-Current funding and operations:
-Ozone‑sonde operations are currently supported by NASA via a funded proposal with María as (co‑)PI.
-The intent is for INAMHI to take over operational responsibility at both sites, with NASA continuing to provide support (e.g. equipment/consumables).
-Letter to WMO:
-INAMHI sent a letter to WMO SG Celeste Saulo regarding continuation of operations and resource needs.
-The SG directed the matter to the GAW/GO community (“you GO guys deal with this”).
-Planned follow‑up:
-
-Sergi (possibly with Lorenzo Labrador) will hold a meeting with INAMHI to clarify:
-Technical aspects (sondes, infrastructure).
-Operational responsibilities (local staff, procedures).
-Administrative and financial aspects (what NASA covers; what INAMHI must cover).
-Deborah noted that Ryan from NASA has already been in close contact with María and INAMHI about these operations and should ideally be involved in discussions, even though he does not speak Spanish.
-Action: Sergi to arrange a meeting with INAMHI to discuss continuation of ozone‑sonde operations at Quito and San Cristóbal, clarify NASA vs INAMHI roles (technical, operational, financial), and keep Deborah and relevant GO stakeholders informed.
-
-If you’d like, I can now trim or re‑order any parts (e.g. shorten §3 or §4) to fit your usual wiki page format or to emphasise specific issues (WMDR‑2 vs Implementation Plan) more strongly.
-
-Would you like a shorter, wiki‑ready version (with URLs and issue numbers inserted where appropriate) for direct posting to GitHub?
 
 
 
@@ -169,7 +134,9 @@ Would you like a shorter, wiki‑ready version (with URLs and issue numbers inse
 
 
 
-ET-ACDM 2026-7 online meeting-20260827_130406-Meeting Recording
+
+
+
 
 
 * https://github.com/wmo-im/et-acdm/issues/23 (Level 0 data, Open for discussion among members)
