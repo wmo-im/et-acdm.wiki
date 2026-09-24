@@ -118,25 +118,10 @@ These 5–6 bullets should appear clearly as core responsibilities / deliverable
 
 **Action: Jörg (with support from Sergi) to consolidate ET‑ACDM feedback and present it at the SSC meeting on 16 September, then report back to ET‑ACDM.**
 
-5. Next meeting
+### 5. Next meeting
 
 1 October 2026, 11:00–12:30 UTC (13:00–14:30 CEST)
 
 
 
-
-
-
-
-
-
-
-
-
-
-* https://github.com/wmo-im/et-acdm/issues/23 (Level 0 data, Open for discussion among members)
-
-* https://github.com/wmo-im/et-acdm/issues/9 (Uncertainties, updates by Gao?)
-
-* https://github.com/wmo-im/et-acdm/issues/12 (updates by Sergi)
 
