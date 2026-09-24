@@ -51,14 +51,20 @@ Task Team Report on new OSCAR: https://wmoomm-my.sharepoint.com/:b:/g/personal/s
 Code lists, methods, and variables
 
 WMDR‑1 code lists (e.g. observing methods, observed variables) will be frozen once the new solution is in place.
+
 Many lists contain:
-Domain‑segmented and partly redundant entries.
-Observed “objects” instead of true observed properties.
+
+* Domain‑segmented and partly redundant entries.
+* Observed “objects” instead of true observed properties.
+
 A consolidation process (with WMO editorial boards and HMEI) has started:
+
 Deduplication across domains.
 Updating and expanding lists where needed.
 Preparing new or refined code lists aligned with WMDR‑2.
+
 Practical concern:
+
 Station operators will need clarity on what exactly changes and how to migrate existing entries without excessive extra work.
 
 ### 4. Review of the previous meeting actions and open issues:
