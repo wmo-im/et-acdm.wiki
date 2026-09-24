@@ -61,7 +61,6 @@ Preparing new or refined code lists aligned with WMDR‑2.
 Practical concern:
 Station operators will need clarity on what exactly changes and how to migrate existing entries without excessive extra work.
 
-
 ### 4. Review of the previous meeting actions and open issues:
 
 * https://github.com/wmo-im/et-acdm/issues/32 (GAW IP, Open for discussion among members)
