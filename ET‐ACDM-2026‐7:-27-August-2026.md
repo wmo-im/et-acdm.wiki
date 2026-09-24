@@ -89,42 +89,37 @@ However, the current draft does not clearly and coherently present this logic.
 
 * Noted that ET‑ACDM would likely be placed under an Expert Team on Research Infrastructure, which:
 
-* Must cover a wide scope beyond data management.
+    * Must cover a wide scope beyond data management.
 
-* Would likely rely on sub‑task teams to deliver concrete work.
+    * Would likely rely on sub‑task teams to deliver concrete work.
 
-* A more top‑down, structured approach (clear table of contents, clear mapping of responsibilities) is needed.
+    * A more top‑down, structured approach (clear table of contents, clear mapping of responsibilities) is needed.
 
 
-
-Observed that the infrastructure section is very short and does not adequately reflect:
+* Observed that the infrastructure section is very short and does not adequately reflect:
 The 5–6 priority infrastructure/data‑management topics already identified by ET‑ACDM (e.g. from the symposium breakout).
-Suggested:
+
+* Suggested:
 These 5–6 bullets should appear clearly as core responsibilities / deliverables of ET‑ACDM (or its successor task teams) in the implementation plan.
-A “guide for new data centres” should be included as an explicit deliverable; she expects to have time to work on such a guide in the coming months.
-Other members (e.g. Gao, Lucia, Tao):
 
-Agreed to review the document from the perspective of their specific domains (e.g. greenhouse gases, GALION / lidar, remote sensing) and to send comments.
-Importance and next steps:
+* A “guide for new data centres” should be included as an explicit deliverable.
 
-Jörg recalled that:
-The final Implementation Plan will likely be reviewed by the WMO Secretary‑General.
-A weak or incoherent document risks weakening the perceived importance and robustness of the GAW/GO programme, especially under current financial constraints.
-To avoid the document being later presented as having been “approved by consensus” when there is not, members were encouraged to send even short, bullet‑point feedback documenting concerns and proposals.
-Actions:
+* Members agreed to review the document from the perspective of their specific domains (e.g. greenhouse gases, GALION / lidar, remote sensing) and to send comments.
 
-Action: Sergi to share the latest Implementation Plan draft link with ET‑ACDM (chat + mailing list) and ensure it is referenced in the minutes.
+* Noted that a weak or incoherent document risks weakening the perceived importance and robustness of the GAW/GO programme, especially under current financial constraints.
 
-Action: All ET‑ACDM members (particularly Alex, Marcus, Gao, Lucia, Deborah, Tao) to review the Implementation Plan from a data‑management/infrastructure perspective and provide short, constructive written comments (bullet points acceptable) within one week.
+* To avoid the document being later presented as having been “approved by consensus” when there is not, members were encouraged to send even short, bullet‑point feedback documenting concerns and proposals.
 
-Action: Deborah to propose a concise list of 5–6 priority infrastructure/data‑management tasks (including a “guide for new data centres”) to be reflected as ET‑ACDM deliverables in the implementation plan.
+**Action: Sergi to share the latest Implementation Plan draft link with ET‑ACDM (chat + mailing list) and ensure it is referenced in the minutes.**
 
-Action: Jörg (with support from Sergi) to consolidate ET‑ACDM feedback and present it at the SSC meeting on 16 September, then report back to ET‑ACDM.
+**Action: All ET‑ACDM members to review the Implementation Plan from a data‑management/infrastructure perspective and provide short, constructive written comments (bullet points acceptable) within one week.**
+
+**Action: Deborah to propose a concise list of 5–6 priority infrastructure/data‑management tasks (including a “guide for new data centres”) to be reflected as ET‑ACDM deliverables in the implementation plan.**
+
+**Action: Jörg (with support from Sergi) to consolidate ET‑ACDM feedback and present it at the SSC meeting on 16 September, then report back to ET‑ACDM.**
 
 5. Next meeting
-Remaining issues on the agenda were postponed due to lack of time.
-After checking calendars, the following was agreed:
-Next ET‑ACDM meeting:
+
 1 October 2026, 11:00–12:30 UTC (13:00–14:30 CEST)
 
 
