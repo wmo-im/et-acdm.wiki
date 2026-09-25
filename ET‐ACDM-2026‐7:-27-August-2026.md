@@ -34,17 +34,11 @@ GAWSIS will be decommissioned by end of Q1 2027.
 
 The President of INFCOM has decided for the one less rich, supporting the future expansion through an Agile process. 
 
-Link to the development document https://github.com/wmo-im/wmdr2-devt
+WMDR2 development space: https://github.com/wmo-im/wmdr2-devt
 
-Link to the final documents:
+WMDR2 official space: https://github.com/wmo-im/wmdr2, https://github.com/wmo-im/wmdr2/blob/main/schemas/wmdr2-bundled.json
 
-https://github.com/wmo-im/wmdr2
-
-https://github.com/wmo-im/wmdr2/blob/main/schemas/wmdr2-bundled.json
-
-Complete story:
-
-https://wigos-node-poc.onrender.com/
+A PoC of a [WIGOS Node](https://wigos-node-poc.onrender.com/) (=editor), [WIGOS catalogue](https://wigos-portal-poc.onrender.com/) and [WIGOS portal](https://wigos-portal-poc.onrender.com/) have been built, mainly to assist the discussion on functionalities and work-flows. NB: the portal needs to initiate the catalogue, which takes 1-2', so be patient.
 
 Task Team Report on new OSCAR: https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/IQBMxdCQcw-lS6i7w5DZPyW9AbgRKP97YQLJEiyIUv58hTI?e=WGjWLI
 
@@ -52,20 +46,20 @@ Code lists, methods, and variables
 
 WMDR‑1 code lists (e.g. observing methods, observed variables) will be frozen once the new solution is in place.
 
-Many lists contain:
+Observed variables and observing methods lists contain:
 
 * Domain‑segmented and partly redundant entries.
 * Observed “objects” instead of true observed properties.
 
 A consolidation process (with WMO editorial boards and HMEI) has started:
 
-Deduplication across domains.
-Updating and expanding lists where needed.
-Preparing new or refined code lists aligned with WMDR‑2.
+* Deduplication across domains.
+* Updating and expanding lists where needed.
+* Preparing CRs for new or refined code lists aligned with WMDR‑2 to be submitted to TT-WIGOSMD for the regular Fast Track procedure.
 
 Practical concern:
 
-Station operators will need clarity on what exactly changes and how to migrate existing entries without excessive extra work.
+Station operators will need clarity on what exactly changes and how to migrate existing entries without excessive extra work. NB: Existing information will be migrated to the extent possible, and users will be guided in the process.
 
 ### 4. Review of the previous meeting actions and open issues:
 
@@ -96,17 +90,16 @@ However, the current draft does not clearly and coherently present this logic.
     * A more top‑down, structured approach (clear table of contents, clear mapping of responsibilities) is needed.
 
 
-* Observed that the infrastructure section is very short and does not adequately reflect:
-The 5–6 priority infrastructure/data‑management topics already identified by ET‑ACDM (e.g. from the symposium breakout).
+* Observed that the infrastructure section is very short and does not adequately reflect the 5–6 priority infrastructure/data‑management topics already identified by ET‑ACDM (e.g. from the symposium breakout).
 
 * Suggested:
 These 5–6 bullets should appear clearly as core responsibilities / deliverables of ET‑ACDM (or its successor task teams) in the implementation plan.
 
-* A “guide for new data centres” should be included as an explicit deliverable.
+* A “guide for new data centres” should be prepared as an explicit deliverable.
 
-* Members agreed to review the document from the perspective of their specific domains (e.g. greenhouse gases, GALION / lidar, remote sensing) and to send comments.
+* Members agreed to review the document from the perspective of their specific domains (e.g. greenhouse gases, GALION / lidar, remote sensing) and to send comments. 
 
-* Noted that a weak or incoherent document risks weakening the perceived importance and robustness of the GAW/GO programme, especially under current financial constraints.
+* Noted that a weak or incoherent document risks weakening the perceived importance and robustness of the GAW programme, especially under current financial constraints.
 
 * To avoid the document being later presented as having been “approved by consensus” when there is not, members were encouraged to send even short, bullet‑point feedback documenting concerns and proposals.
 
@@ -116,7 +109,7 @@ These 5–6 bullets should appear clearly as core responsibilities / deliverable
 
 **Action: Deborah to propose a concise list of 5–6 priority infrastructure/data‑management tasks (including a “guide for new data centres”) to be reflected as ET‑ACDM deliverables in the implementation plan.**
 
-**Action: Jörg (with support from Sergi) to consolidate ET‑ACDM feedback and present it at the SSC meeting on 16 September, then report back to ET‑ACDM.**
+**Action: Jörg (with support from Sergi) to consolidate ET‑ACDM feedback and present it at the SSC meeting on 16 September, then report back to ET‑ACDM.** (post-meeting comment by chair: No further input was received; chair sent a detailed comment to EPAC SSC prior to the meeting on 16 Sep 2026)
 
 ### 5. Next meeting
 
