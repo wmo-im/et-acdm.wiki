@@ -17,9 +17,13 @@ The objective is therefore not simply to define another data-processing level. I
 # Rationale
 
 •	Interoperability and semantic consistency: A common understanding of Level 0 is needed so that datasets, catalogues and metadata can be interpreted consistently across WMO domains.
+
 •	Traceability and reproducibility: Retaining an appropriate Level 0 representation can preserve the connection between measurements and higher-level products and enable reprocessing when algorithms, calibrations or quality-control methods change.
+
 •	Domain-specific applicability: GAW domains and SAGs use different instruments and processing chains. A single generic definition may be insufficient; the operational interpretation should therefore be agreed with each relevant domain.
+
 •	Archiving decisions: Level 0 data can be large and may contain instrument-specific information. Explicit decisions are needed on whether it should be archived, what form should be retained, for how long, and by whom.
+
 •	Alignment with WMO terminology: WMDS Issue #477 demonstrates the need to remove obsolete terminology and align the level definitions with current WMO guidance and the applicable CIMO references.
 
 # Current status
