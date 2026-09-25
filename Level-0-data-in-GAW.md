@@ -43,7 +43,9 @@ Satellite-based data: "Instrument and auxiliary data reconstructed from satellit
 Several existing data centres already use practical Level 0 concepts:
 
 WDCA and WDCRG consider Level 0 essentially as the original instrument output, with possible compression for very high-volume data streams.
+
 WOUDC has its own data-level definitions already documented.
+
 ICOS archives raw instrument data, packages them in daily compressed archives, assigns persistent identifiers, and links them to metadata systems.
 
 # Recommendations
