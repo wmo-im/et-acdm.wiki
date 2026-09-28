@@ -40,6 +40,10 @@ https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%907:-27-August
 
 ### 2. GAW Secretariat updates (Sergi, 5')
 
-### 3. TBD
+### 3. Discussion on GAW IP (https://wmoomm-my.sharepoint.com/:w:/g/personal/smoreno_wmo_int/IQBT2u8hBhlPR4UCSLCQ1zRFAbE26Qy_aYld4zS5V9UXb10?e=raENrc)
 
-### 4. TBD
+See comments from Jörg: https://wmoomm-my.sharepoint.com/:u:/g/personal/smoreno_wmo_int/IQDmNN1SN929Q6XAvrk6znShAcg8fCWKX8LQae3S4QTon8Q?e=HJAopD
+
+### 4. Discussion on Jörg's self-contained document as a wiki page (https://github.com/wmo-im/et-acdm/wiki/Persistent-identifiers,-data-citation-and-FAIRness-of-GAW-data) (all, 20')
+
+### 4. 
