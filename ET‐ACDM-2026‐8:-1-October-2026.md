@@ -46,4 +46,12 @@ See comments from Jörg: https://wmoomm-my.sharepoint.com/:u:/g/personal/smoreno
 
 ### 4. Discussion on Jörg's self-contained document regarding FAIR implementation (https://github.com/wmo-im/et-acdm/wiki/Persistent-identifiers,-data-citation-and-FAIRness-of-GAW-data) (all, 20')
 
-### 4. 
+### 5. Review of open issues (all, 25'):
+
+https://github.com/wmo-im/et-acdm/issues/9
+
+https://github.com/wmo-im/et-acdm/issues/33
+
+https://github.com/wmo-im/et-acdm/issues/34
+
+### 6. AOD, next meeting (all, 5') 
