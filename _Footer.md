@@ -1,3 +1,6 @@
+A comment to the following gitHub repo: https://github.com/wmo-im/et-acdm/wiki/F.A.I.R.ness  
+
+--------------------
 It may be useful to include those types of PIDs:
 IGSN for physical samples, RRID for sensors, RAiD for projects.
 
