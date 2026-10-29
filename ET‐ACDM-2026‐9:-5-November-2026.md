@@ -1,5 +1,30 @@
 ### Date and time
 
+Microsoft Teams meeting
+
+Join:
+https://teams.microsoft.com/meet/3661548207016254?p=WvSxmBTer06Ot45gAP
+
+Meeting ID:
+366 154 820 701 625 4
+
+Passcode:
+LB2MJ2LY
+
+________________________________________
+Need
+ help? | 
+System reference
+Dial in by phone
+
++41
+ 43 217 82 27,,400406713# 
+Switzerland, Zurich
+Find
+ a local number
+Phone conference ID:
+400 406 713#
+
 ### 1. Welcome and approve of agenda and last minutes (Jörg, 5')
 
 ### 2. Updates from the Secretariat (Sergi, 5')
