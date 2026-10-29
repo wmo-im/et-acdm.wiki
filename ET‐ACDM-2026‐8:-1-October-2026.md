@@ -38,7 +38,7 @@ Two draft documents intended to provide tangible deliverables from the team's Gi
 
 * A technical FAIR implementation profile focused on Persistent Identifiers (PIDs) and data citation.
 
-Concerns about the length of the policy documentand the practical implementation of a common data citation framework.
+Concerns about the length of the policy document and the practical implementation of a common data citation framework.
 
 It was clarified that the proposal is not for a single PID solution and the goal is a common framework allowing different implementations.
 
