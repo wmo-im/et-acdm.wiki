@@ -52,7 +52,7 @@ Decision to postpone detailed discussion until the next meeting.
 https://github.com/wmo-im/et-acdm/issues/9
 
 
-Gao presented progress on metadata and uncertainty terminology documentation developed jointly with members of the Measurement Quality community.
+Gao presented progress on metadata and uncertainty terminology documentation developed jointly with members of the Measurement Quality community, see document: https://wmoomm-my.sharepoint.com/:w:/g/personal/smoreno_wmo_int/IQAswMoIWCoqRYuFl7Bvs6GeATBghSJMmFIdwxw6ehSOmV0?e=ensGkL
 
 Topics included:
 
