@@ -18,7 +18,7 @@ Minutes and Agenda approved without objection.
 
 Implementation plan draft (version two) shared on SharePoint:
 
-https://wmoomm.sharepoint.com/:w:/r/sites/GlobalAtmosphereWatch/Shared%20Documents/GAW_programme/GAW%20IP%202028-2031%20documents/GAW%20Roadmap%20for%20SIP%202028-2031%20V2%20(1).docx?d=wc2f90fa6c8334c51a5386e1ad5949970&csf=1&web=1&e=IgzaBN
+https://wmoomm.sharepoint.com/:w:/r/sites/GlobalAtmosphereWatch/Shared%20Documents/GAW_programme/GAW%20IP%202028-2031%20documents/GAW%20Roadmap%20for%20SIP%202028-2031%20V2%20(1).docx?d=wc2f90fa6c8334c51a5386e1ad5949970&csf=1&web=1&e=uWOX3y&nav=eyJoIjoiNzA0NTQ2MDA1In0
 
 Writing team is preparing a new draft by mid‑October.
 Writing team members named include Greg Carmichael, Paolo Laj, Tong Zhu, Maria Cazorla, Jessica Sedon.
