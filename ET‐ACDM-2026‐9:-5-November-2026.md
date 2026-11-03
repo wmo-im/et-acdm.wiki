@@ -39,7 +39,7 @@ https://wmoomm.sharepoint.com/:w:/r/sites/GlobalAtmosphereWatch/Shared%20Documen
 
 ### 5. Review of open issues and past actions (all, 30')
 
-Representation of uncertainties in WIGOS:
+# Representation of uncertainties in WIGOS:
 
 https://github.com/wmo-im/et-acdm/issues/9
 
@@ -51,13 +51,13 @@ Action: Sergi to liaise with SC-MINT - The Expert Team on Measurement Uncertaint
 
 Action: Jörg to consult uncertainty and metrology experts during upcoming meetings (TECO?).
 
-consider unified data format/profile:
+# Consider unified data format/profile:
 
 Tom kindly initiated the discussion about a common low barrier format with broad interoperability.
 
 https://github.com/wmo-im/et-acdm/issues/33
 
-Also, Tom initiated the discussion about addressing API support and considerations, does your WDC offer an API? ET-ACDM can develop "GAW WDC API Guidelines and Best Practices": 
+# Also, Tom initiated the discussion about addressing API support and considerations, does your WDC offer an API? ET-ACDM can develop "GAW WDC API Guidelines and Best Practices": 
 
 https://github.com/wmo-im/et-acdm/issues/34
 
