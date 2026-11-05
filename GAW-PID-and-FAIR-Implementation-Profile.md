@@ -2,6 +2,8 @@
 **Maintainer:** WMO Expert Team on Atmospheric Composition Data Management (ET-ACDM)  
 **Last Update:** 23 Sep 2026
 
+Comments should be posted in https://github.com/wmo-im/et-acdm/issues/12
+
 ## 1. Purpose and scope
 
 This profile defines a minimum set of implementation practices for making GAW observational datasets Findable, Accessible, Interoperable and Reusable.
