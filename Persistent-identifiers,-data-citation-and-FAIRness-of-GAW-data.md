@@ -2,6 +2,8 @@
 **Status:** Draft for consideration and approval by ET-ACDM, then for consideration by the Environmental Pollution and Atmospheric Chemistry Scientific Steering Committee (EPAC SSC)  
 **Last Update:** 23 Sep 2026
 
+Comments should be posted in https://github.com/wmo-im/et-acdm/issues/12
+
 ## Background
 
 The value of Global Atmosphere Watch (GAW) observations extends far beyond their initial acquisition and use. Long-term atmospheric composition records are repeatedly extended, reprocessed, combined across stations and networks, used in assessments and models, and cited in scientific publications. The ability to identify precisely which data were used, to locate them again, and to give appropriate credit to their originators and custodians is therefore an essential part of responsible scientific data management.
