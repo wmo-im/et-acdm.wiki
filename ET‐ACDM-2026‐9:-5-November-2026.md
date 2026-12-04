@@ -1,33 +1,21 @@
 ### Date and time
 
-Microsoft Teams meeting
+5 November2026 12:00-13:30 UTC 
 
-Join:
-https://teams.microsoft.com/meet/3661548207016254?p=WvSxmBTer06Ot45gAP
+### Attendance
 
-Meeting ID:
-366 154 820 701 625 4
+Jörg Klausen, Gao Chen, Kentaro Ishijima, Kaisa Lakkala, Michael Shook and Sergi Moreno Valero (Secretariat)
+ 
 
-Passcode:
-LB2MJ2LY
+### 1. Welcome and approval of agenda and previous meeting minutes 
 
-________________________________________
-Need
- help? | 
-System reference
-Dial in by phone
+Notes from last meeting and agenda approved.
 
-+41
- 43 217 82 27,,400406713# 
-Switzerland, Zurich
-Find
- a local number
-Phone conference ID:
-400 406 713#
+### 2. Updates from the Secretariat 
 
-### 1. Welcome and approval of agenda and previous meeting minutes (Jörg, 5')
+* Sercom just finished without substantial progress. Decisions have been postponed until the next Executive Council in March 2027.
 
-### 2. Updates from the Secretariat (Sergi, 5')
+* GAW IP is getting ready for the Research Board review, then it will be also sent to the Executive Council.
 
 ### 3. Briefing about the new GAW SIP (Jörg and Sergi, 20')
 
