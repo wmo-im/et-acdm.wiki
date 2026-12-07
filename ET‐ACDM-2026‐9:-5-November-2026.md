@@ -19,11 +19,16 @@ Notes from last meeting and agenda approved.
 
 * GAW IP is getting ready for the Research Board review, then it will be also sent to the Executive Council.
 
-### 3. Briefing about the new GAW SIP (Jörg and Sergi, 20')
+* A formal yearly report from the GAW program to INFCOM and SERCOM has been suggested. That would make GAW more visible.
 
-Discussion about the mandate of the new Epert Team on Research Infrastructure. Please click in the link below and scroll to 7.1.2. Expert Team on Research Infrastructure (ET-RI)
+### 3. Briefing about the new GAW SIP 
 
-https://wmoomm.sharepoint.com/:w:/r/sites/GlobalAtmosphereWatch/Shared%20Documents/GAW_programme/GAW%20IP%202028-2031%20documents/GAW%20Roadmap%20for%20SIP%202028-2031%20V2%20(1).docx?d=wc2f90fa6c8334c51a5386e1ad5949970&csf=1&web=1&e=IgzaBN
+Clarification on the network design discussion, which is going back to the SAGs (Scientific Advisory Groups). The new Expert Team on Research Infrastructure's role is the more operational one: checking whether stations and Central Facilities deliver as expected, with links to WDQMS and to the metadata repositories (new OSCAR/Surface).
+
+The links with other Expert Teams have become a table in the last version of the GAW IP: https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/IQD-s5Mly9bpSr56vEqYt1vvAdZ1WdLswKB1wVCR41tCJGQ?e=04izif
+
+The group agree the reporting, from the Central Facilities and as a GAW Programme, is a burden but gives visibility with funders. A simple template will support the job.
+
 
 ### 4. Discussion on Jörg's self-contained document regarding FAIR implementation (https://github.com/wmo-im/et-acdm/wiki/Persistent-identifiers,-data-citation-and-FAIRness-of-GAW-data) (Jörg, 20')
 
