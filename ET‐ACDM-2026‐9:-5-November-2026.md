@@ -9,6 +9,8 @@ Jörg Klausen, Gao Chen, Kentaro Ishijima, Kaisa Lakkala, Michael Shook and Serg
 
 ### 1. Welcome and approval of agenda and previous meeting minutes 
 
+https://github.com/wmo-im/et-acdm/wiki/ET%E2%80%90ACDM-2026%E2%80%908:-1-October-2026
+
 Notes from last meeting and agenda approved.
 
 ### 2. Updates from the Secretariat 
