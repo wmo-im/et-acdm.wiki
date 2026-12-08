@@ -29,8 +29,29 @@ The links with other Expert Teams have become a table in the last version of the
 
 The group agree the reporting, from the Central Facilities and as a GAW Programme, is a burden but gives visibility with funders. A simple template will support the job.
 
+**Action: The rest of ET-ACDM to express their opinion about annual reporting.**
 
-### 4. Discussion on Jörg's self-contained document regarding FAIR implementation (https://github.com/wmo-im/et-acdm/wiki/Persistent-identifiers,-data-citation-and-FAIRness-of-GAW-data) (Jörg, 20')
+### 4. Discussion on Jörg's self-contained document regarding FAIR implementation 
+
+**Action: all the ET-ACDM members to read the documents and be prepared for discussion**
+
+Policy document: https://github.com/wmo-im/et-acdm/wiki/Persistent-identifiers,-data-citation-and-FAIRness-of-GAW-data
+
+Technical document: https://github.com/wmo-im/et-acdm/wiki/GAW-PID-and-FAIR-Implementation-Profile
+
+Feedback from the attendees:
+
+* General support but it requires a lot of effort by the GAW supporting organisations.
+
+* NASA and US federal data is CC0, while the text assumes CC-BY 4.0. It's flexible enough, but worth keeping in mind.
+
+* Suggestions to: - Leave DOI granularity to data producers. - Add a citation statement on data landing pages, since citations are hard for reviewers to check. - Keep the document practical, not a box-ticking exercise.
+
+* Any granularity is fine as long as the DOI's scope is clearly stated.
+
+* Warned that many-to-many mappings between PIDs and metadata records get hard to manage.
+
+Process: The wiki page has no comment mode. Small changes can go in directly and be viewed with "compare versions", while comments belong in the existing issue ([#12](https://github.com/wmo-im/et-acdm/issues/12)). Jörg will add a back-reference to the issue in both documents.
 
 ### 5. Review of open issues and past actions (all, 30')
 
