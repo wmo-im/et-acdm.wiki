@@ -36,14 +36,17 @@ Reset dial-in PIN
 
 ### 3. Briefing about the new GAW SIP (Jörg and Sergi, 20')
 
-Discussion about the mandate of the new Expert Team on Research Infrastructure. Please click in the link below and scroll to 7.1.2. Expert Team on Research Infrastructure (ET-RI)
+Discussion about the mandate of the new Expert Team on Research Infrastructure. Please click in the link below and scroll to 8.1.2. Expert Team on Research Infrastructure (ET-RI)
 
-https://wmoomm.sharepoint.com/:w:/r/sites/GlobalAtmosphereWatch/Shared%20Documents/GAW_programme/GAW%20IP%202028-2031%20documents/GAW%20Roadmap%20for%20SIP%202028-2031%20V2%20(1).docx?d=wc2f90fa6c8334c51a5386e1ad5949970&csf=1&web=1&e=IgzaBN
+https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/IQD-s5Mly9bpSr56vEqYt1vvAdZ1WdLswKB1wVCR41tCJGQ?e=QEbecN
 
 ### 4. Guideline for reporting errors found in data sets (Jörg and all, 20')
 
-### 5. Discussion on Jörg's self-contained document regarding FAIR implementation (https://github.com/wmo-im/et-acdm/wiki/Persistent-identifiers,-data-citation-and-FAIRness-of-GAW-data) (Jörg, 30')
+### 5. Discussion on Jörg's self-contained documents regarding FAIR implementation  (Jörg, 30')
 
+https://github.com/wmo-im/et-acdm/wiki/Persistent-identifiers,-data-citation-and-FAIRness-of-GAW-data
+
+https://github.com/wmo-im/et-acdm/wiki/GAW-PID-and-FAIR-Implementation-Profile
 
 ### 6. AOD, next meeting (10')
 
