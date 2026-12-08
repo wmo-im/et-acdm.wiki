@@ -53,30 +53,29 @@ Feedback from the attendees:
 
 Process: The wiki page has no comment mode. Small changes can go in directly and be viewed with "compare versions", while comments belong in the existing issue ([#12](https://github.com/wmo-im/et-acdm/issues/12)). Jörg will add a back-reference to the issue in both documents.
 
-### 5. Review of open issues and past actions (all, 30')
+### 5. Review of open issues and past actions
 
 **Representation of uncertainties in WIGOS:**
 
 https://github.com/wmo-im/et-acdm/issues/9
 
-Actions from the last ET-ACDM meeting:
+Gao proposes standardised descriptions for the six most common uncertainty codes already used in data files, as a conversation starter with WDCs: https://github.com/wmo-im/wmds/issues/698
 
-Action: Gao to post the draft document as a GitHub issue and initiate wider discussion.
+Discussion around:
 
-Action: Sergi to liaise with SC-MINT - The Expert Team on Measurement Uncertainty.
+* The request from modelers to get total variability rather than measurement uncertainty. 
 
-Action: Jörg to consult uncertainty and metrology experts during upcoming meetings (TECO?).
+* Variability and uncertainty answer different questions. Uncertainty shows how much of the observed variability is measurement error versus natural variability, and modelers can use it as weights.
 
-**Consider unified data format/profile:**
+* Stations would assess uncertainty under stable conditions and treat it as a fixed factor. 
 
-Tom kindly initiated the discussion about a common low barrier format with broad interoperability.
+* Should this be limited to measurements or extended to model output? Gao started with measurements but is open to expanding it, possibly in a separate 
 
-https://github.com/wmo-im/et-acdm/issues/33
+* Discussion should happen in the GitHub issues, not by email.
 
-**Tom initiated the discussion about addressing API support and considerations, does your WDC offer an API? ET-ACDM can develop "GAW WDC API Guidelines and Best Practices":** 
 
-https://github.com/wmo-im/et-acdm/issues/34
 
-### 6. AOD, next meeting (10')
+### 6. AOD, next meeting 
 
+15 December 2026, 12:00 UTC
 
