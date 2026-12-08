@@ -27,7 +27,7 @@ Clarification on the network design discussion, which is going back to the SAGs 
 
 The links with other Expert Teams have become a table in the last version of the GAW IP: https://wmoomm-my.sharepoint.com/:b:/g/personal/smoreno_wmo_int/IQD-s5Mly9bpSr56vEqYt1vvAdZ1WdLswKB1wVCR41tCJGQ?e=04izif
 
-The group agree the reporting, from the Central Facilities and as a GAW Programme, is a burden but gives visibility with funders. A simple template will support the job.
+The group agree the reporting - from the Central Facilities and as a GAW Programme - is a burden but gives visibility with funders. A simple template will support the job.
 
 **Action: The rest of ET-ACDM to express their opinion about annual reporting.**
 
@@ -69,7 +69,7 @@ Discussion around:
 
 * Stations would assess uncertainty under stable conditions and treat it as a fixed factor. 
 
-* Should this be limited to measurements or extended to model output? Gao started with measurements but is open to expanding it, possibly in a separate 
+* Should this be limited to measurements or extended to model output? Gao started with measurements but is open to expanding it, possibly in a separate issue.
 
 * Discussion should happen in the GitHub issues, not by email.
 
