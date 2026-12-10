@@ -45,7 +45,11 @@ Feedback from the attendees:
 
 * NASA and US federal data is CC0, while the text assumes CC-BY 4.0. It's flexible enough, but worth keeping in mind.
 
-* Suggestions to: - Leave DOI granularity to data producers. - Add a citation statement on data landing pages, since citations are hard for reviewers to check. - Keep the document practical, not a box-ticking exercise.
+* Suggestions to: 
+
+  - Leave DOI granularity to data producers. 
+  - Add a citation statement on data landing pages, since citations are hard for reviewers to check.
+  - Keep the document practical, not a box-ticking exercise.
 
 * Any granularity is fine as long as the DOI's scope is clearly stated.
 
