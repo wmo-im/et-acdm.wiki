@@ -51,5 +51,6 @@ https://github.com/wmo-im/et-acdm/wiki/Persistent-identifiers,-data-citation-and
 https://github.com/wmo-im/et-acdm/wiki/GAW-PID-and-FAIR-Implementation-Profile
 
 ### 6. AOD, next meeting (10')
+proposal: 14 January 2027, 12:00 UTC
 
 
