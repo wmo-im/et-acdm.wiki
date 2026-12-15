@@ -3,13 +3,13 @@
 Microsoft Teams meeting
 
 Join:
-https://teams.microsoft.com/meet/3537921368004842?p=vlYGnja0ezAJClVgLV
+https://teams.microsoft.com/meet/313235831046509?p=ofCnGtluYDbLweCDcU
 
 Meeting ID:
-353 792 136 800 484 2
+313 235 831 046 509
 
 Passcode:
-RM7m5ca6
+Jj9kV6PA
 
 ________________________________________
 Need
@@ -18,12 +18,12 @@ System reference
 Dial in by phone
 
 +41
- 43 217 82 27,,286348000# 
+ 43 217 82 27,,601337541# 
 Switzerland, Zurich
 Find
  a local number
 Phone conference ID:
-286 348 000#
+601 337 541#
 
 For organizers:
 Meeting
